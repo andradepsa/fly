@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>fly</title></head>
+<body>
+<script>
+fetch('/fly/index.html').then(function(r){return r.text();}).then(function(h){document.open();document.write(h);document.close();});
+</script>
+</body>
+</html>
