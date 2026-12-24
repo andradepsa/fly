@@ -1,18 +1,13 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>fly</title></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dragonfly</title></head>
 <body>
-<p style="font-family:system-ui,sans-serif;padding:2rem">Loading fly…</p>
+<p style="font-family:system-ui,sans-serif;padding:2rem">Loading Dragonfly…</p>
 <script>
-fetch('https://raw.githubusercontent.com/andradepsa/d-fly/main/index.html').then(function(r){return r.text();}).then(function(h){
+fetch('https://raw.githubusercontent.com/andradepsa/d-fly/main/index.html?v='+Date.now()).then(function(r){return r.text();}).then(function(h){
 h=h.split("var BASE='/d-fly/';").join("var BASE='/fly/';")
 .split('/^\\/d-fly(?=\\/|$)/').join('/^\\/fly(?=\\/|$)/')
-.split('andradepsa.github.io/d-fly').join('andradepsa.github.io/fly')
-.split('>Dragonfly</a>').join('>fly</a>')
-.split('| Dragonfly</title>').join('| fly</title>')
-.split('<title>Dragonfly —').join('<title>fly —')
-.split('. Dragonfly. https://').join('. fly. https://')
-.split('show(rewrite(h))').join("show(rewrite(h).split('Dragonfly').join('fly'))");
+.split('andradepsa.github.io/d-fly').join('andradepsa.github.io/fly');
 document.open();document.write(h);document.close();
 });
 </script>
