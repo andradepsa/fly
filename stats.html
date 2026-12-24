@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dragonfly: Paper Statistics</title></head>
+<body>
+<p style="font-family:system-ui,sans-serif;padding:2rem">Loading Dragonfly…</p>
+<script>
+fetch('https://raw.githubusercontent.com/andradepsa/dragonfly/main/stats.html?v='+Date.now()).then(function(r){return r.text();}).then(function(h){
+h=h.split('fetch("articles-index.json?t="').join('fetch("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json?t="');
+document.open();document.write(h);document.close();
+});
+</script>
+</body>
+</html>
