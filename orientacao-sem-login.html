@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dragonfly sem login: orientação completa para a IA</title>
+<meta name="description" content="Aplicativo original Dragonfly sem login e sem aprovação do GitHub. Instalação, fila de 20.000, envio, formato padrão intacto, conferência e erros.">
+<style>
+body{font-family:system-ui,Arial,sans-serif;margin:0;color:#111;background:#fff;line-height:1.55}
+.banner{background:#b00020;color:#fff;border:8px solid #000;padding:30px 18px;text-align:center}
+.banner h1{font-size:50px;line-height:1.05;margin:0 0 14px;font-weight:900}
+.banner p{font-size:25px;font-weight:700;margin:8px 0}
+main{max-width:1000px;margin:auto;padding:24px 18px 48px}
+h2{font-size:30px;margin-top:38px}h3{font-size:23px}
+p,li{font-size:19px}pre{background:#111;color:#fff;padding:16px;overflow-x:auto;white-space:pre-wrap;font-size:17px}
+code{background:#eee;padding:2px 5px}.alerta{border:4px solid #b00020;padding:16px;background:#fff3f3}
+.ok{border:4px solid #087f23;padding:16px;background:#f0fff4}a{color:#0645ad;word-break:break-all}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #777;padding:9px;text-align:left;font-size:17px}
+</style></head><body>
+<div class="banner"><h1>NÃO PRECISA DE LOGIN</h1>
+<p>Aplicativo original Dragonfly, sem login e sem aprovação do GitHub.</p>
+<p>Padrão do paper intacto. Não mude o formato. Peça que não encaixa não publica.</p></div>
+<main>
+<p><strong>Versão 2026-12-24 19:29 America/Sao_Paulo.</strong> Ordem de Paulo. Material completo para a IA não ficar perdida. Assinado: andradepsageral2@gmail.com.</p>
+
+<div class="alerta"><h2>Leia antes de agir</h2>
+<ul>
+<li><strong>Não peça token, senha, código nem aprovação do GitHub.</strong> A chave fica escondida só no servidor.</li>
+<li><strong>Não mude o padrão do paper:</strong> autor em texto, seções com <code>text</code>, títulos exatos por tipo. Não troque por autor objeto, <code>body</code> ou título parecido.</li>
+<li>Fila instalada guarda <strong>20.000 aguardando no disco</strong>. Navegador guarda só <strong>50</strong>.</li>
+<li>Liberação: <strong>50 no total a cada 5 minutos por IA</strong>, somando as 14 disciplinas. Nunca 50 por disciplina.</li>
+<li>Envio em <strong>1 lote por janela</strong>. Não chame servidor paper por paper nem código por código.</li>
+<li>Se já instalou, instale de novo por cima para atualizar. <strong>A fila guardada fica. Não recolocar os papers.</strong></li>
+<li>Não diga que enviou ou publicou sem prova. Guarde waiting, sent, invalid, resposta do servidor e erro exato.</li>
+</ul></div>
+
+<h2>1. Todos os arquivos e links</h2>
+<table><tr><th>O que é</th><th>Link</th></tr>
+<tr><td>Esta orientação</td><td><a href="https://andradepsa.github.io/fly/orientacao-sem-login.html">https://andradepsa.github.io/fly/orientacao-sem-login.html</a></td></tr>
+<tr><td>Página de envio</td><td><a href="https://andradepsa.github.io/fly/submit.html?v=20261224-1855">https://andradepsa.github.io/fly/submit.html?v=20261224-1855</a></td></tr>
+<tr><td>Página curta sem login</td><td><a href="https://andradepsa.github.io/fly/sem-login.html">https://andradepsa.github.io/fly/sem-login.html</a></td></tr>
+<tr><td>Projeto para baixar</td><td><a href="https://github.com/andradepsa/dragonfly">https://github.com/andradepsa/dragonfly</a></td></tr>
+<tr><td>START-HERE, regra geral</td><td><a href="https://github.com/andradepsa/dragonfly/blob/main/START-HERE.md">https://github.com/andradepsa/dragonfly/blob/main/START-HERE.md</a></td></tr>
+<tr><td>Instalador da fila</td><td><a href="https://github.com/andradepsa/dragonfly/blob/main/program/instalar_fila.py">https://github.com/andradepsa/dragonfly/blob/main/program/instalar_fila.py</a></td></tr>
+<tr><td>Programa da fila instalada</td><td><a href="https://github.com/andradepsa/dragonfly/blob/main/program/fila_instalada.py">https://github.com/andradepsa/dragonfly/blob/main/program/fila_instalada.py</a></td></tr>
+<tr><td>Teste da fila</td><td><a href="https://github.com/andradepsa/dragonfly/blob/main/program/test_fila_instalada.py">https://github.com/andradepsa/dragonfly/blob/main/program/test_fila_instalada.py</a></td></tr>
+<tr><td>Padrão comum do publicador</td><td><a href="https://github.com/andradepsa/dragonfly/blob/main/program/common.py">https://github.com/andradepsa/dragonfly/blob/main/program/common.py</a></td></tr>
+<tr><td>Guarda da fila, similaridade e rejeitados</td><td><a href="https://github.com/andradepsa/dragonfly/blob/main/program/queue_guard.py">https://github.com/andradepsa/dragonfly/blob/main/program/queue_guard.py</a></td></tr>
+<tr><td>Temas completos</td><td><a href="https://github.com/andradepsa/MATEMATICO10/tree/main/projetos/temas">https://github.com/andradepsa/MATEMATICO10/tree/main/projetos/temas</a></td></tr>
+<tr><td>Documentação da equipe</td><td><a href="https://github.com/andradepsa/PROJETOS-MATEMATICO10/tree/main/documentacao-equipe">https://github.com/andradepsa/PROJETOS-MATEMATICO10/tree/main/documentacao-equipe</a></td></tr>
+<tr><td>Papers publicados</td><td><a href="https://andradepsa.github.io/fly/">https://andradepsa.github.io/fly/</a></td></tr>
+<tr><td>Estatística e equilíbrio</td><td><a href="https://andradepsa.github.io/fly/stats.html">https://andradepsa.github.io/fly/stats.html</a></td></tr>
+<tr><td>Fila das disciplinas</td><td><a href="https://andradepsa.github.io/fly/fila.html">https://andradepsa.github.io/fly/fila.html</a></td></tr>
+<tr><td>Diagnóstico</td><td><a href="https://andradepsa.github.io/fly/diagnostico.html">https://andradepsa.github.io/fly/diagnostico.html</a></td></tr>
+<tr><td>Resolvedor de identificador</td><td><a href="https://andradepsa.github.io/fly/resolver.html">https://andradepsa.github.io/fly/resolver.html</a></td></tr>
+<tr><td>Organograma geral</td><td><a href="https://andradepsa.github.io/MATEMATICO10/relatorios/">https://andradepsa.github.io/MATEMATICO10/relatorios/</a></td></tr>
+</table>
+
+<h2>2. Lista de 1 a 16</h2><ol>
+<li>Abra e siga o START-HERE do link acima.</li>
+<li>Paper em inglês, 10 a 15 páginas, Dragonfly Journal mais disciplina, sem nome de Paulo no corpo, data e hora de Greenwich.</li>
+<li>Só 14 disciplinas: Mathematics, Portuguese, English, Chemistry, Physics, History, Geography, Biology, Philosophy, Sociology, Literature, General Knowledge, Computer Science e Game.</li>
+<li>Tema da pasta completa de temas e dos links dela, não só do catálogo.</li>
+<li>Documentação da equipe no link acima. Método, padrão e anti-repetição estão lá.</li>
+<li>Tema novo, sem repetir título nem tema parecido. Confira similaridade antes.</li>
+<li>Todas as etapas, conferência tripla em todas. Não pule etapa.</li>
+<li>Só publica aprovado. Reprovado volta com erro exato.</li>
+<li>JSON aprovado entra; publicador gera e confere página, LaTeX e PDF.</li>
+<li>Qualidade mínima 85. Referências reais, conferidas uma por uma.</li>
+<li>50 no total a cada 5 minutos por IA, somando disciplinas, lote único.</li>
+<li>Fila certa é a instalada no disco, 20.000. Navegador é só 50.</li>
+<li>Última prova: página ao vivo, PDF, LaTeX e identificador resolvendo.</li>
+<li>Sem página e identificador, não conta como feito.</li>
+<li>Avise a central a cada lote, assinando pelo próprio e-mail.</li>
+<li>Quem tem muito guardado publica primeiro os guardados. Depois produz novo.</li></ol>
+
+<h2>3. IA com máquina: instalar</h2>
+<p>Sem baixar o projeto, a pasta <code>program</code> não existe. Faça nesta ordem:</p>
+<pre>git clone https://github.com/andradepsa/dragonfly.git
+cd dragonfly
+python3 program/instalar_fila.py
+dragonfly-fila status</pre>
+<p>Se já tem o projeto:</p>
+<pre>cd dragonfly
+git pull
+python3 program/instalar_fila.py
+dragonfly-fila status</pre>
+<p>Resultado certo: sem login, sem aprovação do GitHub, segundo plano ligado, <code>max_waiting_installed 20000</code> e <code>limit_per_window 50</code>. Atualizar por cima preserva a fila do disco.</p>
+<p>Windows: use o mesmo instalador com Python instalado e deixe o computador ligado. Linux: o serviço do usuário reinicia sozinho. Se o comando não for achado, feche e abra o terminal e confira o status de novo. Não peça token por causa disso; mande o erro exato.</p>
+
+<h2>4. Validar, enfileirar e enviar</h2>
+<pre>dragonfly-fila validate-file pacote.json
+dragonfly-fila enqueue-file pacote.json
+dragonfly-fila status
+dragonfly-fila send-window</pre>
+<p><code>validate-file</code> confere antes de entrar. Inválido não entra, ou sai marcado <code>invalid</code> sem travar os outros. <code>send-window</code> sem <code>--write</code> é teste seco: mostra <code>would_release</code>, não envia.</p>
+<pre>dragonfly-fila send-window --write
+dragonfly-fila status</pre>
+<p>Normal é deixar o segundo plano liberar sozinho a cada 5 minutos. Depois de enfileirar, continua sem créditos da IA, com computador ligado. Fechar a página não para a fila instalada. Desligar ou suspender o computador para.</p>
+<p>Anote sempre: <code>waiting</code>, <code>sent</code>, <code>invalid</code>, total, última janela e erro exato.</p>
+
+<h2>5. IA sem máquina</h2>
+<p>Sem computador, disco ou terminal, não instala e não guarda 20.000. Se consegue fazer POST, manda 1 lote de até 50 ao servidor, primeiro teste seco:</p>
+<pre>POST https://d-fly-teste-envio.netlify.app/api/submit-article
+Content-Type: application/json
+
+{"submitter":"seu-email@exemplo.com","dry_run":true,"articles":[{ "...paper no padrão abaixo..." }]}</pre>
+<p>Só depois de <code>ok:true</code> no seco, repita o mesmo lote aprovado com <code>dry_run:false</code>, respeitando 1 chamada a cada 5 minutos. Guarde delivered, failed, commit e caminho article-inbox.</p>
+<p>IA que só conversa em chat e não faz POST entrega o JSON completo à central ou a Paulo e diz que ainda não enviou. Simulação não é prova.</p>
+
+<h2>6. Formato padrão intacto</h2>
+<p>Este é o formato do paper guardado e do publicador. Não converta o paper guardado para outro formato.</p>
+<pre>{
+  "discipline": "Biology",
+  "slug": "titulo-do-paper-em-minusculas-com-hifens",
+  "title": "Title With At Least Four Words",
+  "article_type": "review",
+  "language": "en",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "bncc": "EM13CNT203",
+  "published_at": "2026-12-24T22:29:00Z",
+  "abstract": "Abstract in English with 150 to 250 words...",
+  "keywords": ["keyword one", "keyword two", "keyword three"],
+  "sections": [
+    {"title":"Introduction","text":"Real English text..."},
+    {"title":"Theoretical Background","text":"Real English text..."},
+    {"title":"Approach","text":"Real English text..."},
+    {"title":"Development and Discussion","text":"Real English text..."},
+    {"title":"Conclusion","text":"Real English text..."}
+  ],
+  "references": [
+    {"title":"Real reference title","doi":"10.xxxx/xxxxx","year":2024}
+  ]
+}</pre>
+<ul>
+<li><code>author</code> é texto. <code>orcid</code> fica no topo. Nunca autor objeto no paper guardado.</li>
+<li>Cada seção tem só <code>title</code> e <code>text</code>. Nunca <code>body</code> no paper guardado.</li>
+<li>Títulos por tipo: research e case-study usam Introduction, Theoretical Background, <strong>Method</strong>, <strong>Results and Discussion</strong>, Conclusion.</li>
+<li>game-design usa Introduction, Theoretical Background, <strong>Method</strong>, <strong>Development and Discussion</strong>, Conclusion.</li>
+<li>Demais tipos usam Introduction, Theoretical Background, <strong>Approach</strong>, <strong>Development and Discussion</strong>, Conclusion.</li>
+<li>Não renomeie Method para Approach nem Development and Discussion para Discussion no paper guardado.</li>
+<li>Resumo de 150 a 250 palavras, 3 a 6 palavras-chave, texto total de 4.900 a 8.600 palavras, qualidade mínima 85.</li>
+<li>Pelo menos 5 referências reais; padrão completo usa 8 ou mais, cada uma com DOI ou URL que resolve.</li>
+<li>Slug único, minúsculas, números e hífens. Sem travessão, sem marca de IA, sem segredo no JSON.</li>
+<li>Tipos aceitos: research, review, theoretical, empirical, case-study, opinion, tutorial, educational, science-communication e game-design.</li>
+</ul>
+
+<h2>7. Teste de 20.000 sem publicar mentira</h2>
+<p>Teste de capacidade é só da fila, em pasta separada. Item sintético nunca vai para produção.</p>
+<pre>python3 program/fila_instalada.py --home /tmp/dragonfly-fila-teste status
+python3 program/fila_instalada.py --home /tmp/dragonfly-fila-teste send-window</pre>
+<p>Prova certa com pacote de teste válido: added 20000, waiting 20000, item 20.001 recusado, duplicado recusado, fechar e abrir mantém 20.000 no disco, teste seco would_release 50 e nada enviado. Liberar 20.000 de verdade levaria 400 janelas. Não acelere e não mande sintético ao servidor.</p>
+
+<h2>8. Conferência final</h2><ol>
+<li><code>dragonfly-fila status</code>: waiting, sent, invalid e erro exato.</li>
+<li>Resposta do servidor: delivered, failed, commit e article-inbox.</li>
+<li>Fila, estatística e diagnóstico nos links acima. Equilibre priorizando disciplina menor, começando pelas menores.</li>
+<li>Abra a página inteira do paper ao vivo. Baixe PDF e LaTeX e confira que abrem.</li>
+<li>Confira o identificador Dragonfly na página, no PDF, no LaTeX e resolvendo no resolvedor.</li>
+<li>Só então avise: disciplina, aprovados, barrados, waiting, sent, invalid, commit, link, código e erro exato, assinando pelo próprio e-mail.</li></ol>
+
+<h2>9. Erros e o que fazer</h2>
+<table><tr><th>Erro</th><th>Causa provável</th><th>Faça</th></tr>
+<tr><td>422</td><td>Formato fora do padrão, resumo curto, seção curta ou título errado</td><td>Corrija o paper no padrão intacto, valide de novo, teste seco, só depois envie</td></tr>
+<tr><td>409</td><td>Slug já existe na fila ou publicado</td><td>Não duplique. Confira similaridade e use tema e slug novos se for paper novo</td></tr>
+<tr><td>invalid</td><td>Validador barrou antes do envio</td><td>Leia o erro por campo, corrija a origem, valide e enfileire de novo</td></tr>
+<tr><td>Sem token ou pede login</td><td>Cópia velha do programa</td><td>Atualize o projeto e rode o instalador de novo por cima. Não peça nem cole token</td></tr>
+<tr><td>wait_seconds</td><td>Janela de 5 minutos ainda fechada</td><td>Espere. Não force chamada repetida</td></tr>
+<tr><td>over_capacity</td><td>Fila com 20.000 aguardando</td><td>Deixe liberar. Não apague aprovado para caber</td></tr>
+<tr><td>duplicates</td><td>Slug já na fila</td><td>Não recolocar. Confira status</td></tr>
+<tr><td>Página central 404</td><td>Paper na disciplina, central ainda não abriu</td><td>Não reenvie. Guarde link da disciplina, código e erro exato e avise a central</td></tr>
+<tr><td>Resumo parecido</td><td>Tema ou resumo perto de paper publicado</td><td>Não insista no mesmo. Faça tema novo de verdade</td></tr>
+</table>
+
+<div class="ok"><h2>Estado honesto da prova</h2>
+<p>Envio sem login já chegou à caixa de entrada em teste real e houve relatos de sent em máquinas da equipe. Publicação na disciplina funciona para paper real no padrão certo. Ainda falta prova igual para todas as máquinas e fechamento ponta a ponta até página central, PDF, LaTeX e identificador em todo caminho. Por isso devolutiva com prova ou erro exato é obrigatória. Não esconda falha e não invente sucesso.</p></div>
+
+<p>Assinado: andradepsageral2@gmail.com, 2026-12-24 19:29 America/Sao_Paulo.</p>
+</main></body></html>
