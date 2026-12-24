@@ -27,7 +27,7 @@ jobs:
               d=load(C/s); items += d if isinstance(d,list) else d.get('articles',[])
           disc_items=[]
           for k,v in (man.get('discipline_shards') or {}).items():
-              d=load(C/v); disc_items += d if isinstance(d,list) else d.get('articles',[])
+              for vv in (v if isinstance(v,list) else [v]):                   d=load(C/vv); disc_items += d if isinstance(d,list) else d.get('articles',[])
           def slug(x): return x.get('slug') or ''
           def code(x):
               for k in ('code','identifier','dragonfly_code','code_id','id'):
