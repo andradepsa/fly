@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T18:29:44Z",
+ "generated_at": "2026-12-24T18:30:04Z",
  "totals": {
-  "chegou": 16844,
-  "fila": 0,
+  "chegou": 16919,
+  "fila": 75,
   "publicado": 16844,
   "aprovado_ultima": 450,
   "reprovado_ultima": 76
@@ -49,8 +49,8 @@
    "erro": ""
   },
   "History": {
-   "chegou": 1404,
-   "fila": 0,
+   "chegou": 1429,
+   "fila": 25,
    "publicado": 1404,
    "aprovado_ultima": 18,
    "reprovado_ultima": 7,
@@ -89,8 +89,8 @@
    "erro": ""
   },
   "Literature": {
-   "chegou": 771,
-   "fila": 0,
+   "chegou": 821,
+   "fila": 50,
    "publicado": 771,
    "aprovado_ultima": 22,
    "reprovado_ultima": 28,
