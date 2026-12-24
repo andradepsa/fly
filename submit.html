@@ -1,6 +1,10 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Submeter artigo Dragonfly</title></head><body><p>Carregando…</p><script>
+window.__dgSubmit=function(){
+ return Promise.resolve({status:503,ok:false,json:function(){return Promise.resolve({ok:false,error:"Envio direto no GitHub pelo programa da equipe: python3 program/github_direct.py submit artigo.json --write. Fila local preservada, nada foi apagado."})}});
+};
 fetch('https://raw.githubusercontent.com/andradepsa/dragonfly/main/submit.html?v='+Date.now()).then(r=>r.text()).then(h=>{
 h=h.split('https://d-fly.pages.dev/resolver').join('https://andradepsa.github.io/fly/resolver.html')
-.split("fetch('/api/submit-article'").join("fetch('https://d-fly.pages.dev/api/submit-article'");
+.split("fetch('https://d-fly-teste-envio.netlify.app/api/submit-article',{method:'POST',headers:{'content-type':'application/json'},body:payload})").join("window.__dgSubmit()")
+.split("fetch('/api/submit-article',{method:'POST',headers:{'content-type':'application/json'},body:payload})").join("window.__dgSubmit()");
 document.open();document.write(h);document.close();});
 </script></body></html>
