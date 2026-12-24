@@ -1,0 +1,295 @@
+{
+ "generated_at": "2026-12-24T18:29:44Z",
+ "totals": {
+  "chegou": 16844,
+  "fila": 0,
+  "publicado": 16844,
+  "aprovado_ultima": 450,
+  "reprovado_ultima": 76
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 933,
+   "fila": 0,
+   "publicado": 933,
+   "aprovado_ultima": 44,
+   "reprovado_ultima": 6,
+   "erro": ""
+  },
+  "Portuguese": {
+   "chegou": 1065,
+   "fila": 0,
+   "publicado": 1065,
+   "aprovado_ultima": 31,
+   "reprovado_ultima": 19,
+   "erro": ""
+  },
+  "English": {
+   "chegou": 1026,
+   "fila": 0,
+   "publicado": 1026,
+   "aprovado_ultima": 17,
+   "reprovado_ultima": 8,
+   "erro": ""
+  },
+  "Chemistry": {
+   "chegou": 1092,
+   "fila": 0,
+   "publicado": 1092,
+   "aprovado_ultima": 49,
+   "reprovado_ultima": 1,
+   "erro": ""
+  },
+  "Physics": {
+   "chegou": 1439,
+   "fila": 0,
+   "publicado": 1439,
+   "aprovado_ultima": 50,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "History": {
+   "chegou": 1404,
+   "fila": 0,
+   "publicado": 1404,
+   "aprovado_ultima": 18,
+   "reprovado_ultima": 7,
+   "erro": ""
+  },
+  "Geography": {
+   "chegou": 856,
+   "fila": 0,
+   "publicado": 856,
+   "aprovado_ultima": 22,
+   "reprovado_ultima": 3,
+   "erro": ""
+  },
+  "Biology": {
+   "chegou": 2782,
+   "fila": 0,
+   "publicado": 2782,
+   "aprovado_ultima": 48,
+   "reprovado_ultima": 2,
+   "erro": ""
+  },
+  "Philosophy": {
+   "chegou": 1816,
+   "fila": 0,
+   "publicado": 1816,
+   "aprovado_ultima": 25,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Sociology": {
+   "chegou": 1028,
+   "fila": 0,
+   "publicado": 1028,
+   "aprovado_ultima": 25,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Literature": {
+   "chegou": 771,
+   "fila": 0,
+   "publicado": 771,
+   "aprovado_ultima": 22,
+   "reprovado_ultima": 28,
+   "erro": ""
+  },
+  "General Knowledge": {
+   "chegou": 1088,
+   "fila": 0,
+   "publicado": 1088,
+   "aprovado_ultima": 49,
+   "reprovado_ultima": 1,
+   "erro": ""
+  },
+  "Computer Science": {
+   "chegou": 986,
+   "fila": 0,
+   "publicado": 986,
+   "aprovado_ultima": 49,
+   "reprovado_ultima": 1,
+   "erro": ""
+  },
+  "Game": {
+   "chegou": 558,
+   "fila": 0,
+   "publicado": 558,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
+   "erro": ""
+  }
+ },
+ "alerts": [
+  "Mathematics: 6 reprovado(s) na ultima rodada",
+  "Portuguese: 19 reprovado(s) na ultima rodada",
+  "English: 8 reprovado(s) na ultima rodada",
+  "Chemistry: 1 reprovado(s) na ultima rodada",
+  "History: 7 reprovado(s) na ultima rodada",
+  "Geography: 3 reprovado(s) na ultima rodada",
+  "Biology: 2 reprovado(s) na ultima rodada",
+  "Literature: 28 reprovado(s) na ultima rodada",
+  "General Knowledge: 1 reprovado(s) na ultima rodada",
+  "Computer Science: 1 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Auto battlers as delegated agency: shop choices, trait thresholds, interest pricing, formation geometry",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-ijmTn2X3TIYq",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T17:54:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/auto-battler-design-draft-synergy-economy-positioning-shared-pool/"
+  },
+  {
+   "titulo": "English for Analytical Chemists: Method Validation, Detection Limits and Laboratory Reports",
+   "disciplina": "English",
+   "codigo": "Dragonfly-UTcE88Cur6JF",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:08:04Z",
+   "url": "https://andradepsa.github.io/fly/articles/analytical-chemists-english-method-validation-detection-limits/"
+  },
+  {
+   "titulo": "Shark Sighting Beach Notices in English: Closures, Patrol Drones and Reopening Criteria",
+   "disciplina": "English",
+   "codigo": "Dragonfly-XWAWKjc5SPMN",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:07:16Z",
+   "url": "https://andradepsa.github.io/fly/articles/shark-sighting-beach-notices-english-closures-patrol-drones-reopening/"
+  },
+  {
+   "titulo": "Measles Exposure Letters in English: School Notifications, Immunity Records and Exclusion Periods",
+   "disciplina": "English",
+   "codigo": "Dragonfly-KEx5JyMmDFRO",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:07:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/measles-exposure-letters-english-schools-immunity-records-exclusion-periods/"
+  },
+  {
+   "titulo": "Legionella Water System Notices in English: Cooling Towers, Flushing Regimes and Tenant Alerts",
+   "disciplina": "English",
+   "codigo": "Dragonfly-KnUc1O6tpIST",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:06:50Z",
+   "url": "https://andradepsa.github.io/fly/articles/legionella-water-system-notices-english-cooling-towers-flushing-regimes/"
+  },
+  {
+   "titulo": "Dust Storm Driving Warnings in English: Visibility Collapse, Pull-Over Rules and Lights-Off Advice",
+   "disciplina": "English",
+   "codigo": "Dragonfly-mifyM2OnLftk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:06:32Z",
+   "url": "https://andradepsa.github.io/fly/articles/dust-storm-driving-warnings-english-visibility-pull-over-lights/"
+  },
+  {
+   "titulo": "Hurricane Evacuation Orders in English: Storm-Surge Zones, Contraflow and Reentry Permits",
+   "disciplina": "English",
+   "codigo": "Dragonfly-PPHgvEb3opJV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:06:22Z",
+   "url": "https://andradepsa.github.io/fly/articles/hurricane-evacuation-orders-english-storm-surge-zones-reentry-permits/"
+  },
+  {
+   "titulo": "Tornado Shelter Instructions in English: Interior Rooms, Sirens and Mobile-Home Evacuation",
+   "disciplina": "English",
+   "codigo": "Dragonfly-xBSH01OHAVt4",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:06:12Z",
+   "url": "https://andradepsa.github.io/fly/articles/tornado-shelter-instructions-english-interior-rooms-warning-sirens/"
+  },
+  {
+   "titulo": "Hailstorm Alerts in English: Crop Damage, Vehicle Shelter and Roof Inspection Advice",
+   "disciplina": "English",
+   "codigo": "Dragonfly-igLW8kKH3hDo",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:06:03Z",
+   "url": "https://andradepsa.github.io/fly/articles/hailstorm-alerts-english-crop-damage-vehicle-shelter-roof-inspection/"
+  },
+  {
+   "titulo": "Blizzard Travel Advisories in English: Whiteout Visibility, Road Bans and Stranded Motorists",
+   "disciplina": "English",
+   "codigo": "Dragonfly-KqFrtprerx03",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:05:51Z",
+   "url": "https://andradepsa.github.io/fly/articles/blizzard-travel-advisories-english-whiteout-visibility-stranded-motorists/"
+  },
+  {
+   "titulo": "Landslide Warning Notices in English: Slope Movement, Evacuation Routes and Road Closures",
+   "disciplina": "English",
+   "codigo": "Dragonfly-DidhwclUNR16",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:05:42Z",
+   "url": "https://andradepsa.github.io/fly/articles/landslide-warning-notices-english-slope-movement-evacuation-roads/"
+  },
+  {
+   "titulo": "Backup Restoration Testers in English: Recovery Objectives, Isolated Restores and Failure Logs",
+   "disciplina": "English",
+   "codigo": "Dragonfly-iNL2QSx9OOwd",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T20:05:33Z",
+   "url": "https://andradepsa.github.io/fly/articles/backup-restoration-testers-english-recovery-objectives-isolated-restores/"
+  }
+ ],
+ "ok": false
+}

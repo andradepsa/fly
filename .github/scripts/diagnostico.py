@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""Diagnostico Dragonfly, programa unico que recebe, so leitura.
+Rastreia pelo codigo identificador o caminho do paper em cada etapa:
+chegou na fila, na fila agora, aprovado, reprovado, publicado, codigo
+registrado. Gera diagnostico.json pronto para diagnostico.html.
+Nao mexe no programa de publicacao nem para a producao."""
+import json, os, urllib.request
+from datetime import datetime, timezone
+DISC=[("Mathematics","mathematics"),("Portuguese","portuguese"),("English","english"),("Chemistry","chemistry"),("Physics","physics"),("History","history"),("Geography","geography"),("Biology","biology"),("Philosophy","philosophy"),("Sociology","sociology"),("Literature","literature"),("General Knowledge","general-knowledge"),("Computer Science","computer-science"),("Game","game")]
+def get(url):
+    req=urllib.request.Request(url,headers={"Accept":"application/vnd.github+json","User-Agent":"dragonfly-diagnostico"})
+    t=os.environ.get("GH_TOKEN","")
+    if t and "api.github.com" in url: req.add_header("Authorization","Bearer "+t)
+    with urllib.request.urlopen(req,timeout=60) as r: return json.load(r)
+def main():
+    index=get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json")
+    by=index.get("by_discipline") or {}
+    rows={}; alerts=[]; totals={"chegou":0,"fila":0,"publicado":0,"aprovado_ultima":0,"reprovado_ultima":0}
+    for name,slug in DISC:
+        try:
+            listing=get(f"https://api.github.com/repos/andradepsa/dragonfly-{slug}/contents/article-inbox")
+            fila=sum(1 for f in listing if f.get("type")=="file" and f["name"].lower().endswith(".json"))
+        except Exception as e:
+            if "404" in str(e): fila=0
+            else: raise
+        pub=int(by.get(name) or 0); apr=rej=0; erro=""
+        try:
+            rep=get(f"https://raw.githubusercontent.com/andradepsa/dragonfly-{slug}/main/latest-report.json")
+            apr=len(rep.get("approved") or []); r=rep.get("rejected") or 0
+            rej=len(r) if isinstance(r,list) else int(r or 0)
+            erro=(rep.get("code_error") or "") or (rep.get("showcase_error") or "")
+        except Exception as e: erro="relatorio nao lido: "+str(e)[:120]
+        rows[name]={"chegou":pub+fila,"fila":fila,"publicado":pub,"aprovado_ultima":apr,"reprovado_ultima":rej,"erro":erro}
+        totals["chegou"]+=pub+fila; totals["fila"]+=fila; totals["publicado"]+=pub
+        totals["aprovado_ultima"]+=apr; totals["reprovado_ultima"]+=rej
+        if rej: alerts.append(f"{name}: {rej} reprovado(s) na ultima rodada")
+        if erro: alerts.append(f"{name}: {erro}")
+        if fila>200: alerts.append(f"{name}: fila alta, {fila} esperando")
+    latest=[]
+    for a in (index.get("latest") or [])[:20]:
+        code=a.get("code") or ""
+        latest.append({"titulo":a.get("title",""),"disciplina":a.get("discipline",""),
+          "codigo":"Dragonfly-"+code if code else "sem codigo",
+          "etapas":["chegou na fila","aprovado","publicado","codigo registrado" if code else "codigo faltando"],
+          "publicado_em":a.get("published_at",""),
+          "url":"https://andradepsa.github.io/fly/articles/"+a.get("slug","")+"/"})
+        if not code: alerts.append("Paper publicado sem codigo: "+a.get("slug",""))
+    out={"generated_at":datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+         "totals":totals,"disciplines":rows,"alerts":alerts,"latest":latest,
+         "ok":len(alerts)==0}
+    open("diagnostico.json","w",encoding="utf-8").write(json.dumps(out,ensure_ascii=False,indent=1)+"\n")
+    print(json.dumps({"totals":totals,"alerts":alerts},ensure_ascii=False))
+if __name__=="__main__": main()
