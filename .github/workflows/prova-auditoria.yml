@@ -13,53 +13,48 @@ jobs:
           repository: andradepsa/dragonfly
           path: central
           fetch-depth: 1
-      - name: Auditar tudo v2
+      - name: Auditar tudo v3
         shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          import json,re,urllib.request,urllib.error,collections,pathlib,concurrent.futures
+          import json,re,os,urllib.request,collections,pathlib
           C=pathlib.Path('central')
-          def load(p):
-              try: return json.loads(pathlib.Path(p).read_text(errors='ignore'))
-              except Exception as e: return {'_erro':str(e)}
+          def load(p): return json.loads(pathlib.Path(p).read_text(errors='ignore'))
           man=load(C/'articles-index.json'); items=[]
           for s in man.get('shards',[]):
               d=load(C/s); items += d if isinstance(d,list) else d.get('articles',[])
-          cat={x.get('slug'):x for x in items if x.get('slug')}
-          data={}; erros=collections.defaultdict(list); urls=[]
-          for p in sorted((C/'data').glob('*.json')):
-              try: a=json.loads(p.read_text(errors='ignore'))
-              except Exception as e: erros['json_invalido'].append(p.name); continue
-              data[p.stem]=a
-              for f in ('title','abstract','author','keywords','sections'):
-                  if not a.get(f): erros['sem_'+f].append(p.stem)
-              for f in ('pdf_url','tex_url','latex_url'):
-                  if a.get(f): urls.append((f,p.stem,a[f]))
-              if not a.get('pdf_url'): erros['sem_pdf_url'].append(p.stem)
-              if not (a.get('tex_url') or a.get('latex_url')): erros['sem_tex_url'].append(p.stem)
-          def head(t):
-              f,s,u=t
-              try:
-                  req=urllib.request.Request(u,method='HEAD',headers={'User-Agent':'Mozilla/5.0'})
-                  with urllib.request.urlopen(req,timeout=20) as r: return (f,s,u,r.status)
-              except urllib.error.HTTPError as e: return (f,s,u,e.code)
-              except Exception as e: return (f,s,u,str(e))
-          with concurrent.futures.ThreadPoolExecutor(48) as ex: res=list(ex.map(head,urls))
-          bad=[r for r in res if r[3]!=200]
-          rmap=load(C/'resolver-map.json'); rmap2=load(C/'resolve-map.json')
-          def mapstats(m):
-              vals=list(m.values()) if isinstance(m,dict) else []
-              slugs=[v if isinstance(v,str) else (v.get('slug') or v.get('url') or '') for v in vals]
-              slugs=[re.sub(r'.*/articles/','',s).strip('/') for s in slugs]
-              return {'entradas':len(m) if hasattr(m,'__len__') else None,'slugs_distintos':len(set(slugs)),'catalogo_sem_codigo_no_mapa':len(set(cat)-set(slugs)),'ex_sem_codigo':sorted(set(cat)-set(slugs))[:15],'mapa_sem_catalogo':len(set(slugs)-set(cat)),'ex_mapa_sem_catalogo':sorted(set(slugs)-set(cat))[:15]}
+          cat={x['slug']:x for x in items if x.get('slug')}
+          data={p.stem:load(p) for p in (C/'data').glob('*.json')}
           repos=['mathematics','portuguese','english','chemistry','physics','history','geography','biology','philosophy','sociology','literature','general-knowledge','computer-science','game']
-          src=[]; por={}
+          trees={}; src=[]; por={}
           for r in repos:
-              try:
-                  req=urllib.request.Request(f'https://raw.githubusercontent.com/andradepsa/dragonfly-{r}/main/articles.json',headers={'User-Agent':'prova'})
-                  d=json.loads(urllib.request.urlopen(req,timeout=60).read()); lst=d if isinstance(d,list) else next((d[k] for k in ('articles','papers','items') if isinstance(d.get(k),list)),[])
-                  por[r]=len(lst); src+=lst
-              except Exception as e: por[r]='ERRO '+str(e)
+              h={'User-Agent':'prova','Accept':'application/vnd.github+json'}
+              if os.environ.get('GH_TOKEN'): h['Authorization']='Bearer '+os.environ['GH_TOKEN']
+              req=urllib.request.Request(f'https://api.github.com/repos/andradepsa/dragonfly-{r}/git/trees/main?recursive=1',headers=h)
+              d=json.loads(urllib.request.urlopen(req,timeout=60).read()); trees[r]={'paths':{x['path'] for x in d.get('tree',[])},'truncated':d.get('truncated'),'n':len(d.get('tree',[]))}
+              req=urllib.request.Request(f'https://raw.githubusercontent.com/andradepsa/dragonfly-{r}/main/articles.json',headers={'User-Agent':'prova'})
+              d=json.loads(urllib.request.urlopen(req,timeout=60).read()); lst=d if isinstance(d,list) else next((d[k] for k in ('articles','papers','items') if isinstance(d.get(k),list)),[])
+              por[r]=len(lst); src+=lst
+          bad=[]; fora=[]
+          for slug,a in data.items():
+              for f in ('pdf_url','tex_url','latex_url'):
+                  u=a.get(f)
+                  if not u: continue
+                  m=re.match(r'https://andradepsa\.github\.io/dragonfly-([^/]+)/(.+)',u)
+                  if not m: fora.append((f,slug,u)); continue
+                  if m.group(2) not in trees.get(m.group(1),{}).get('paths',set()): bad.append((f,slug,u))
+          rmap=load(C/'resolver-map.json')
+          def slugof(v): return re.sub(r'.*/articles/','',v if isinstance(v,str) else '').strip('/')
+          pares={}; sem_mapa=[]; divergente=[]
+          for slug,x in cat.items():
+              c=x.get('code') or ''
+              if not c or c not in rmap: sem_mapa.append((slug,c))
+              elif slugof(rmap[c])!=slug: divergente.append((slug,c,rmap[c]))
+              else: pares[slug]=c
+          codes=[x.get('code') for x in cat.values() if x.get('code')]
           src_slugs=[x.get('slug') for x in src if isinstance(x,dict) and x.get('slug')]
+          src_codes={x.get('slug'):x.get('code') for x in src if isinstance(x,dict) and x.get('slug')}
           def live(url):
               try:
                   req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
@@ -67,18 +62,18 @@ jobs:
                       b=resp.read(300000).decode('utf-8','ignore')
                       return {'status':resp.status,'final':resp.url,'titulo':(re.search(r'<title>(.*?)</title>',b,re.S).group(1)[:100] if '<title>' in b else ''),'abstract':'Abstract' in b,'keywords':'Keywords' in b}
               except Exception as e: return {'erro':str(e)}
-          codigos=list(rmap.keys())[:3] if isinstance(rmap,dict) else []
+          amostra=list(cat)[:2]; cod=list(pares.values())[:3]
           print(json.dumps({
            'manifest_total':man.get('total'),'catalogo':len(items),'slugs_unicos':len(cat),'data_json':len(data),
-           'catalogo_sem_data':len(set(cat)-set(data)),'data_sem_catalogo':len(set(data)-set(cat)),
-           'amostra_item_catalogo':items[0] if items else None,
-           'origem_por_disciplina':por,'origem_total':len(src),'origem_slugs_unicos':len(set(src_slugs)),
-           'origem_sem_central':len(set(src_slugs)-set(cat)),'ex_origem_sem_central':sorted(set(src_slugs)-set(cat))[:15],
+           'codigos_catalogo':len(codes),'codigos_unicos':len(set(codes)),'sem_codigo':len(cat)-len(codes),
+           'pares_url_codigo_resolvendo':len(pares),'sem_mapa_ou_codigo':len(sem_mapa),'ex_sem_mapa':sem_mapa[:15],
+           'codigo_aponta_outro_slug':len(divergente),'ex_divergente':divergente[:15],
+           'resolver_entradas':len(rmap),'resolver_slugs_distintos':len({slugof(v) for v in rmap.values()}),
+           'origem_total':len(src),'origem_slugs_unicos':len(set(src_slugs)),'origem_sem_central':len(set(src_slugs)-set(cat)),
            'central_sem_origem':len(set(cat)-set(src_slugs)),'ex_central_sem_origem':sorted(set(cat)-set(src_slugs))[:15],
-           'resolver_map':mapstats(rmap),'resolve_map':mapstats(rmap2),
-           'pdf_tex_urls_conferidas':len(res),'pdf_tex_quebradas':len(bad),
-           'pdf_quebrados':len([r for r in bad if r[0]=='pdf_url']),'tex_quebrados':len([r for r in bad if r[0]!='pdf_url']),
-           'ex_quebrados':bad[:20],
-           'erros_data':{k:{'n':len(v),'ex':v[:10]} for k,v in sorted(erros.items())},
-           'ao_vivo':{u:live(u) for u in ['https://andradepsa.github.io/fly/']+[f'https://andradepsa.github.io/fly/r/Dragonfly-{c}' for c in codigos]+[f'https://d-fly.pages.dev/r/Dragonfly-{c}' for c in codigos[:1]]+[f'https://andradepsa.github.io/fly/articles/{s}/' for s in list(cat)[:2]]+[f'https://d-fly.pages.dev/articles/{s}/' for s in list(cat)[:1]]}
+           'codigo_origem_diverge_central':len([s for s in cat if src_codes.get(s) and cat[s].get('code') and src_codes[s]!=cat[s]['code']]),
+           'arvores':{r:{'n':v['n'],'truncated':v['truncated']} for r,v in trees.items()},
+           'pdf_tex_fora_padrao':len(fora),'ex_fora':fora[:10],
+           'pdf_tex_ausentes_na_origem':len(bad),'pdf_ausentes':len([b for b in bad if b[0]=='pdf_url']),'tex_ausentes':len([b for b in bad if b[0]!='pdf_url']),'ex_ausentes':bad[:20],
+           'ao_vivo':{u:live(u) for u in ['https://andradepsa.github.io/fly/']+[f'https://andradepsa.github.io/fly/r/Dragonfly-{c}' for c in cod]+[f'https://d-fly.pages.dev/r/Dragonfly-{c}' for c in cod[:1]]+[f'https://andradepsa.github.io/fly/articles/{s}/' for s in amostra]+[f'https://d-fly.pages.dev/articles/{s}/' for s in amostra[:1]]}
           },ensure_ascii=False,indent=1))
