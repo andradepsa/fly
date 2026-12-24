@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><title>fly</title></head>
+<head><meta charset="utf-8"><title>Dragonfly</title></head>
 <body>
 <script>
-fetch('/fly/index.html').then(function(r){return r.text();}).then(function(h){document.open();document.write(h);document.close();});
+fetch('/fly/index.html?v='+Date.now()).then(function(r){return r.text();}).then(function(h){document.open();document.write(h);document.close();});
 </script>
 </body>
 </html>
