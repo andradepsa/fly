@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Dragonfly Identifier Resolver</title></head><body><p>Loading…</p><script>
+fetch('https://raw.githubusercontent.com/andradepsa/dragonfly/main/resolver.html?v='+Date.now()).then(r=>r.text()).then(h=>{
+h=h.split('fetch("/resolve-map.json"').join('fetch("https://raw.githubusercontent.com/andradepsa/dragonfly/main/resolve-map.json"')
+.split('fetch("/api/register"').join('fetch("https://d-fly.pages.dev/api/register"')
+.split('https://d-fly.pages.dev/resolver.html').join('https://andradepsa.github.io/fly/resolver.html');
+document.open();document.write(h);document.close();});
+</script></body></html>
