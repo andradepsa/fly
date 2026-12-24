@@ -1,7 +1,19 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><title>Dragonfly Identifier Resolver</title></head><body><p>Loading…</p><script>
+window.__dgRegister=function(u){
+ return Promise.all(["resolve-map.json","resolver-map.json","data/registered-urls.json"].map(function(n){
+  return fetch("https://raw.githubusercontent.com/andradepsa/dragonfly/main/"+n).then(function(r){return r.ok?r.json():{}}).catch(function(){return{}});
+ })).then(function(maps){
+  for(var i=0;i<maps.length;i++)for(var k in maps[i]){var v=maps[i][k];var url=typeof v==="string"?v:v.url;
+   if(url===u)return{ok:true,json:function(){return Promise.resolve({code:"Dragonfly-"+k.replace(/^Dragonfly-/,""),url:u,title:(v&&v.title)||u,existing:true,resolver:"https://andradepsa.github.io/fly/resolver.html"})}};}
+  return{ok:false,json:function(){return Promise.resolve({error:"URL nova: cadastro direto no GitHub pelo programa da equipe: python3 program/github_direct.py register "+u+" --write (sem depender da pagina antiga)"})}};
+ });
+};
 fetch('https://raw.githubusercontent.com/andradepsa/dragonfly/main/resolver.html?v='+Date.now()).then(r=>r.text()).then(h=>{
 h=h.split('fetch("/resolve-map.json"').join('fetch("https://raw.githubusercontent.com/andradepsa/dragonfly/main/resolve-map.json"')
-.split('fetch("/api/register"').join('fetch("https://d-fly.pages.dev/api/register"')
-.split('https://d-fly.pages.dev/resolver.html').join('https://andradepsa.github.io/fly/resolver.html');
+.split('fetch("/api/register",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({url:u,website:document.getElementById("dg-website").value})})').join('window.__dgRegister(u)')
+.split('https://d-fly.pages.dev/resolver.html').join('https://andradepsa.github.io/fly/resolver.html')
+.split('https://d-fly.pages.dev/api/register').join('program/github_direct.py register URL --write')
+.split('https://d-fly.pages.dev/api/resolve/').join('https://raw.githubusercontent.com/andradepsa/dragonfly/main/resolve-map.json (codigo ')
+.split('https://d-fly.pages.dev/api/search/').join('https://andradepsa.github.io/fly/resolver.html?code=');
 document.open();document.write(h);document.close();});
 </script></body></html>
