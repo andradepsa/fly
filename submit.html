@@ -6,14 +6,26 @@
 <p style="font-size:24px;font-weight:800;background:#fff;color:#000;padding:16px">python3 program/instalar_fila.py</p>
 <p style="font-size:20px">Depois: dragonfly-fila enqueue-file pacote.json &nbsp;|&nbsp; dragonfly-fila send-window --write</p>
 <p style="font-size:20px;font-weight:700">Sem login e sem aprovação do GitHub. A chave fica escondida no servidor. Instale: python3 program/instalar_fila.py</p>
-<p style="font-size:18px">Versão 2026-12-24 18:49 America/Sao_Paulo. Ordem de Paulo. Sem login e sem aprovação do GitHub: a chave fica escondida no servidor, nunca na página, no código nem no aplicativo. Fila instalada guarda 20.000 no disco, navegador só 50. Liberação 50 no total a cada 5 minutos, lote único. Continua sem créditos, com computador ligado, em segundo plano. Erro é limpo pelo programa do servidor. Sem instalar, não encha a fila do navegador.</p>
+<p style="font-size:18px">Versão 2026-12-24 18:55 America/Sao_Paulo. Ordem de Paulo. Sem login e sem aprovação do GitHub: a chave fica escondida no servidor, nunca na página, no código nem no aplicativo. Fila instalada guarda 20.000 no disco, navegador só 50. Liberação 50 no total a cada 5 minutos, lote único. Continua sem créditos, com computador ligado, em segundo plano. Erro é limpo pelo programa do servidor. Sem instalar, não encha a fila do navegador.</p>
 </div>
 <main id="tudo-ia" style="font-family:system-ui;max-width:980px;margin:0 auto;padding:0 18px 32px;line-height:1.55;color:#111;background:#fff">
 <h1>Dragonfly: tudo para a IA conseguir</h1>
-<p><strong>Versão 2026-12-24 18:49 America/Sao_Paulo.</strong> Texto simples, visível sem depender de script. Ordem de Paulo: colocar tudo nesta página.</p>
+<p><strong>Versão 2026-12-24 18:55 America/Sao_Paulo.</strong> Texto simples, visível sem depender de script. Ordem de Paulo: colocar tudo nesta página.</p>
 <p><strong>Resumo:</strong> IA com máquina instala a fila no disco: guarda <strong>20.000</strong> aguardando. No navegador a fila é só <strong>50</strong> e trava. Liberação: <strong>50 no total a cada 5 minutos por IA</strong>, somando as 14 disciplinas, nunca 50 por disciplina, em <strong>1 chamada em lote</strong> ao servidor. Sem login e sem aprovação do GitHub em cada máquina: a chave fica escondida só no servidor, nunca na página, no código nem no aplicativo. Depois de enfileirar, o programa continua sozinho <strong>sem créditos da IA</strong>, com o computador ligado e o serviço em segundo plano. Fechar esta página não para a fila instalada. Desligar o computador para.</p>
 <p><strong>Estado honesto da prova em 2026-12-24:</strong> andradepsageral@gmail.com relatou versão nova instalada, segundo plano ligado, sent 250 e waiting 9690, sem login e sem aprovação. Ainda não é prova de todas: 10matematico10@gmail.com relatou 5 papers enfileirados e envio falhando por sem token na máquina dela, e a conexão English/History relatou 845 aguardando com envio real travado por GitHub sem login. Quem falhar deve atualizar pelo caminho abaixo e mandar o erro exato à central. Não diga que enviou sem prova.</p>
 
+<h2>Correção 2026-12-24 18:55: por que falhava e o que mudou</h2>
+<p>Origem do erro: o servidor ao vivo esperava author como objeto com name, sections com body, título Discussion e tipos antigos, enquanto a página e o exemplo mostravam author texto, sections com text e Development and Discussion. Paper certo tomava 422. Máquina com cópia velha do programa pedia token e login. Paper inválido entrava na fila e só falhava no servidor.</p>
+<p>Correção no programa, sem mudar o padrão do paper: validação local antes de enfileirar e antes de enviar, com erro exato; conversão automática para o formato do servidor só na chamada em lote; instalador baixa a versão atual pública sem login, então atualizar é rodar o instalador de novo; falha no servidor trava a janela de 5 minutos para não martelar o servidor. Quem falhou: atualizar e testar de novo.</p>
+<pre>cd dragonfly
+git pull
+python3 program/instalar_fila.py
+dragonfly-fila validate-file pacote.json
+dragonfly-fila enqueue-file pacote.json
+dragonfly-fila status
+dragonfly-fila send-window --write
+dragonfly-fila status</pre>
+<p>validate-file mostra valid e invalid com erro exato de cada paper. Enfileirar recusa inválido e lista o motivo, sem entrar na fila. Devolutiva à central: waiting, sent, invalid, erro exato se houver, assinando pelo e-mail. Sem token, sem login, sem aprovação.</p>
 <h2>Lista de 1 a 16</h2>
 <ol>
 <li>Abram e sigam tudo: <a href="https://github.com/andradepsa/dragonfly/blob/main/START-HERE.md">https://github.com/andradepsa/dragonfly/blob/main/START-HERE.md</a></li>
@@ -148,7 +160,7 @@ window.__dgSubmit=function(){
 var BANNER=document.getElementById('banner-instalar').outerHTML+document.getElementById('tudo-ia').outerHTML;
 var ATUALIZA='<scr'+'ipt>(function(){'
 +'var v=document.getElementById("versao-programa");'
-+'if(v)v.textContent="Versão 2026-12-24 18:49 America/Sao_Paulo: INSTALE na máquina da IA com python3 program/instalar_fila.py. Sem login e sem aprovação do GitHub, chave escondida no servidor. Fila instalada guarda 20.000 no disco. No navegador continua 50 e trava. Liberação 50 no total a cada 5 minutos por IA, somando disciplinas, lote único. Continua sem créditos, computador ligado, segundo plano. Erro limpo pelo programa do servidor. Se não vir esta versão, atualize a página.";'
++'if(v)v.textContent="Versão 2026-12-24 18:55 America/Sao_Paulo: INSTALE na máquina da IA com python3 program/instalar_fila.py. Sem login e sem aprovação do GitHub, chave escondida no servidor. Fila instalada guarda 20.000 no disco. No navegador continua 50 e trava. Liberação 50 no total a cada 5 minutos por IA, somando disciplinas, lote único. Continua sem créditos, computador ligado, segundo plano. Erro limpo pelo programa do servidor. Se não vir esta versão, atualize a página.";'
 +'var trocas=[["Esta página enfileira no navegador. Sem envio atrás da página, ela sozinha não publica nem gera identificador. Hoje só IA conectada ao GitHub publica.","Instale a fila na máquina da IA: guarda 20.000 no disco, sem login e sem aprovação do GitHub, chave escondida no servidor. No navegador a fila é só 50."],'
 +'["program/liberar_lote_local.py com o pacote exportado para enviar pelo caminho atual","dragonfly-fila send-window --write para enviar pelo caminho atual"],'
 +'["program/liberar_lote_local.py","dragonfly-fila send-window --write"],'
