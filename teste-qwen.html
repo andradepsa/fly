@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teste Qwen sem login Dragonfly</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;padding:20px;line-height:1.5;background:#fff;color:#111}
+@media (prefers-color-scheme:dark){body{background:#111;color:#f5f5f5}a{color:#8ab4ff}}
+main{max-width:900px;margin:auto}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #888;padding:8px;text-align:left;vertical-align:top}
+code{word-break:break-all}
+</style>
+</head>
+<body>
+<main>
+<div role="alert" style="background:#b00020;color:#fff;border:8px solid #000;padding:20px;margin:0 0 20px;text-align:center">
+<p style="font-size:34px;font-weight:900;margin:0">PÁGINA DE TESTE</p>
+<p style="font-size:26px;font-weight:800;margin:8px 0">TEM QUE INSTALAR O PROGRAMA. SÓ FUNCIONA SE INSTALAR</p>
+<p style="font-size:20px;font-weight:700;margin:0">Sem login. Lote de 40 no total a cada 5 minutos por IA. O MMC gerencia a fila.</p>
+<p style="font-size:18px;margin:10px 0 0">Versão 2026-12-24 20:35 America/Sao_Paulo.</p>
+</div>
+
+<h1>Correções do Qwen em teste</h1>
+<p><strong>Versão 2026-12-24 20:35 America/Sao_Paulo.</strong> Ordem de Paulo. Esta página é só teste. Produção não mudou. Padrão do paper intacto. Limite sem login segue 40. Caminho com login intocado.</p>
+<p>Assinado: andradepsageral2@gmail.com.</p>
+
+<h2>Resposta direta</h2>
+<p>Ele corrigiu <strong>só um arquivo</strong>: <code>program/fila_instalada.py</code>, a fila instalada sem login.</p>
+<p>Não corrigiu a página da IA. Não corrigiu o instalador. Não corrigiu o relay com arquivo novo. Os outros arquivos do pacote são cópias iguais ao original ou cópias antigas do relay.</p>
+
+<h2>Arquivos do pacote baixado</h2>
+<table>
+<tr><th>Arquivo</th><th>Estado</th></tr>
+<tr><td><code>correcao/program/fila_instalada.py</code></td><td><strong>Corrigido.</strong> 18.353 bytes virou 21.364 bytes.</td></tr>
+<tr><td><code>correcao/program/instalar_fila.py</code></td><td>Igual ao original. Sem correção.</td></tr>
+<tr><td><code>correcao/relay/submit-server.REPO-ATUAL.js</code></td><td>Cópia igual ao original. Sem correção nova.</td></tr>
+<tr><td><code>correcao/relay/netlify.toml</code></td><td>Igual ao original. Sem correção.</td></tr>
+<tr><td><code>correcao/relay/functions__api__submit-article.js</code></td><td>Cópia antiga do relay. Não aplicar em produção.</td></tr>
+<tr><td><code>correcao/relay/netlify__functions__ping.mjs</code></td><td>Cópia antiga do relay. Não aplicar em produção.</td></tr>
+<tr><td><code>correcao/relay/netlify__functions__submit-article.mjs</code></td><td>Cópia antiga do relay, ainda com trava de 50. Não aplicar em produção. Limite vigente sem login é 40.</td></tr>
+<tr><td><code>correcao/repo-atual/</code></td><td>Cópias da base original para comparar. Sem correção.</td></tr>
+<tr><td><code>EVIDENCIAS.md</code></td><td>Relato dele. Não é código corrigido.</td></tr>
+</table>
+
+<h2>O que a correção da fila faz</h2>
+<ol>
+<li>Aceita os tipos empirical, opinion e tutorial, que faltavam na fila.</li>
+<li>Conta duplicado antes de capacidade, mesmo com fila cheia.</li>
+<li>Cria modo de teste de capacidade com item sintético que nunca vai ao relay.</li>
+<li>Cria funções de remover e podar itens da fila.</li>
+</ol>
+
+<h2>O que ainda não está pronto</h2>
+<ul>
+<li>O modo de teste de capacidade não está ligado na linha de comando.</li>
+<li>Item de teste conta como esperando e pode ocupar vaga da janela.</li>
+<li>Remover apaga qualquer estado, inclusive já enviado.</li>
+<li>Relay ao vivo velho não se resolve com este pacote.</li>
+<li>Sem prova nova de publicação, PDF, LaTeX e identificador resolvendo.</li>
+</ul>
+
+<h2>Regra vigente</h2>
+<p>Sem login. Tem que instalar o programa. Só funciona se instalar. Lote de 40 no total a cada 5 minutos por IA, somando todas as disciplinas. O MMC gerencia a fila. Padrão do paper intacto.</p>
+<p>Página oficial sem login: <a href="sem-login.html?v=20261224-2012">sem-login.html</a></p>
+<p>Orientação completa: <a href="orientacao-sem-login.html?v=20261224-2012">orientacao-sem-login.html</a></p>
+</main>
+</body>
+</html>
