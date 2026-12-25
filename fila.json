@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:00:20Z",
+ "generated_at": "2026-12-25T02:57:32Z",
  "disciplines": {
   "Mathematics": {
    "chegou": 967,
@@ -7,14 +7,14 @@
    "publicado": 967
   },
   "Portuguese": {
-   "chegou": 1073,
+   "chegou": 1090,
    "fila": 0,
-   "publicado": 1073
+   "publicado": 1090
   },
   "English": {
-   "chegou": 1214,
+   "chegou": 1224,
    "fila": 0,
-   "publicado": 1214
+   "publicado": 1224
   },
   "Chemistry": {
    "chegou": 1094,
@@ -27,9 +27,9 @@
    "publicado": 1439
   },
   "History": {
-   "chegou": 1794,
-   "fila": 30,
-   "publicado": 1764
+   "chegou": 1785,
+   "fila": 0,
+   "publicado": 1785
   },
   "Geography": {
    "chegou": 928,
@@ -52,9 +52,9 @@
    "publicado": 1029
   },
   "Literature": {
-   "chegou": 960,
+   "chegou": 964,
    "fila": 0,
-   "publicado": 960
+   "publicado": 964
   },
   "General Knowledge": {
    "chegou": 1089,
@@ -68,13 +68,13 @@
   },
   "Game": {
    "chegou": 618,
-   "fila": 5,
-   "publicado": 613
+   "fila": 0,
+   "publicado": 618
   }
  },
  "totals": {
-  "chegou": 18169,
-  "fila": 35,
-  "publicado": 18134
+  "chegou": 18191,
+  "fila": 0,
+  "publicado": 18191
  }
 }
