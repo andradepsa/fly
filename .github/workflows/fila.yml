@@ -10,10 +10,11 @@ permissions:
   contents: write
 concurrency:
   group: fila-papers
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   contar:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - name: Contar fila e publicados
@@ -30,4 +31,4 @@ jobs:
           git config user.email "andradepsageral2@gmail.com"
           git add fila.json
           git commit -m "Fila de papers: fila.json atualizado. andradepsageral2@gmail.com"
-          git push
+          git push || { git pull --rebase origin main && git push; }

@@ -28,12 +28,21 @@ def get(url):
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if token and "api.github.com" in url:
         req.add_header("Authorization", "Bearer " + token)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    last=None
+    for _ in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return json.load(r)
+        except Exception as e:
+            last=e
+    raise last
 
 
 def main():
-    index = get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json")
+    try:
+        index = get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json")
+    except Exception as e:
+        index = {"by_discipline": {}, "index_error": str(e)[:120]}
     by = index.get("by_discipline") or {}
     rows, totals = {}, {"chegou": 0, "fila": 0, "publicado": 0}
     for name, slug in DISC:

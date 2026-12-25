@@ -11,9 +11,17 @@ def get(url):
     req=urllib.request.Request(url,headers={"Accept":"application/vnd.github+json","User-Agent":"dragonfly-diagnostico"})
     t=os.environ.get("GH_TOKEN","")
     if t and "api.github.com" in url: req.add_header("Authorization","Bearer "+t)
-    with urllib.request.urlopen(req,timeout=60) as r: return json.load(r)
+    last=None
+    for _ in range(3):
+        try:
+            with urllib.request.urlopen(req,timeout=15) as r: return json.load(r)
+        except Exception as e: last=e
+    raise last
 def main():
-    index=get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json")
+    try:
+        index=get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json")
+    except Exception as e:
+        index={"by_discipline":{},"latest":[],"index_error":str(e)[:120]}
     by=index.get("by_discipline") or {}
     rows={}; alerts=[]; totals={"chegou":0,"fila":0,"publicado":0,"aprovado_ultima":0,"reprovado_ultima":0}
     for name,slug in DISC:
