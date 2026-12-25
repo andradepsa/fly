@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-25T03:14:00Z",
+ "generated_at": "2026-12-25T10:48:40Z",
  "totals": {
-  "chegou": 18240,
-  "fila": 34,
-  "publicado": 18206,
-  "aprovado_ultima": 112,
-  "reprovado_ultima": 54
+  "chegou": 18609,
+  "fila": 0,
+  "publicado": 18609,
+  "aprovado_ultima": 93,
+  "reprovado_ultima": 46
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 969,
-   "fila": 2,
+   "chegou": 967,
+   "fila": 0,
    "publicado": 967,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 6,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1108,
-   "fila": 13,
-   "publicado": 1095,
-   "aprovado_ultima": 8,
-   "reprovado_ultima": 5,
+   "chegou": 1305,
+   "fila": 0,
+   "publicado": 1305,
+   "aprovado_ultima": 18,
+   "reprovado_ultima": 11,
    "erro": ""
   },
   "English": {
    "chegou": 1224,
    "fila": 0,
    "publicado": 1224,
-   "aprovado_ultima": 10,
-   "reprovado_ultima": 10,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Chemistry": {
@@ -52,8 +52,8 @@
    "chegou": 1785,
    "fila": 0,
    "publicado": 1785,
-   "aprovado_ultima": 21,
-   "reprovado_ultima": 9,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Geography": {
@@ -89,11 +89,11 @@
    "erro": ""
   },
   "Literature": {
-   "chegou": 991,
-   "fila": 17,
-   "publicado": 974,
-   "aprovado_ultima": 7,
-   "reprovado_ultima": 5,
+   "chegou": 1085,
+   "fila": 0,
+   "publicado": 1085,
+   "aprovado_ultima": 6,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "General Knowledge": {
@@ -101,195 +101,194 @@
    "fila": 0,
    "publicado": 1089,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 989,
-   "fila": 2,
+   "chegou": 987,
+   "fila": 0,
    "publicado": 987,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 6,
    "erro": ""
   },
   "Game": {
-   "chegou": 618,
+   "chegou": 700,
    "fila": 0,
-   "publicado": 618,
-   "aprovado_ultima": 1,
+   "publicado": 700,
+   "aprovado_ultima": 4,
    "reprovado_ultima": 0,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 1 reprovado(s) na ultima rodada",
-  "Portuguese: 5 reprovado(s) na ultima rodada",
-  "English: 10 reprovado(s) na ultima rodada",
+  "Mathematics: 6 reprovado(s) na ultima rodada",
+  "Portuguese: 11 reprovado(s) na ultima rodada",
+  "English: 1 reprovado(s) na ultima rodada",
   "Chemistry: 5 reprovado(s) na ultima rodada",
-  "History: 9 reprovado(s) na ultima rodada",
+  "History: 1 reprovado(s) na ultima rodada",
   "Biology: 4 reprovado(s) na ultima rodada",
   "Philosophy: 6 reprovado(s) na ultima rodada",
   "Sociology: 3 reprovado(s) na ultima rodada",
-  "Literature: 5 reprovado(s) na ultima rodada",
-  "General Knowledge: 5 reprovado(s) na ultima rodada",
-  "Computer Science: 1 reprovado(s) na ultima rodada"
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "Computer Science: 6 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Crown: An Ode to the Fresh Cut and the Barbershop as Throne Room",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-BOtpRosle6TG",
+   "titulo": "Budgeting helplessness: crowd control diminishing returns, category sharing, trinket cooldowns, and counterplay windows in PvP",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-3y2uGsHP6JJ2",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T18:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/crown-ode-fresh-cut-barbershop/"
+   "publicado_em": "2026-12-25T10:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/crowd-control-diminishing-returns-pvp-design/"
   },
   {
-   "titulo": "Cruising Utopia and Queer Performance That Rehearses a Future",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-CYcsYckcLvYS",
+   "titulo": "Whose interrupt is it: cast bars, cooldown ladders, dispel priority, and backup discipline in group PvE design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-8PSyJMCPGShe",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T18:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/cruising-utopia-munoz-queer-performance-future/"
+   "publicado_em": "2026-12-25T10:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/interrupt-dispel-rotation-coordination-design/"
   },
   {
-   "titulo": "Critical Literacy after Janks: Power, Access, Diversity and Redesign in Reading",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-EkaT93X8hULO",
+   "titulo": "Holding the line by numbers: threat tables, taunt fixates, and tank-swap windows in MMORPG encounter design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-A37jt34dPlso",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T16:44:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/critical-literacy-janks-power-access-redesign/"
+   "publicado_em": "2026-12-25T10:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/threat-table-taunt-swap-tank-design/"
   },
   {
-   "titulo": "Verse at Full Court Speed: Josh Bell, Jordan and The Crossover",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-PqKMGlH9x762",
+   "titulo": "One zone, many worlds: sharding, phasing, population layers, and social visibility in MMORPG design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-IlVK7xG8Us7n",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T16:37:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/crossover-josh-jordan-verse-basketball/"
+   "publicado_em": "2026-12-25T10:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/world-sharding-phasing-population-layer-design/"
   },
   {
-   "titulo": "Crossover Fiction and the Shelf: When Young Adult Books Address Adults",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-RopqlzKmosBX",
+   "titulo": "Heirloom Scaling and Account-Bound Leveling Gear in MMORPGs: Experience Bonuses, Upgrade Tiers, and Quest-Reward Value",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-B1K9SlP9P7zf",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T16:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/crossover-fiction-shelving-young-adult-adult/"
+   "publicado_em": "2026-12-25T10:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/heirloom-scaling-account-bound-gear-design/"
   },
   {
-   "titulo": "Last Sonnets: Cruz e Sousa Facing Death",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-YZLGyrJ9i8Me",
+   "titulo": "Rotating without obligating: world quest emissary bundles, expiration timers, map density, and anti-burnout caps in MMORPGs",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-7AQZEAoXnMxq",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T14:10:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/cruz-sousa-ultimos-sonetos-death/"
+   "publicado_em": "2026-12-25T10:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/world-quest-emissary-rotation-design/"
   },
   {
-   "titulo": "Verification without positivism: truth claims in literary interpretation",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-f5ZWJDVWaker",
+   "titulo": "Battleground Objective Scoring in Team PvP: Capture-the-Flag, Node Control, Comebacks, Premades, and Anti-AFK Design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-GB8eHHo22oMO",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/criticism-truth-verification-interpretation/"
+   "publicado_em": "2026-12-25T10:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/battleground-objective-scoring-team-pvp-design/"
   },
   {
-   "titulo": "Adjective Position: Casa Grande versus Grande Casa",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-N84Fwvf1PFaO",
+   "titulo": "Faction Renown and Reputation Progression Design in MMORPGs: Unlock Pacing, Account-Wide Trust, Paragon Caches, Catch-Up Mechanics, and Alt Friendliness",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-5AcxmoWiEQCA",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T17:11:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/adjective-position-casa-grande-grande-casa/"
+   "publicado_em": "2026-12-25T10:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/faction-renown-reputation-progression-design/"
   },
   {
-   "titulo": "Cristiane Sobral and Terra Negra: Black Land, Body and Ancestry in Verse",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-i0AvvLXDNGp7",
+   "titulo": "Mythic Keystone Timed Dungeon Scaling Design in MMORPGs: Key Levels, Weekly Affixes, Timers, Death Penalties, Loot Scaling, Routes, Rating, and Leavers",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-sKNrjXssHzzt",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T15:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/cristiane-sobral-terra-negra-poetry/"
+   "publicado_em": "2026-12-25T10:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mythic-keystone-timed-dungeon-scaling-design/"
   },
   {
-   "titulo": "Você, Tu, Senhor: Address Forms and Social Meaning for L2 Learners",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-AJEmAqQgIqDP",
+   "titulo": "World Boss Design in MMORPGs: Spawn Windows, Tagging and Faction Credit, Scaling, Griefing, Loot, and Weekly Lockouts",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-KXcCkoBO1P6w",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T14:43:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/address-forms-voce-tu-senhor-l2-portuguese/"
+   "publicado_em": "2026-12-25T10:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/world-boss-spawn-tagging-loot-design/"
   },
   {
-   "titulo": "Cristino Wapichana and A Boca da Noite: Indigenous Childhood Without Stereotype",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-EAfVO4q1Z1lx",
+   "titulo": "Crafting Orders and Commission Markets in MMORPGs: Public, Personal, and Guild Orders, Quality Tiers, Recrafting, and Crafter Reputation",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-8QUyz7Y8BWxF",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T13:09:41Z",
-   "url": "https://andradepsa.github.io/fly/articles/cristino-wapichana-boca-da-noite-childrens-story/"
+   "publicado_em": "2026-12-25T10:10:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/crafting-orders-commission-market-design/"
   },
   {
-   "titulo": "Cristiane Sobral and Nao Vou Mais Lavar os Pratos: Refusal as Poetic Form",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-QJJwk0xTO3vH",
+   "titulo": "Level Scaling in Open-World RPG/MMORPG Progression: Bands, Downscaling, Upscaling, Gear, Zones, Parties, Rewards, Power Fantasy, Legacy Mode",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-fiW2EEEBN7cI",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T12:17:41Z",
-   "url": "https://andradepsa.github.io/fly/articles/cristiane-sobral-nao-vou-lavar-pratos-black-women/"
+   "publicado_em": "2026-12-25T10:10:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/level-scaling-open-world-progression-design/"
   }
  ],
  "ok": false
