@@ -35,7 +35,8 @@ function load(){
       document.getElementById("f-"+k).textContent=fmt(t[k]||0);
     });
     var when=d.generated_at?new Date(d.generated_at).toLocaleString("pt-BR"):"";
-    document.getElementById("updated").textContent="Contado em "+when;
+    var idadeMin=d.generated_at?Math.floor((Date.now()-new Date(d.generated_at).getTime())/60000):0;
+    document.getElementById("updated").textContent="Contado em "+when+(idadeMin>15?" \u26a0 DADO VELHO: contagem de "+idadeMin+" min atrás, atualização atrasada.":"");
   }).catch(function(){
     document.getElementById("updated").textContent="Não consegui carregar os números agora. Tente Atualizar.";
   });
