@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:57:32Z",
+ "generated_at": "2026-12-25T09:55:31Z",
  "disciplines": {
   "Mathematics": {
    "chegou": 967,
@@ -7,9 +7,9 @@
    "publicado": 967
   },
   "Portuguese": {
-   "chegou": 1090,
+   "chegou": 1305,
    "fila": 0,
-   "publicado": 1090
+   "publicado": 1305
   },
   "English": {
    "chegou": 1224,
@@ -52,9 +52,9 @@
    "publicado": 1029
   },
   "Literature": {
-   "chegou": 964,
+   "chegou": 1085,
    "fila": 0,
-   "publicado": 964
+   "publicado": 1085
   },
   "General Knowledge": {
    "chegou": 1089,
@@ -67,14 +67,14 @@
    "publicado": 987
   },
   "Game": {
-   "chegou": 618,
+   "chegou": 678,
    "fila": 0,
-   "publicado": 618
+   "publicado": 678
   }
  },
  "totals": {
-  "chegou": 18191,
+  "chegou": 18587,
   "fila": 0,
-  "publicado": 18191
+  "publicado": 18587
  }
 }
