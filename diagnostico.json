@@ -1,294 +1,296 @@
 {
- "generated_at": "2026-12-25T10:48:40Z",
+ "generated_at": "2026-12-25T17:26:08Z",
  "totals": {
-  "chegou": 18609,
-  "fila": 0,
-  "publicado": 18609,
-  "aprovado_ultima": 93,
-  "reprovado_ultima": 46
+  "chegou": 19465,
+  "fila": 143,
+  "publicado": 19322,
+  "aprovado_ultima": 18,
+  "reprovado_ultima": 38
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 967,
-   "fila": 0,
-   "publicado": 967,
+   "chegou": 1021,
+   "fila": 5,
+   "publicado": 1016,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 2,
+   "erro": ""
+  },
+  "Portuguese": {
+   "chegou": 1365,
+   "fila": 6,
+   "publicado": 1359,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": ""
+  },
+  "English": {
+   "chegou": 1261,
+   "fila": 7,
+   "publicado": 1254,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
    "erro": ""
   },
-  "Portuguese": {
-   "chegou": 1305,
-   "fila": 0,
-   "publicado": 1305,
-   "aprovado_ultima": 18,
-   "reprovado_ultima": 11,
-   "erro": ""
-  },
-  "English": {
-   "chegou": 1224,
-   "fila": 0,
-   "publicado": 1224,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
-   "erro": ""
-  },
   "Chemistry": {
-   "chegou": 1094,
-   "fila": 0,
-   "publicado": 1094,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
+   "chegou": 1145,
+   "fila": 6,
+   "publicado": 1139,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1439,
-   "fila": 0,
-   "publicado": 1439,
-   "aprovado_ultima": 50,
-   "reprovado_ultima": 0,
+   "chegou": 1495,
+   "fila": 6,
+   "publicado": 1489,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "History": {
-   "chegou": 1785,
-   "fila": 0,
-   "publicado": 1785,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "chegou": 1820,
+   "fila": 6,
+   "publicado": 1814,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Geography": {
-   "chegou": 928,
-   "fila": 0,
-   "publicado": 928,
+   "chegou": 968,
+   "fila": 3,
+   "publicado": 965,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 3,
+   "erro": ""
+  },
+  "Biology": {
+   "chegou": 3077,
+   "fila": 9,
+   "publicado": 3068,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 2,
+   "erro": ""
+  },
+  "Philosophy": {
+   "chegou": 2011,
+   "fila": 4,
+   "publicado": 2007,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": ""
+  },
+  "Sociology": {
+   "chegou": 1077,
+   "fila": 6,
+   "publicado": 1071,
    "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
-  "Biology": {
-   "chegou": 3010,
-   "fila": 0,
-   "publicado": 3010,
-   "aprovado_ultima": 8,
-   "reprovado_ultima": 4,
-   "erro": ""
-  },
-  "Philosophy": {
-   "chegou": 1967,
-   "fila": 0,
-   "publicado": 1967,
-   "aprovado_ultima": 6,
-   "reprovado_ultima": 6,
-   "erro": ""
-  },
-  "Sociology": {
-   "chegou": 1029,
-   "fila": 0,
-   "publicado": 1029,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": ""
-  },
   "Literature": {
-   "chegou": 1085,
-   "fila": 0,
-   "publicado": 1085,
-   "aprovado_ultima": 6,
-   "reprovado_ultima": 3,
+   "chegou": 1140,
+   "fila": 15,
+   "publicado": 1125,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 5,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1089,
-   "fila": 0,
-   "publicado": 1089,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "chegou": 1133,
+   "fila": 4,
+   "publicado": 1129,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 987,
-   "fila": 0,
-   "publicado": 987,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "chegou": 1059,
+   "fila": 14,
+   "publicado": 1045,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 4,
    "erro": ""
   },
   "Game": {
-   "chegou": 700,
-   "fila": 0,
-   "publicado": 700,
-   "aprovado_ultima": 4,
+   "chegou": 893,
+   "fila": 52,
+   "publicado": 841,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 6 reprovado(s) na ultima rodada",
-  "Portuguese: 11 reprovado(s) na ultima rodada",
-  "English: 1 reprovado(s) na ultima rodada",
-  "Chemistry: 5 reprovado(s) na ultima rodada",
-  "History: 1 reprovado(s) na ultima rodada",
-  "Biology: 4 reprovado(s) na ultima rodada",
-  "Philosophy: 6 reprovado(s) na ultima rodada",
-  "Sociology: 3 reprovado(s) na ultima rodada",
-  "Literature: 3 reprovado(s) na ultima rodada",
-  "Computer Science: 6 reprovado(s) na ultima rodada"
+  "Mathematics: 2 reprovado(s) na ultima rodada",
+  "Portuguese: 3 reprovado(s) na ultima rodada",
+  "English: 6 reprovado(s) na ultima rodada",
+  "Chemistry: 2 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "History: 3 reprovado(s) na ultima rodada",
+  "Geography: 3 reprovado(s) na ultima rodada",
+  "Biology: 2 reprovado(s) na ultima rodada",
+  "Philosophy: 2 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
+  "General Knowledge: 3 reprovado(s) na ultima rodada",
+  "Computer Science: 4 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Budgeting helplessness: crowd control diminishing returns, category sharing, trinket cooldowns, and counterplay windows in PvP",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-3y2uGsHP6JJ2",
+   "titulo": "Bakery queue tickets called by number and polite address in Portuguese",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-4E7khZEPB7c1",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/crowd-control-diminishing-returns-pvp-design/"
+   "publicado_em": "2026-12-25T17:05:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/bakery-queue-tickets-called-by-number-polite-address-portuguese/"
   },
   {
-   "titulo": "Whose interrupt is it: cast bars, cooldown ladders, dispel priority, and backup discipline in group PvE design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-8PSyJMCPGShe",
+   "titulo": "Dented tin lunch pails and the meal breaks of women weavers in a cotton mill town",
+   "disciplina": "History",
+   "codigo": "Dragonfly-jmcB04zCBjGt",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/interrupt-dispel-rotation-coordination-design/"
+   "publicado_em": "2026-12-25T17:05:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/dented-tin-lunch-pails-women-weavers-cotton-mill-town-meal-breaks/"
   },
   {
-   "titulo": "Holding the line by numbers: threat tables, taunt fixates, and tank-swap windows in MMORPG encounter design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-A37jt34dPlso",
+   "titulo": "Vertical exaggeration in trail profiles and the slope readers think they see",
+   "disciplina": "Geography",
+   "codigo": "Dragonfly-SgaUPN2tVUNU",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/threat-table-taunt-swap-tank-design/"
+   "publicado_em": "2026-12-25T17:03:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/vertical-exaggeration-trail-profiles-slope-readers-see/"
   },
   {
-   "titulo": "One zone, many worlds: sharding, phasing, population layers, and social visibility in MMORPG design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-IlVK7xG8Us7n",
+   "titulo": "Kerosene decanted into a clear water jug beside a winter kitchen stove",
+   "disciplina": "Chemistry",
+   "codigo": "Dragonfly-7g3HiAyMRie2",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/world-sharding-phasing-population-layer-design/"
+   "publicado_em": "2026-12-25T17:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/kerosene-clear-water-jug-winter-kitchen-stove-storage/"
   },
   {
-   "titulo": "Heirloom Scaling and Account-Bound Leveling Gear in MMORPGs: Experience Bonuses, Upgrade Tiers, and Quest-Reward Value",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-B1K9SlP9P7zf",
+   "titulo": "Viviparous propagules of red mangrove seedlings floating to new mudflats",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-l6xSqORJlSMl",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/heirloom-scaling-account-bound-gear-design/"
+   "publicado_em": "2026-12-25T16:42:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/viviparous-propagules-of-red-mangrove-seedlings-on-mudflats/"
   },
   {
-   "titulo": "Rotating without obligating: world quest emissary bundles, expiration timers, map density, and anti-burnout caps in MMORPGs",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-7AQZEAoXnMxq",
+   "titulo": "Gravitation and Magnetism in Public Libraries: Concepts And Misconceptions",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-0mutBWUyk1Rk",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/world-quest-emissary-rotation-design/"
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/physics-gravitation-magnetism-public-libraries-concepts-and-misconceptions-13/"
   },
   {
-   "titulo": "Battleground Objective Scoring in Team PvP: Capture-the-Flag, Node Control, Comebacks, Premades, and Anti-AFK Design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-GB8eHHo22oMO",
+   "titulo": "Eigenvalues and Eigenvectors: Characteristic Polynomials, Diagonalisation and Invariant Directions",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-lcXg4wlnjGcE",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:15:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/battleground-objective-scoring-team-pvp-design/"
+   "publicado_em": "2026-12-24T21:12:43Z",
+   "url": "https://andradepsa.github.io/fly/articles/eigenvalues-eigenvectors-characteristic-polynomial-diagonalisation/"
   },
   {
-   "titulo": "Faction Renown and Reputation Progression Design in MMORPGs: Unlock Pacing, Account-Wide Trust, Paragon Caches, Catch-Up Mechanics, and Alt Friendliness",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-5AcxmoWiEQCA",
+   "titulo": "The Euclidean Algorithm: Greatest Common Divisors, Remainders and Bezout Coefficients",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-IMDwbkUvLj0T",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:15:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/faction-renown-reputation-progression-design/"
+   "publicado_em": "2026-12-24T21:12:43Z",
+   "url": "https://andradepsa.github.io/fly/articles/euclidean-algorithm-greatest-common-divisor-remainders-bezout/"
   },
   {
-   "titulo": "Mythic Keystone Timed Dungeon Scaling Design in MMORPGs: Key Levels, Weekly Affixes, Timers, Death Penalties, Loot Scaling, Routes, Rating, and Leavers",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-sKNrjXssHzzt",
+   "titulo": "Caspian Sea Shrinkage, Salinity, Fisheries and Coastal Settlements",
+   "disciplina": "Geography",
+   "codigo": "Dragonfly-3qrzh6N99K10",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:15:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mythic-keystone-timed-dungeon-scaling-design/"
+   "publicado_em": "2026-12-24T21:08:03Z",
+   "url": "https://andradepsa.github.io/fly/articles/caspian-sea-shrinkage-salinity-fisheries-coastal-settlements/"
   },
   {
-   "titulo": "World Boss Design in MMORPGs: Spawn Windows, Tagging and Faction Credit, Scaling, Griefing, Loot, and Weekly Lockouts",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-KXcCkoBO1P6w",
+   "titulo": "Ethiopian Highlands Soil Erosion, Terraces and Rural Livelihoods",
+   "disciplina": "Geography",
+   "codigo": "Dragonfly-VQGjOGrgbQyY",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:15:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/world-boss-spawn-tagging-loot-design/"
+   "publicado_em": "2026-12-24T21:08:03Z",
+   "url": "https://andradepsa.github.io/fly/articles/ethiopian-highlands-soil-erosion-terraces-livelihoods/"
   },
   {
-   "titulo": "Crafting Orders and Commission Markets in MMORPGs: Public, Personal, and Guild Orders, Quality Tiers, Recrafting, and Crafter Reputation",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-8QUyz7Y8BWxF",
+   "titulo": "Hamlet at Elsinore: The Ghost, Contested Evidence, and the Ethics of Delayed Revenge",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-tuTWH0iH4mFk",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:10:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/crafting-orders-commission-market-design/"
+   "publicado_em": "2026-12-24T21:00:03Z",
+   "url": "https://andradepsa.github.io/fly/articles/hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare/"
   },
   {
-   "titulo": "Level Scaling in Open-World RPG/MMORPG Progression: Bands, Downscaling, Upscaling, Gear, Zones, Parties, Rewards, Power Fantasy, Legacy Mode",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-fiW2EEEBN7cI",
+   "titulo": "Women waiting at unlit bus stops after night shifts and lighting audits",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-185ucHnAs7lT",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T10:10:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/level-scaling-open-world-progression-design/"
+   "publicado_em": "2026-12-25T17:02:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/women-waiting-unlit-bus-stops-night-shifts-lighting-audits/"
   }
  ],
  "ok": false
