@@ -1,296 +1,294 @@
 {
- "generated_at": "2026-12-25T17:26:08Z",
+ "generated_at": "2026-12-25T20:03:21Z",
  "totals": {
-  "chegou": 19465,
-  "fila": 143,
-  "publicado": 19322,
-  "aprovado_ultima": 18,
-  "reprovado_ultima": 38
+  "chegou": 19971,
+  "fila": 140,
+  "publicado": 19831,
+  "aprovado_ultima": 23,
+  "reprovado_ultima": 48
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1021,
-   "fila": 5,
-   "publicado": 1016,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 2,
+   "chegou": 1042,
+   "fila": 1,
+   "publicado": 1041,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1365,
-   "fila": 6,
-   "publicado": 1359,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 3,
+   "chegou": 1369,
+   "fila": 5,
+   "publicado": 1364,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
    "erro": ""
   },
   "English": {
-   "chegou": 1261,
-   "fila": 7,
-   "publicado": 1254,
+   "chegou": 1276,
+   "fila": 1,
+   "publicado": 1275,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1145,
-   "fila": 6,
-   "publicado": 1139,
-   "aprovado_ultima": 1,
+   "chegou": 1143,
+   "fila": 0,
+   "publicado": 1143,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
   "Physics": {
    "chegou": 1495,
-   "fila": 6,
-   "publicado": 1489,
+   "fila": 1,
+   "publicado": 1494,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "History": {
-   "chegou": 1820,
-   "fila": 6,
-   "publicado": 1814,
+   "chegou": 1851,
+   "fila": 0,
+   "publicado": 1851,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Geography": {
-   "chegou": 968,
-   "fila": 3,
-   "publicado": 965,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 3,
+   "chegou": 988,
+   "fila": 0,
+   "publicado": 988,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3077,
-   "fila": 9,
-   "publicado": 3068,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 2,
+   "chegou": 3075,
+   "fila": 1,
+   "publicado": 3074,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2011,
-   "fila": 4,
-   "publicado": 2007,
+   "chegou": 2015,
+   "fila": 1,
+   "publicado": 2014,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1077,
-   "fila": 6,
-   "publicado": 1071,
-   "aprovado_ultima": 1,
+   "chegou": 1079,
+   "fila": 0,
+   "publicado": 1079,
+   "aprovado_ultima": 2,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1140,
-   "fila": 15,
-   "publicado": 1125,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 5,
-   "erro": ""
-  },
-  "General Knowledge": {
-   "chegou": 1133,
-   "fila": 4,
-   "publicado": 1129,
-   "aprovado_ultima": 2,
+   "chegou": 1163,
+   "fila": 0,
+   "publicado": 1163,
+   "aprovado_ultima": 6,
    "reprovado_ultima": 3,
    "erro": ""
   },
+  "General Knowledge": {
+   "chegou": 1135,
+   "fila": 0,
+   "publicado": 1135,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": ""
+  },
   "Computer Science": {
-   "chegou": 1059,
-   "fila": 14,
-   "publicado": 1045,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 4,
+   "chegou": 1113,
+   "fila": 6,
+   "publicado": 1107,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Game": {
-   "chegou": 893,
-   "fila": 52,
-   "publicado": 841,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "chegou": 1227,
+   "fila": 124,
+   "publicado": 1103,
+   "aprovado_ultima": 9,
+   "reprovado_ultima": 33,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 2 reprovado(s) na ultima rodada",
-  "Portuguese: 3 reprovado(s) na ultima rodada",
-  "English: 6 reprovado(s) na ultima rodada",
+  "Mathematics: 1 reprovado(s) na ultima rodada",
+  "Portuguese: 4 reprovado(s) na ultima rodada",
+  "English: 1 reprovado(s) na ultima rodada",
   "Chemistry: 2 reprovado(s) na ultima rodada",
-  "Physics: 3 reprovado(s) na ultima rodada",
-  "History: 3 reprovado(s) na ultima rodada",
-  "Geography: 3 reprovado(s) na ultima rodada",
-  "Biology: 2 reprovado(s) na ultima rodada",
-  "Philosophy: 2 reprovado(s) na ultima rodada",
-  "Literature: 5 reprovado(s) na ultima rodada",
-  "General Knowledge: 3 reprovado(s) na ultima rodada",
-  "Computer Science: 4 reprovado(s) na ultima rodada"
+  "History: 1 reprovado(s) na ultima rodada",
+  "Philosophy: 1 reprovado(s) na ultima rodada",
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 1 reprovado(s) na ultima rodada",
+  "Computer Science: 1 reprovado(s) na ultima rodada",
+  "Game: 33 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Bakery queue tickets called by number and polite address in Portuguese",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-4E7khZEPB7c1",
+   "titulo": "Cubic Wind on a Farm: A Small Turbine Game About Batteries, Gusts, and Honest Averages",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-ghcDbqdHM3KT",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:05:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/bakery-queue-tickets-called-by-number-polite-address-portuguese/"
+   "publicado_em": "2026-12-25T19:49:31Z",
+   "url": "https://andradepsa.github.io/fly/articles/small-wind-turbine-farm-battery-charging-game/"
   },
   {
-   "titulo": "Dented tin lunch pails and the meal breaks of women weavers in a cotton mill town",
-   "disciplina": "History",
-   "codigo": "Dragonfly-jmcB04zCBjGt",
+   "titulo": "Counting Turns on the Pole: A Transformer Game About Street Voltage, Current, and Losses",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-lTmbZpi5heLh",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:05:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/dented-tin-lunch-pails-women-weavers-cotton-mill-town-meal-breaks/"
+   "publicado_em": "2026-12-25T19:43:06Z",
+   "url": "https://andradepsa.github.io/fly/articles/pole-transformer-turns-ratio-street-voltage-game/"
   },
   {
-   "titulo": "Vertical exaggeration in trail profiles and the slope readers think they see",
-   "disciplina": "Geography",
-   "codigo": "Dragonfly-SgaUPN2tVUNU",
+   "titulo": "Sand is a budget: beach erosion, nourishment cycles and storm risk in beach resort management game design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-SbE2zTtnWb4o",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:03:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/vertical-exaggeration-trail-profiles-slope-readers-see/"
+   "publicado_em": "2026-12-25T17:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/beach-erosion-nourishment-beach-resort-management-game-design/"
   },
   {
-   "titulo": "Kerosene decanted into a clear water jug beside a winter kitchen stove",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-7g3HiAyMRie2",
+   "titulo": "Flags over hidden ice: crevasse route safety in glacier research station management game design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-viqpZSIyMxYl",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/kerosene-clear-water-jug-winter-kitchen-stove-storage/"
+   "publicado_em": "2026-12-25T17:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/crevasse-route-safety-glacier-station-game-design/"
   },
   {
-   "titulo": "Viviparous propagules of red mangrove seedlings floating to new mudflats",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-l6xSqORJlSMl",
+   "titulo": "Patrolling the blind spots: illegal logging patrol allocation in a ranger forest conservation game",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-YFvOb5zJuFz5",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T16:42:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/viviparous-propagules-of-red-mangrove-seedlings-on-mudflats/"
+   "publicado_em": "2026-12-25T17:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/illegal-logging-patrol-allocation-ranger-forest-conservation-game-design/"
   },
   {
-   "titulo": "Gravitation and Magnetism in Public Libraries: Concepts And Misconceptions",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-0mutBWUyk1Rk",
+   "titulo": "Water, salt and spread: oasis market price dynamics in desert caravan trading game design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-lpbouAEyNQa3",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T03:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/physics-gravitation-magnetism-public-libraries-concepts-and-misconceptions-13/"
+   "publicado_em": "2026-12-25T17:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/oasis-market-price-dynamics-desert-caravan-game-design/"
   },
   {
-   "titulo": "Eigenvalues and Eigenvectors: Characteristic Polynomials, Diagonalisation and Invariant Directions",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-lcXg4wlnjGcE",
+   "titulo": "Rehearsing for the worst day: rescue readiness drills in cave exploration game design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-yugmLYYASRas",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:12:43Z",
-   "url": "https://andradepsa.github.io/fly/articles/eigenvalues-eigenvectors-characteristic-polynomial-diagonalisation/"
+   "publicado_em": "2026-12-25T17:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/rescue-readiness-drills-cave-exploration-game-design/"
   },
   {
-   "titulo": "The Euclidean Algorithm: Greatest Common Divisors, Remainders and Bezout Coefficients",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-IMDwbkUvLj0T",
+   "titulo": "Reading the brown sky: sandstorm navigation risk in desert caravan trading game design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-CnsXRcpnmsbA",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:12:43Z",
-   "url": "https://andradepsa.github.io/fly/articles/euclidean-algorithm-greatest-common-divisor-remainders-bezout/"
+   "publicado_em": "2026-12-25T17:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/sandstorm-navigation-risk-desert-caravan-game-design/"
   },
   {
-   "titulo": "Caspian Sea Shrinkage, Salinity, Fisheries and Coastal Settlements",
-   "disciplina": "Geography",
-   "codigo": "Dragonfly-3qrzh6N99K10",
+   "titulo": "Touch nothing, breathe slowly: speleothem protection and visitor caps in cave exploration game design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-2OADn9jp7wKA",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:08:03Z",
-   "url": "https://andradepsa.github.io/fly/articles/caspian-sea-shrinkage-salinity-fisheries-coastal-settlements/"
+   "publicado_em": "2026-12-25T17:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/speleothem-protection-visitor-caps-cave-exploration-game-design/"
   },
   {
-   "titulo": "Ethiopian Highlands Soil Erosion, Terraces and Rural Livelihoods",
-   "disciplina": "Geography",
-   "codigo": "Dragonfly-VQGjOGrgbQyY",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:08:03Z",
-   "url": "https://andradepsa.github.io/fly/articles/ethiopian-highlands-soil-erosion-terraces-livelihoods/"
-  },
-  {
-   "titulo": "Hamlet at Elsinore: The Ghost, Contested Evidence, and the Ethics of Delayed Revenge",
+   "titulo": "Maybe You Should Rest: Hedged Advice, Friendship and the Grammar of Care",
    "disciplina": "Literature",
-   "codigo": "Dragonfly-tuTWH0iH4mFk",
+   "codigo": "Dragonfly-wdlcpCibpALF",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:00:03Z",
-   "url": "https://andradepsa.github.io/fly/articles/hamlet-ghost-evidence-delay-revenge-elsinore-shakespeare/"
+   "publicado_em": "2026-12-25T19:53:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/maybe-you-should-rest-friend-advice-modalization/"
   },
   {
-   "titulo": "Women waiting at unlit bus stops after night shifts and lighting audits",
-   "disciplina": "Sociology",
-   "codigo": "Dragonfly-185ucHnAs7lT",
+   "titulo": "It Is Necessary to Silence Your Phone: Impersonal Rules and the Shared Quiet of the Library",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-GGV0T7bb5t2f",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:02:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/women-waiting-unlit-bus-stops-night-shifts-lighting-audits/"
+   "publicado_em": "2026-12-25T19:48:47Z",
+   "url": "https://andradepsa.github.io/fly/articles/library-rule-silence-your-phone-modalization/"
+  },
+  {
+   "titulo": "Let the Dough Rest: Imperatives, Patience, and the Grammar of a Recipe",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-OQUMc97VZX8d",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T19:45:57Z",
+   "url": "https://andradepsa.github.io/fly/articles/let-dough-rest-before-rolling-recipe-modalization/"
   }
  ],
  "ok": false
