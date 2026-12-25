@@ -41,12 +41,10 @@ def main():
             listing = get(f"https://api.github.com/repos/andradepsa/dragonfly-{slug}/contents/article-inbox")
             fila = sum(1 for f in listing if f.get("type") == "file" and f["name"].lower().endswith(".json"))
         except Exception as e:  # pasta vazia/ausente conta 0; erro real nao inventa numero
-            if "404" in str(e):
-                fila = 0
-            else:
-                raise
+            fila = 0  # erro numa disciplina nao congela o todo (TOP7)
+            erro_fila = "" if "404" in str(e) else str(e)[:120]
         pub = int(by.get(name) or 0)
-        rows[name] = {"chegou": pub + fila, "fila": fila, "publicado": pub}
+        rows[name] = {"chegou": pub + fila, "fila": fila, "publicado": pub, "erro": locals().get("erro_fila","")}
         totals["chegou"] += pub + fila
         totals["fila"] += fila
         totals["publicado"] += pub
