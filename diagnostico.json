@@ -1,294 +1,287 @@
 {
- "generated_at": "2026-12-25T20:03:21Z",
+ "generated_at": "2026-12-25T20:33:30Z",
  "totals": {
-  "chegou": 19971,
-  "fila": 140,
-  "publicado": 19831,
-  "aprovado_ultima": 23,
-  "reprovado_ultima": 48
+  "chegou": 20000,
+  "fila": 29,
+  "publicado": 19971,
+  "aprovado_ultima": 16,
+  "reprovado_ultima": 3
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1042,
-   "fila": 1,
-   "publicado": 1041,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "chegou": 1047,
+   "fila": 2,
+   "publicado": 1045,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1369,
-   "fila": 5,
-   "publicado": 1364,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "chegou": 1370,
+   "fila": 2,
+   "publicado": 1368,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "English": {
-   "chegou": 1276,
-   "fila": 1,
-   "publicado": 1275,
-   "aprovado_ultima": 0,
+   "chegou": 1278,
+   "fila": 0,
+   "publicado": 1278,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 1,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1143,
-   "fila": 0,
-   "publicado": 1143,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "chegou": 1149,
+   "fila": 2,
+   "publicado": 1147,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1495,
-   "fila": 1,
-   "publicado": 1494,
+   "chegou": 1499,
+   "fila": 2,
+   "publicado": 1497,
    "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "History": {
-   "chegou": 1851,
-   "fila": 0,
-   "publicado": 1851,
+   "chegou": 1856,
+   "fila": 1,
+   "publicado": 1855,
    "aprovado_ultima": 1,
    "reprovado_ultima": 1,
    "erro": ""
   },
   "Geography": {
-   "chegou": 988,
+   "chegou": 991,
    "fila": 0,
-   "publicado": 988,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 0,
+   "publicado": 991,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3075,
+   "chegou": 3079,
    "fila": 1,
-   "publicado": 3074,
+   "publicado": 3078,
    "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2015,
+   "chegou": 2018,
    "fila": 1,
-   "publicado": 2014,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "publicado": 2017,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1079,
-   "fila": 0,
-   "publicado": 1079,
-   "aprovado_ultima": 2,
+   "chegou": 1085,
+   "fila": 2,
+   "publicado": 1083,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1163,
-   "fila": 0,
-   "publicado": 1163,
-   "aprovado_ultima": 6,
-   "reprovado_ultima": 3,
+   "chegou": 1175,
+   "fila": 6,
+   "publicado": 1169,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1135,
+   "chegou": 1138,
    "fila": 0,
-   "publicado": 1135,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "publicado": 1138,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1113,
-   "fila": 6,
-   "publicado": 1107,
+   "chegou": 1127,
+   "fila": 3,
+   "publicado": 1124,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Game": {
-   "chegou": 1227,
-   "fila": 124,
-   "publicado": 1103,
-   "aprovado_ultima": 9,
-   "reprovado_ultima": 33,
+   "chegou": 1188,
+   "fila": 7,
+   "publicado": 1181,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 1 reprovado(s) na ultima rodada",
-  "Portuguese: 4 reprovado(s) na ultima rodada",
   "English: 1 reprovado(s) na ultima rodada",
-  "Chemistry: 2 reprovado(s) na ultima rodada",
   "History: 1 reprovado(s) na ultima rodada",
-  "Philosophy: 1 reprovado(s) na ultima rodada",
-  "Literature: 3 reprovado(s) na ultima rodada",
-  "General Knowledge: 1 reprovado(s) na ultima rodada",
-  "Computer Science: 1 reprovado(s) na ultima rodada",
-  "Game: 33 reprovado(s) na ultima rodada"
+  "Geography: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Cubic Wind on a Farm: A Small Turbine Game About Batteries, Gusts, and Honest Averages",
+   "titulo": "The Substation on a Hot Night: Transformer Heating, Load Forecasting and Honest Alarms in a Neighbourhood Grid",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-Q7MXcQ5fPVvV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T20:29:53Z",
+   "url": "https://andradepsa.github.io/fly/articles/neighbourhood-substation-overload-hot-night-transformer-thermal-forecasting/"
+  },
+  {
+   "titulo": "The Cable Under the Crossing: Voltage Drop, Telemetry and State Estimation on an Island to Mainland Power Link",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-D3pZxZGecvD3",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T20:26:39Z",
+   "url": "https://andradepsa.github.io/fly/articles/island-mainland-submarine-power-cable-voltage-drop-telemetry-state-estimation/"
+  },
+  {
+   "titulo": "The Glass Column and the Digital Count: Calibrating a School Temperature Sensor Against an Old Mercury Thermometer",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-yXqhQGHWyo2D",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T20:23:52Z",
+   "url": "https://andradepsa.github.io/fly/articles/mercury-thermometer-digital-sensor-school-calibration-quantization/"
+  },
+  {
+   "titulo": "Fifty Minutes Later: A Full Moon Game of Moonrise, Orbital Motion, and the Turning Week",
    "disciplina": "Game",
-   "codigo": "Dragonfly-ghcDbqdHM3KT",
+   "codigo": "Dragonfly-qhhGF04g9sRg",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T19:49:31Z",
-   "url": "https://andradepsa.github.io/fly/articles/small-wind-turbine-farm-battery-charging-game/"
+   "publicado_em": "2026-12-25T20:14:57Z",
+   "url": "https://andradepsa.github.io/fly/articles/full-moon-rising-later-each-night-week-game/"
   },
   {
-   "titulo": "Counting Turns on the Pole: A Transformer Game About Street Voltage, Current, and Losses",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-lTmbZpi5heLh",
+   "titulo": "Calling a heatwave a warm spell on evening news and verb and adjective choices in Portuguese",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-B6VMf1CGOSPw",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T19:43:06Z",
-   "url": "https://andradepsa.github.io/fly/articles/pole-transformer-turns-ratio-street-voltage-game/"
+   "publicado_em": "2026-12-25T19:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/warm-spell-heatwave-evening-news-verb-and-adjective-choices/"
   },
   {
-   "titulo": "Sand is a budget: beach erosion, nourishment cycles and storm risk in beach resort management game design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-SbE2zTtnWb4o",
+   "titulo": "A tempered glass oven door shattering while bread bakes inside",
+   "disciplina": "Chemistry",
+   "codigo": "Dragonfly-mU0eG7y51MRI",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/beach-erosion-nourishment-beach-resort-management-game-design/"
+   "publicado_em": "2026-12-25T19:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/tempered-glass-oven-door-shattering-bread-baking-inside/"
   },
   {
-   "titulo": "Flags over hidden ice: crevasse route safety in glacier research station management game design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-viqpZSIyMxYl",
+   "titulo": "Nickel decay light curve and supernova iron yield estimation",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-2VEHhZCccQ1q",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/crevasse-route-safety-glacier-station-game-design/"
+   "publicado_em": "2026-12-25T19:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/nickel-decay-light-curve-supernova-iron-yield/"
   },
   {
-   "titulo": "Patrolling the blind spots: illegal logging patrol allocation in a ranger forest conservation game",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-YFvOb5zJuFz5",
+   "titulo": "Interpreters in public offices and Bolivia official languages constitution",
+   "disciplina": "History",
+   "codigo": "Dragonfly-GCF4hZ7Ah9Lg",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/illegal-logging-patrol-allocation-ranger-forest-conservation-game-design/"
+   "publicado_em": "2026-12-25T19:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/interpreters-public-offices-bolivia-official-languages-constitution/"
   },
   {
-   "titulo": "Water, salt and spread: oasis market price dynamics in desert caravan trading game design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-lpbouAEyNQa3",
+   "titulo": "Retired bus drivers keeping a messaging group that organises hospital ride shares",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-eFSDenddoYJu",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/oasis-market-price-dynamics-desert-caravan-game-design/"
+   "publicado_em": "2026-12-25T19:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/retired-bus-drivers-messaging-group-organising-hospital-ride-shares/"
   },
   {
-   "titulo": "Rehearsing for the worst day: rescue readiness drills in cave exploration game design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-yugmLYYASRas",
+   "titulo": "Tomatoes cheaper after harvest yet dearer at the corner shop",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-WvkZYnPHapCy",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/rescue-readiness-drills-cave-exploration-game-design/"
+   "publicado_em": "2026-12-25T19:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/tomatoes-cheaper-harvest-dearer-corner-shop-price-gap/"
   },
   {
-   "titulo": "Reading the brown sky: sandstorm navigation risk in desert caravan trading game design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-CnsXRcpnmsbA",
+   "titulo": "Two honey jar sizes at a market stall: counts and revenue as linear equations",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-HmXjw0abbuo2",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/sandstorm-navigation-risk-desert-caravan-game-design/"
+   "publicado_em": "2026-12-25T19:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/honey-jars-two-sizes-market-stall-linear-equations/"
   },
   {
-   "titulo": "Touch nothing, breathe slowly: speleothem protection and visitor caps in cave exploration game design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-2OADn9jp7wKA",
+   "titulo": "Popcorn kernels popping in a pan: cumulative curve, rate and a stopping rule",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-FblVerId1NPS",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T17:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/speleothem-protection-visitor-caps-cave-exploration-game-design/"
-  },
-  {
-   "titulo": "Maybe You Should Rest: Hedged Advice, Friendship and the Grammar of Care",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-wdlcpCibpALF",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T19:53:30Z",
-   "url": "https://andradepsa.github.io/fly/articles/maybe-you-should-rest-friend-advice-modalization/"
-  },
-  {
-   "titulo": "It Is Necessary to Silence Your Phone: Impersonal Rules and the Shared Quiet of the Library",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-GGV0T7bb5t2f",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T19:48:47Z",
-   "url": "https://andradepsa.github.io/fly/articles/library-rule-silence-your-phone-modalization/"
-  },
-  {
-   "titulo": "Let the Dough Rest: Imperatives, Patience, and the Grammar of a Recipe",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-OQUMc97VZX8d",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T19:45:57Z",
-   "url": "https://andradepsa.github.io/fly/articles/let-dough-rest-before-rolling-recipe-modalization/"
+   "publicado_em": "2026-12-25T19:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/popcorn-kernels-popping-rate-cumulative-curve-stopping-rule/"
   }
  ],
  "ok": false
