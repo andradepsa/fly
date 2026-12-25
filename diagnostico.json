@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-24T23:13:48Z",
+ "generated_at": "2026-12-25T03:14:00Z",
  "totals": {
-  "chegou": 18169,
-  "fila": 0,
-  "publicado": 18169,
-  "aprovado_ultima": 109,
-  "reprovado_ultima": 96
+  "chegou": 18240,
+  "fila": 34,
+  "publicado": 18206,
+  "aprovado_ultima": 112,
+  "reprovado_ultima": 54
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 967,
-   "fila": 0,
+   "chegou": 969,
+   "fila": 2,
    "publicado": 967,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1073,
-   "fila": 0,
-   "publicado": 1073,
-   "aprovado_ultima": 5,
-   "reprovado_ultima": 21,
+   "chegou": 1108,
+   "fila": 13,
+   "publicado": 1095,
+   "aprovado_ultima": 8,
+   "reprovado_ultima": 5,
    "erro": ""
   },
   "English": {
@@ -89,11 +89,11 @@
    "erro": ""
   },
   "Literature": {
-   "chegou": 960,
-   "fila": 0,
-   "publicado": 960,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 19,
+   "chegou": 991,
+   "fila": 17,
+   "publicado": 974,
+   "aprovado_ultima": 7,
+   "reprovado_ultima": 5,
    "erro": ""
   },
   "General Knowledge": {
@@ -105,192 +105,191 @@
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 987,
-   "fila": 0,
+   "chegou": 989,
+   "fila": 2,
    "publicado": 987,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Game": {
-   "chegou": 617,
+   "chegou": 618,
    "fila": 0,
-   "publicado": 617,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 1,
+   "publicado": 618,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 5 reprovado(s) na ultima rodada",
-  "Portuguese: 21 reprovado(s) na ultima rodada",
+  "Mathematics: 1 reprovado(s) na ultima rodada",
+  "Portuguese: 5 reprovado(s) na ultima rodada",
   "English: 10 reprovado(s) na ultima rodada",
   "Chemistry: 5 reprovado(s) na ultima rodada",
   "History: 9 reprovado(s) na ultima rodada",
   "Biology: 4 reprovado(s) na ultima rodada",
   "Philosophy: 6 reprovado(s) na ultima rodada",
   "Sociology: 3 reprovado(s) na ultima rodada",
-  "Literature: 19 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
   "General Knowledge: 5 reprovado(s) na ultima rodada",
-  "Computer Science: 8 reprovado(s) na ultima rodada",
-  "Game: 1 reprovado(s) na ultima rodada"
+  "Computer Science: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Swinging on a readable line: grappling hooks, anchors, and momentum",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-fXBcDVRy3SA5",
+   "titulo": "Crown: An Ode to the Fresh Cut and the Barbershop as Throne Room",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-BOtpRosle6TG",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:38:48Z",
-   "url": "https://andradepsa.github.io/fly/articles/grappling-hook-traversal-swing-physics-anchor-momentum-readability/"
+   "publicado_em": "2026-12-21T18:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/crown-ode-fresh-cut-barbershop/"
   },
   {
-   "titulo": "Sideways on purpose: drifting and vehicle handling design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-ylrKDmBEH88D",
+   "titulo": "Cruising Utopia and Queer Performance That Rehearses a Future",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-CYcsYckcLvYS",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:37:22Z",
-   "url": "https://andradepsa.github.io/fly/articles/vehicle-drifting-handling-design-slip-angle-counter-steer/"
+   "publicado_em": "2026-12-21T18:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/cruising-utopia-munoz-queer-performance-future/"
   },
   {
-   "titulo": "A creature that needs you: pet companion artificial intelligence, care, autonomy, and trust",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-gwuH6MLDzwy2",
+   "titulo": "Critical Literacy after Janks: Power, Access, Diversity and Redesign in Reading",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-EkaT93X8hULO",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:37:13Z",
-   "url": "https://andradepsa.github.io/fly/articles/pet-companion-ai-care-autonomy-trust-game-design/"
+   "publicado_em": "2026-12-21T16:44:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/critical-literacy-janks-power-access-redesign/"
   },
   {
-   "titulo": "Digging through the level: destructible terrain, tunnels and collapse that stay readable",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-ap0HvN1zBHiw",
+   "titulo": "Verse at Full Court Speed: Josh Bell, Jordan and The Crossover",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-PqKMGlH9x762",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:37:02Z",
-   "url": "https://andradepsa.github.io/fly/articles/destructible-terrain-digging-tunnels-collapse-readability/"
+   "publicado_em": "2026-12-21T16:37:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/crossover-josh-jordan-verse-basketball/"
   },
   {
-   "titulo": "Arquivo Publico Mineiro and Provincial Paper in Minas Gerais, 1895-1970",
-   "disciplina": "History",
-   "codigo": "Dragonfly-9SJKPLkaHgnF",
+   "titulo": "Crossover Fiction and the Shelf: When Young Adult Books Address Adults",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-RopqlzKmosBX",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-23T13:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/arquivo-publico-mineiro-provincial-paper-minas-1895-1970/"
+   "publicado_em": "2026-12-21T16:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/crossover-fiction-shelving-young-adult-adult/"
   },
   {
-   "titulo": "Carnegie Public Library Buildings in Britain and America, 1883-1929",
-   "disciplina": "History",
-   "codigo": "Dragonfly-eGAHBKXZm5jX",
+   "titulo": "Last Sonnets: Cruz e Sousa Facing Death",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-YZLGyrJ9i8Me",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-23T13:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/carnegie-public-library-buildings-britain-america-1883-1929/"
+   "publicado_em": "2026-12-21T14:10:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/cruz-sousa-ultimos-sonetos-death/"
   },
   {
-   "titulo": "The Carte de Cassini: Triangulation, Field Surveyors and the Mapping of France, 1669-1793",
-   "disciplina": "History",
-   "codigo": "Dragonfly-AdUazHjxv8YV",
+   "titulo": "Verification without positivism: truth claims in literary interpretation",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-f5ZWJDVWaker",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-23T13:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/cassini-carte-de-france-triangulation-state-mapping-1669-1793/"
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/criticism-truth-verification-interpretation/"
   },
   {
-   "titulo": "Florence Flood of 1966 and the Rescue of Books and Archives",
-   "disciplina": "History",
-   "codigo": "Dragonfly-Zo74cNCdPR2S",
+   "titulo": "Adjective Position: Casa Grande versus Grande Casa",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-N84Fwvf1PFaO",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-23T13:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/florence-flood-1966-rescue-books-archives/"
+   "publicado_em": "2026-12-21T17:11:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/adjective-position-casa-grande-grande-casa/"
   },
   {
-   "titulo": "Imperial Record Department and State Paper in India, 1891-1947",
-   "disciplina": "History",
-   "codigo": "Dragonfly-JAPMWwZ1jaeC",
+   "titulo": "Cristiane Sobral and Terra Negra: Black Land, Body and Ancestry in Verse",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-i0AvvLXDNGp7",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-23T13:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/imperial-record-department-state-paper-india-1891-1947/"
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/cristiane-sobral-terra-negra-poetry/"
   },
   {
-   "titulo": "Jefferson Books and the Library of Congress in Washington, 1815-1897",
-   "disciplina": "History",
-   "codigo": "Dragonfly-BxlI4nZg3Luj",
+   "titulo": "Você, Tu, Senhor: Address Forms and Social Meaning for L2 Learners",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-AJEmAqQgIqDP",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-23T13:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/jefferson-books-library-of-congress-washington-1815-1897/"
+   "publicado_em": "2026-12-21T14:43:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/address-forms-voce-tu-senhor-l2-portuguese/"
   },
   {
-   "titulo": "La Condamine in Peru: The Geodesic Mission to the Equator, 1735-1744",
-   "disciplina": "History",
-   "codigo": "Dragonfly-3YZo94K89w7E",
+   "titulo": "Cristino Wapichana and A Boca da Noite: Indigenous Childhood Without Stereotype",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-EAfVO4q1Z1lx",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-23T13:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/la-condamine-peru-geodesic-mission-equator-1735-1744/"
+   "publicado_em": "2026-12-21T13:09:41Z",
+   "url": "https://andradepsa.github.io/fly/articles/cristino-wapichana-boca-da-noite-childrens-story/"
   },
   {
-   "titulo": "Matthew Fontaine Maury and the Wind and Current Charts: Data, Routes and Ocean Science, 1847-1861",
-   "disciplina": "History",
-   "codigo": "Dragonfly-PqjwMW5If3of",
+   "titulo": "Cristiane Sobral and Nao Vou Mais Lavar os Pratos: Refusal as Poetic Form",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-QJJwk0xTO3vH",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-23T13:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/maury-wind-current-charts-ocean-routes-1847-1861/"
+   "publicado_em": "2026-12-21T12:17:41Z",
+   "url": "https://andradepsa.github.io/fly/articles/cristiane-sobral-nao-vou-lavar-pratos-black-women/"
   }
  ],
  "ok": false
