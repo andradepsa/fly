@@ -4,108 +4,12 @@
 <body>
 <p style="font-family:system-ui,sans-serif;padding:2rem">Loading Dragonfly…</p>
 <script>
-(function(){
-"use strict";
-/* TOP1/11: one canonical address. This loader lives in fly itself;
-   it never fetches another loader (d-fly) and never rewrites BASE.
-   TOP15: All articles count is refreshed from articles-index.json total. */
-var RAW='https://raw.githubusercontent.com/andradepsa/dragonfly/main/';
-var BASE='/fly/';
-var SITE='https://andradepsa.github.io/fly/';
-function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
-function fmt(s){return esc(s).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/`([^`]+)`/g,'<code>$1</code>');}
-function paras(s){return String(s||'').split(/\n\s*\n/).filter(function(x){return x.trim();}).map(function(x){return '<p>'+fmt(x.trim()).replace(/\n/g,'<br>')+'</p>';}).join('');}
-function rewrite(h){
-  h=h.split('https://d-fly.pages.dev/').join(SITE)
-     .split('https://d-fly.pages.dev').join(SITE.replace(/\/$/,''))
-     .split('andradepsa.github.io/d-fly').join('andradepsa.github.io/fly')
-     .split("fetch('articles-index.json')").join("fetch('"+RAW+"articles-index.json')")
-     .split('fetch("articles-index.json")').join('fetch("'+RAW+'articles-index.json")')
-     .split("fetch('../articles-index.json')").join("fetch('"+RAW+"articles-index.json')")
-     .split("fetch('articles-index/").join("fetch('"+RAW+"articles-index/")
-     .split("fetch('../articles-index/").join("fetch('"+RAW+"articles-index/")
-     .split('fetch(s)').join("fetch('"+RAW+"'+s)")
-     .split('fetch(f)').join("fetch('"+RAW+"'+f)")
-     .split('(a.base||"")').join('("'+BASE+'")')
-     .replace(/(href|src)="\/(?!fly\/|\/)/g,'$1="'+BASE)
-     .replace('<a href="articles/">All articles','<a href="articles/" id="dg-all-articles">All articles');
-  if(h.indexOf('d-fly.pages.dev')>=0||h.indexOf('/d-fly/')>=0||h.indexOf('netlify')>=0){
-    throw new Error('old address remained after canonical rewrite');
-  }
-  var count='<script>fetch("'+RAW+'articles-index.json?v="+Date.now(),{cache:"no-store"})'
-    +'.then(function(r){return r.json();}).then(function(d){'
-    +'var a=document.getElementById("dg-all-articles");'
-    +'if(a&&d&&d.total)a.textContent="All articles ("+Number(d.total).toLocaleString("en-US")+") \u2192";'
-    +'var t=document.getElementById("dg-total");'
-    +'if(t&&d&&d.total)t.textContent="\u00b7 "+Number(d.total).toLocaleString("en-US")+" papers";'
-    +'}).catch(function(){});<\/script>';
-  if(h.indexOf('</body>')>=0)h=h.replace('</body>',count+'</body>');else h+=count;
-  return h;
-}
-function show(h){document.open();document.write(rewrite(h));document.close();}
-function fail(msg){document.body.innerHTML='<main style="font-family:system-ui,sans-serif;max-width:44rem;margin:3rem auto;padding:0 1rem"><h1>Dragonfly</h1><p>'+esc(msg)+'</p><p><a href="'+BASE+'">Back to the home page</a></p></main>';}
-var path=location.pathname.replace(/^\/fly(?=\/|$)/,'');
-var m=path.match(/^\/articles\/([^\/]+)\/?$/);
-var slug=m?decodeURIComponent(m[1]):(new URLSearchParams(location.search).get('slug')||'');
-var rm=path.match(/^\/r\/(?:Dragonfly-)?([^\/]+)\/?$/)||path.match(/^\/resolver\/?$/);
-var rcode=rm?(rm[1]||(new URLSearchParams(location.search).get('code')||'').replace(/^Dragonfly-/,'')):'';
-if(rcode){
-  fetch(RAW+'resolver-map.json').then(function(r){return r.json();}).then(function(map){
-    var t=map[rcode];if(!t){fail('Identifier not found: Dragonfly-'+rcode);return;}
-    var am=String(t).match(/\/articles\/([^\/]+)/);
-    location.replace(am?BASE+'articles/'+am[1]+'/':t);
-  }).catch(function(e){fail('Could not resolve identifier ('+e.message+').');});
-  return;
-}
-if(!slug){
-  var page=(path==='/'||path==='')?'index.html':path.replace(/^\//,'');
-  if(page.slice(-1)==='/')page+='index.html';
-  else if(page.indexOf('.')===-1)page+='/index.html';
-  fetch(RAW+page).then(function(r){if(!r.ok)throw new Error(page+' '+r.status);return r.text();})
-    .then(show).catch(function(e){fail('Could not load this page ('+e.message+').');});
-  return;
-}
-Promise.all([
-  fetch(RAW+'paper.html').then(function(r){if(!r.ok)throw new Error('template '+r.status);return r.text();}),
-  fetch(RAW+'data/'+encodeURIComponent(slug)+'.json').then(function(r){if(!r.ok)throw new Error('article '+r.status);return r.json();})
-]).then(function(res){
-  var tpl=res[0],a=res[1];
-  var cls=Array.isArray(a.classification)?a.classification:(a.classification?Object.keys(a.classification).map(function(k){return a.classification[k];}):[]);
-  var badges=[a.article_type||a.type,a.discipline,a.review,a.bncc].concat(cls).filter(Boolean);
-  var pdf=a.pdf_url||'',tex=a.tex_url||a.latex_url||'';
-  var secs=(a.sections||[]).map(function(s,i){return {id:'s'+(i+1),title:s.title||s.heading||('Section '+(i+1)),text:s.text||s.body||s.content||''};});
-  var refs=(a.references||[]).map(function(r){return typeof r==='string'?r:(r.text||r.title||JSON.stringify(r));});
-  var decl=a.declarations&&typeof a.declarations==='object'?Object.keys(a.declarations).map(function(k){return '<p><strong>'+esc(k.replace(/_/g,' '))+':</strong> '+fmt(a.declarations[k])+'</p>';}).join(''):'';
-  var journal='Dragonfly Journal of '+(a.discipline||'');
-  var own=SITE+'articles/'+encodeURIComponent(a.slug||slug)+'/';
-  var cite=esc(a.title||'')+'. '+esc(journal)+'. Published '+esc(a.published_long||a.published_at||'')+'. '+esc(a.code||'')+' '+own;
-  var head='<title>'+esc(a.title)+' | Dragonfly</title><meta name="description" content="'+esc(String(a.abstract||'').slice(0,300))+'"><link rel="canonical" href="'+own+'">';
-  var atype=String(a.article_type||a.type||'').replace(/-/g,' ').replace(/\b\w/g,function(c){return c.toUpperCase();});
-  var badgeHtml='<span class="badge">'+esc(journal)+'</span>'+(atype?'<span class="badge plain">'+esc(atype)+'</span>':'')+(a.bncc?'<span class="badge plain">BNCC '+esc(a.bncc)+'</span>':'')+cls.map(function(c){return '<span class="badge plain">'+esc(c)+'</span>';}).join('');
-  var kw=(a.keywords&&a.keywords.length)?'<div class="keywords"><b>Keywords:</b><ul>'+a.keywords.map(function(k){return '<li class="chip">'+esc(k)+'</li>';}).join('')+'</ul></div>':'';
-  var floats='';
-  (a.tables||[]).forEach(function(t){var rows=(t.rows||[]).map(function(r,i){return '<tr>'+r.map(function(c){return (i?'<td>':'<th>')+esc(c)+(i?'</td>':'</th>');}).join('')+'</tr>';}).join('');floats+='<figure class="float"><figcaption>'+esc(t.caption||'')+'</figcaption><div class="tablewrap"><table>'+rows+'</table></div>'+(t.source?'<p>'+esc(t.source)+'</p>':'')+'</figure>';});
-  (a.equations||[]).forEach(function(e){floats+='<div class="equation">'+esc(typeof e==='string'?e:(e.text||''))+'</div>';});
-  var declHtml=decl?'<section class="sec" id="declarations"><h2>Declarations</h2><dl class="decl">'+Object.keys(a.declarations).map(function(k){return '<div><dt>'+esc(k.replace(/_/g,' ').replace(/\b\w/g,function(c){return c.toUpperCase();}))+'</dt><dd>'+fmt(a.declarations[k])+'</dd></div>';}).join('')+'</dl></section>':'';
-  var body='<main id="main"><article aria-labelledby="article-title">'
-  +'<nav class="badges" aria-label="Article classification">'+badgeHtml+'</nav>'
-  +'<h1 id="article-title">'+esc(a.title)+'</h1>'
-  +'<div class="meta"><strong>'+esc(a.author||'')+'</strong>'+(a.orcid?' · ORCID <a rel="author noopener" href="https://orcid.org/'+esc(a.orcid)+'">'+esc(a.orcid)+'</a>':'')+((a.published_long||a.published_at)?' · Published <time datetime="'+esc(a.published_iso||a.published_at||'')+'">'+esc(a.published_long||a.published_at)+'</time>':'')+(a.discipline?' · '+esc(a.discipline):'')+'</div>'
-  +'<div class="actions">'
-  +(pdf?'<a class="btn primary" href="'+esc(pdf)+'" download aria-label="Download PDF (10 to 15 pages)">Download PDF</a>':'')
-  +(tex?'<a class="btn" href="'+esc(tex)+'" download aria-label="Download LaTeX source">Download LaTeX</a>':'')
-  +'<a class="btn" href="'+SITE+'">All articles</a></div>'
-  +(a.code?'<div class="id"><b>Dragonfly code:</b> <a href="'+own+'">'+esc(a.code)+'</a></div>':'')
-  +'<section class="abstract" aria-labelledby="abstract-h"><h2 id="abstract-h">Abstract</h2>'+paras(a.abstract)+kw+'</section>'
-  +secs.map(function(s,i){return '<section class="sec" id="'+s.id+'" aria-labelledby="'+s.id+'-h"><h2 id="'+s.id+'-h"><span class="num">'+(i+1)+'.</span>'+esc(s.title)+'</h2>'+paras(s.text)+'</section>';}).join('')
-  +floats+declHtml
-  +(refs.length?'<section class="sec" id="references"><h2>References</h2><ol class="refs">'+refs.map(function(r,i){return '<li id="ref-'+(i+1)+'">'+fmt(r)+'</li>';}).join('')+'</ol></section>':'')
-  +'<section class="cite" aria-label="How to cite"><h2>How to cite</h2><p class="citebox">'+cite+'</p></section>'
-  +'<footer>Dragonfly · A science communication website with scientific articles of 10 to 15 pages, across 14 disciplines, in English (ORCID 0009-0007-6299-2008). Every article carries one persistent identifier, its Dragonfly code, with open PDF and LaTeX files.</footer>'
-  +'</article></main>';
-  show(tpl.split('%%DG_HEAD%%').join(head).split('%%DG_BODY%%').join(body));
-}).catch(function(e){fail('Could not load this article ('+e.message+').');});
-})();
+fetch('https://raw.githubusercontent.com/andradepsa/d-fly/main/index.html?v='+Date.now()).then(function(r){return r.text();}).then(function(h){
+h=h.split("var BASE='/d-fly/';").join("var BASE='/fly/';")
+.split('/^\\/d-fly(?=\\/|$)/').join('/^\\/fly(?=\\/|$)/')
+.split('andradepsa.github.io/d-fly').join('andradepsa.github.io/fly');
+document.open();document.write(h);document.close();
+});
 </script>
 </body>
 </html>
