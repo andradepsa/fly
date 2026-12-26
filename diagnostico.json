@@ -1,152 +1,197 @@
 {
- "generated_at": "2026-12-26T08:53:06Z",
+ "generated_at": "2026-12-26T15:33:16Z",
  "totals": {
-  "chegou": 21418,
-  "fila": 0,
-  "publicado": 21418,
-  "aprovado_ultima": 9,
-  "reprovado_ultima": 8
+  "chegou": 22494,
+  "fila": 92,
+  "publicado": 22402,
+  "aprovado_ultima": 23,
+  "reprovado_ultima": 111
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1108,
-   "fila": 0,
-   "publicado": 1108,
+   "chegou": 1148,
+   "fila": 11,
+   "publicado": 1137,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1522,
-   "fila": 0,
-   "publicado": 1522,
+   "chegou": 1640,
+   "fila": 17,
+   "publicado": 1623,
    "aprovado_ultima": 4,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 9,
    "erro": ""
   },
   "English": {
-   "chegou": 1334,
-   "fila": 0,
-   "publicado": 1334,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "chegou": 1410,
+   "fila": 1,
+   "publicado": 1409,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 7,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1212,
-   "fila": 0,
-   "publicado": 1212,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "chegou": 1269,
+   "fila": 2,
+   "publicado": 1267,
+   "aprovado_ultima": 6,
+   "reprovado_ultima": 10,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1594,
-   "fila": 0,
-   "publicado": 1594,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 0,
+   "chegou": 1670,
+   "fila": 2,
+   "publicado": 1668,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 12,
    "erro": ""
   },
   "History": {
-   "chegou": 1939,
-   "fila": 0,
-   "publicado": 1939,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "chegou": 2056,
+   "fila": 4,
+   "publicado": 2052,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1081,
-   "fila": 0,
-   "publicado": 1081,
-   "aprovado_ultima": 0,
+   "chegou": 1136,
+   "fila": 7,
+   "publicado": 1129,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3172,
-   "fila": 0,
-   "publicado": 3172,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 0,
+   "chegou": 3238,
+   "fila": 8,
+   "publicado": 3230,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2105,
-   "fila": 0,
-   "publicado": 2105,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "chegou": 2139,
+   "fila": 3,
+   "publicado": 2136,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 13,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1192,
-   "fila": 0,
-   "publicado": 1192,
+   "chegou": 1254,
+   "fila": 2,
+   "publicado": 1252,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1358,
-   "fila": 0,
-   "publicado": 1358,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 2,
+   "chegou": 1465,
+   "fila": 4,
+   "publicado": 1461,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 15,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1206,
-   "fila": 0,
-   "publicado": 1206,
+   "chegou": 1251,
+   "fila": 6,
+   "publicado": 1245,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 13,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1286,
-   "fila": 0,
-   "publicado": 1286,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 0,
+   "chegou": 1400,
+   "fila": 22,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
    "erro": ""
   },
   "Game": {
-   "chegou": 1309,
-   "fila": 0,
-   "publicado": 1309,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "chegou": 1418,
+   "fila": 3,
+   "publicado": 1415,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 18,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 1 reprovado(s) na ultima rodada",
-  "Portuguese: 2 reprovado(s) na ultima rodada",
-  "Philosophy: 1 reprovado(s) na ultima rodada",
-  "Literature: 2 reprovado(s) na ultima rodada",
-  "General Knowledge: 1 reprovado(s) na ultima rodada",
-  "Game: 1 reprovado(s) na ultima rodada"
+  "Portuguese: 9 reprovado(s) na ultima rodada",
+  "English: 7 reprovado(s) na ultima rodada",
+  "Chemistry: 10 reprovado(s) na ultima rodada",
+  "Physics: 12 reprovado(s) na ultima rodada",
+  "History: 3 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 13 reprovado(s) na ultima rodada",
+  "Sociology: 3 reprovado(s) na ultima rodada",
+  "Literature: 15 reprovado(s) na ultima rodada",
+  "General Knowledge: 13 reprovado(s) na ultima rodada",
+  "Computer Science: 5 reprovado(s) na ultima rodada",
+  "Game: 18 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Motorcycle Taxi Vests and Soi Queues in Bangkok",
-   "disciplina": "Sociology",
-   "codigo": "Dragonfly-zXS2SNnpkEOS",
+   "titulo": "The Cloned Puppy Is Not the Same Dog: Children, Grief and Honest Naming",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-LOTQbN05Y2CP",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:47:03Z",
-   "url": "https://andradepsa.github.io/fly/articles/bangkok-motorcycle-taxi-vests-soi-queues/"
+   "publicado_em": "2026-12-26T15:17:21Z",
+   "url": "https://andradepsa.github.io/fly/articles/cloned-dog-not-same-dog-children-grief-identity-philosophy/"
   },
   {
-   "titulo": "Caral Circular Plazas and Cotton Exchange in the Supe Valley",
-   "disciplina": "History",
-   "codigo": "Dragonfly-yyq7chHaYlGa",
+   "titulo": "Each or for the Pair? Agreement, Unit Price and Checkout Dispute in a Portuguese T-Shirt Poster",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-RZtn21TtQvmE",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T15:09:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese/"
+  },
+  {
+   "titulo": "Neighbours lend ladders and drills through a building noticeboard",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-JyDL0q42Ei0R",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T14:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/neighbours-lend-ladders-and-drills-through-a-building-noticeboard/"
+  },
+  {
+   "titulo": "Apprentice barbers sweep floors before cutting paying customers hair",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-ixspVqLOAqXl",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T14:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/apprentice-barbers-sweep-floors-before-cutting-paying-customers-hair/"
+  },
+  {
+   "titulo": "Multilingual Classrooms, Translanguaging and the Use of Home Languages",
+   "disciplina": "English",
+   "codigo": "Dragonfly-yMMHlH0338X7",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -154,77 +199,38 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-24T21:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/caral-supe-valley-circular-plazas/"
+   "url": "https://andradepsa.github.io/fly/articles/multilingual-classrooms-translanguaging-and-the-use-of-home-languages/"
   },
   {
-   "titulo": "Cosmic Ray Dose Accumulated by Aircrew on Polar Routes",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-qBpAjoXSe5W8",
+   "titulo": "Technical Terms in Nursing Handovers and the Risk of Near-Synonyms",
+   "disciplina": "English",
+   "codigo": "Dragonfly-w0xkucXqw6Jp",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T20:35:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/aircrew-cosmic-ray-dose-polar-routes/"
+   "publicado_em": "2026-12-24T21:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/technical-terms-in-nursing-handovers-and-the-risk-of-near-synonyms/"
   },
   {
-   "titulo": "Fogareu of Goias: Torch Procession and Holy Week Chant",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-ZX1fSNIJkv9G",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T18:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/fogareu-goias-holy-week-procession-chant/"
-  },
-  {
-   "titulo": "Designing Dark Patterns in Consent Interfaces for Bad Days: Containing hidden gesture dependence in cookie consent banners",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-8nmbLMWh7n1L",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T18:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/dark-patterns-consent-interface-ethics-failure-modes-recovery-design/"
-  },
-  {
-   "titulo": "Closing Syllables Late: The Acquisition Order of Portuguese Codas in Children",
+   "titulo": "Counting What Holds Together: Correct Word Sequences in Portuguese Writing Samples",
    "disciplina": "Portuguese",
-   "codigo": "Dragonfly-2cqMqSB6bXAW",
+   "codigo": "Dragonfly-yHiOfLaZtzUi",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T16:41:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/coda-acquisition-order-portuguese-children/"
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/correct-word-sequences-scoring-portuguese-writing/"
   },
   {
-   "titulo": "Cochin Portuguese Creole: An Extinct Vernacular of the Malabar Coast",
+   "titulo": "Not This, That: Prosody of Corrective Focus",
    "disciplina": "Portuguese",
-   "codigo": "Dragonfly-VdbV4kpDHo58",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T16:09:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/cochin-portuguese-creole-malabar-extinct-vernacular/"
-  },
-  {
-   "titulo": "Vowels Through an Implant: Perception With Cochlear Devices",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-agTTpUJQp3rf",
+   "codigo": "Dragonfly-TPRFlAngzacU",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -232,59 +238,59 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/cochlear-implant-vowel-perception-portuguese/"
+   "url": "https://andradepsa.github.io/fly/articles/corrective-focus-nao-x-y-prosody/"
   },
   {
-   "titulo": "Final l That Sounds Like u: Reading and Spelling in Portuguese",
+   "titulo": "We Got It Wrong, Quietly: Correction Notes and Trust in Brazilian News",
    "disciplina": "Portuguese",
-   "codigo": "Dragonfly-bb92JPfdUsoY",
+   "codigo": "Dragonfly-dHzzW6b4Y4eX",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T08:40:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/coda-l-vocalisation-portuguese-reading-spelling/"
+   "publicado_em": "2026-12-21T10:03:57Z",
+   "url": "https://andradepsa.github.io/fly/articles/correction-note-wording-brazilian-news-trust/"
   },
   {
-   "titulo": "Subak Irrigation Temples and Rice Terraces in Bali",
-   "disciplina": "Sociology",
-   "codigo": "Dragonfly-hBzZwTterwQF",
+   "titulo": "Lanmodulin and the Earbud Magnet: Auditing Biological Neodymium Recovery",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-ntPGVaHvyBn5",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:47:03Z",
-   "url": "https://andradepsa.github.io/fly/articles/bali-subak-irrigation-temples-rice-terraces/"
+   "publicado_em": "2026-12-26T15:18:40Z",
+   "url": "https://andradepsa.github.io/fly/articles/lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit/"
   },
   {
-   "titulo": "Canadian Shield Peatlands and Boreal Carbon Geography",
+   "titulo": "Counting handshakes and diagonals through combinations in a classroom circle",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-RqTGYOdSZgjc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T14:24:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle/"
+  },
+  {
+   "titulo": "Oyster reef restoration rebuilding shorelines in a subsiding delta bay",
    "disciplina": "Geography",
-   "codigo": "Dragonfly-KJTib4j1cMcT",
+   "codigo": "Dragonfly-4Jvyexk8XtNW",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:45:19Z",
-   "url": "https://andradepsa.github.io/fly/articles/canadian-shield-peatland-carbon/"
-  },
-  {
-   "titulo": "Canary Islands Desalination, Tourism and Arid Island Water",
-   "disciplina": "Geography",
-   "codigo": "Dragonfly-vOuqG25modQH",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:45:19Z",
-   "url": "https://andradepsa.github.io/fly/articles/canary-islands-desalination-tourism-water/"
+   "publicado_em": "2026-12-26T14:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay/"
   }
  ],
  "ok": false
