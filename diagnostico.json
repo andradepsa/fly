@@ -1,292 +1,297 @@
 {
- "generated_at": "2026-12-26T19:42:43Z",
+ "generated_at": "2026-12-26T23:06:24Z",
  "totals": {
-  "chegou": 23059,
-  "fila": 98,
-  "publicado": 22961,
-  "aprovado_ultima": 11,
-  "reprovado_ultima": 47
+  "chegou": 23445,
+  "fila": 66,
+  "publicado": 23379,
+  "aprovado_ultima": 16,
+  "reprovado_ultima": 65
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1170,
-   "fila": 10,
-   "publicado": 1160,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 8,
-   "erro": ""
-  },
-  "Portuguese": {
-   "chegou": 1667,
-   "fila": 10,
-   "publicado": 1657,
-   "aprovado_ultima": 2,
+   "chegou": 1190,
+   "fila": 7,
+   "publicado": 1183,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 7,
    "erro": ""
   },
+  "Portuguese": {
+   "chegou": 1683,
+   "fila": 8,
+   "publicado": 1675,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": ""
+  },
   "English": {
-   "chegou": 1460,
-   "fila": 3,
-   "publicado": 1457,
+   "chegou": 1515,
+   "fila": 7,
+   "publicado": 1508,
    "aprovado_ultima": 2,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1331,
-   "fila": 12,
-   "publicado": 1319,
+   "chegou": 1345,
+   "fila": 0,
+   "publicado": 1345,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1705,
-   "fila": 2,
-   "publicado": 1703,
-   "aprovado_ultima": 1,
+   "chegou": 1728,
+   "fila": 4,
+   "publicado": 1724,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
   "History": {
-   "chegou": 2092,
-   "fila": 8,
-   "publicado": 2084,
-   "aprovado_ultima": 0,
+   "chegou": 2115,
+   "fila": 2,
+   "publicado": 2113,
+   "aprovado_ultima": 4,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1194,
-   "fila": 4,
-   "publicado": 1190,
+   "chegou": 1228,
+   "fila": 6,
+   "publicado": 1222,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 6,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3303,
-   "fila": 5,
-   "publicado": 3298,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 5,
+   "chegou": 3329,
+   "fila": 4,
+   "publicado": 3325,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 15,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2188,
+   "chegou": 2214,
    "fila": 5,
-   "publicado": 2183,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "publicado": 2209,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1292,
-   "fila": 12,
-   "publicado": 1280,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "chegou": 1311,
+   "fila": 0,
+   "publicado": 1311,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1479,
-   "fila": 6,
-   "publicado": 1473,
+   "chegou": 1492,
+   "fila": 5,
+   "publicado": 1487,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1286,
-   "fila": 4,
-   "publicado": 1282,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 9,
+   "chegou": 1327,
+   "fila": 7,
+   "publicado": 1320,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1420,
-   "fila": 7,
-   "publicado": 1413,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 7,
+   "chegou": 1437,
+   "fila": 4,
+   "publicado": 1433,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Game": {
-   "chegou": 1472,
-   "fila": 10,
-   "publicado": 1462,
+   "chegou": 1531,
+   "fila": 7,
+   "publicado": 1524,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 10,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 8 reprovado(s) na ultima rodada",
-  "Portuguese: 7 reprovado(s) na ultima rodada",
-  "English: 1 reprovado(s) na ultima rodada",
+  "Mathematics: 7 reprovado(s) na ultima rodada",
+  "Portuguese: 4 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
+  "Chemistry: 2 reprovado(s) na ultima rodada",
   "Physics: 3 reprovado(s) na ultima rodada",
-  "Biology: 5 reprovado(s) na ultima rodada",
-  "Literature: 7 reprovado(s) na ultima rodada",
-  "General Knowledge: 9 reprovado(s) na ultima rodada",
-  "Computer Science: 7 reprovado(s) na ultima rodada"
+  "Geography: 6 reprovado(s) na ultima rodada",
+  "Biology: 15 reprovado(s) na ultima rodada",
+  "Philosophy: 3 reprovado(s) na ultima rodada",
+  "Sociology: 3 reprovado(s) na ultima rodada",
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 3 reprovado(s) na ultima rodada",
+  "Computer Science: 3 reprovado(s) na ultima rodada",
+  "Game: 10 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "152 Markov triples below one trillion: Vieta tree census and uniqueness of maxima",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-O20nrFWWksgt",
+   "titulo": "Ferrihydrite and arsenate adsorption: phosphate competition, mineral aging and the dose that actually matters",
+   "disciplina": "Chemistry",
+   "codigo": "Dragonfly-Fj14JWijAVGT",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T17:10:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/markov-numbers-vieta-tree-census-trillion-uniqueness/"
+   "publicado_em": "2026-12-26T20:42:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/ferrihydrite-arsenate-adsorption-phosphate-competition-aging-goethite-water-treatment/"
   },
   {
-   "titulo": "History helps only when order repeats: local and gshare branch prediction across six patterns",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-dYMrBk31KFHH",
+   "titulo": "Diffusive gradients in thin films: labile metals, diffusion layers and the kinetic window of passive sampling",
+   "disciplina": "Chemistry",
+   "codigo": "Dragonfly-mBWUhcOhR9Uk",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T17:10:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/branch-predictor-history-aliasing-pattern-accuracy-gshare-local/"
+   "publicado_em": "2026-12-26T20:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/diffusive-gradients-thin-films-labile-metals-passive-sampling-diffusion-layer-kinetics/"
   },
   {
-   "titulo": "The Head That Rebuilds the Body: Extreme Autotomy and Regeneration in Elysia Sea Slugs",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-KepZEbMjvLBk",
+   "titulo": "Reactor four at Chernobyl in 1986: secrecy, evacuation and the long containment of a Soviet disaster",
+   "disciplina": "History",
+   "codigo": "Dragonfly-z90Yc3zveSiH",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T17:05:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/elysia-marginata-extreme-autotomy-head-survival-whole-body-regeneration-kleptoplasty/"
+   "publicado_em": "2026-12-26T20:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/chernobyl-reactor-four-evacuation-liquidators-containment-1986-2019/"
   },
   {
-   "titulo": "A Bacterial Compass Built by a Cytoskeleton: MamK, Magnetosome Chains, and Organelle Inheritance",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-XLfEy3X6keJ4",
+   "titulo": "The influenza pandemic of 1918 and 1919: troop movement, city closures and a forgotten mortality crisis",
+   "disciplina": "History",
+   "codigo": "Dragonfly-G7uzLwMul3OR",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T17:05:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/magnetospirillum-gryphiswaldense-mamk-magnetosome-chain-segregation-compass/"
+   "publicado_em": "2026-12-26T20:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/influenza-pandemic-1918-troop-movement-city-closures-mortality/"
   },
   {
-   "titulo": "The cushion that positions the belt: booster seats, belt fit, routing, posture and rear seating",
+   "titulo": "Mulberry harbours at Normandy in 1944: artificial ports, the June storm and Allied supply ashore",
+   "disciplina": "History",
+   "codigo": "Dragonfly-CFH61veZp8vp",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T20:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mulberry-harbours-normandy-artificial-ports-storm-supply-1944/"
+  },
+  {
+   "titulo": "Silica aerogels dried at ambient pressure: capillary stress, spring-back and surface hydrophobisation",
+   "disciplina": "Chemistry",
+   "codigo": "Dragonfly-JZuZO7TBgraO",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T20:38:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation/"
+  },
+  {
+   "titulo": "Big red ball: adjective order, subjectivity and restrictiveness in English",
+   "disciplina": "English",
+   "codigo": "Dragonfly-rzmeA8NS7KOH",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T20:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/adjective-order-subjectivity-restrictiveness-length-english-noun-phrase/"
+  },
+  {
+   "titulo": "The vanishing vowel: schwa syncope, frequency and predictability in English speech",
+   "disciplina": "English",
+   "codigo": "Dragonfly-mldLmxoNsFxt",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T20:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech/"
+  },
+  {
+   "titulo": "Manuscripts of Timbuktu: Sankore scholarship, family libraries and the book trade",
+   "disciplina": "History",
+   "codigo": "Dragonfly-wvMX3cHh4oAH",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T20:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/timbuktu-sankore-manuscripts-songhai-scholarship-book-trade/"
+  },
+  {
+   "titulo": "The locker is not the delivery: parcel lockers, collection distance and dwell time",
    "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-QCT2uTvHw5eT",
+   "codigo": "Dragonfly-VC2LU1HsZo7R",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T17:01:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/booster-seats-belt-fit-routing-posture-rear-seating-children/"
+   "publicado_em": "2026-12-26T20:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/automated-parcel-lockers-collection-distance-dwell-time-last-mile-delivery/"
   },
   {
-   "titulo": "1037 after ten million terms: exact Mertens function sign census and Mobius summatory behaviour",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-9a07RwDeXMxy",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T16:59:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mertens-function-sign-census-ten-million-mobius-summatory/"
-  },
-  {
-   "titulo": "The gate that must latch: pool fencing, isolation barriers, inspection and child drowning prevention",
+   "titulo": "Written in worn grass: desire lines, pedestrian shortcuts and when to pave them",
    "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-7yF7rtikiEVj",
+   "codigo": "Dragonfly-WVCwAWrgNHLl",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T16:58:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/pool-fencing-isolation-gates-inspection-child-drowning-prevention/"
+   "publicado_em": "2026-12-26T20:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/desire-lines-worn-shortcuts-pedestrian-paths-pave-redirect-restore/"
   },
   {
-   "titulo": "The orange box is a chain: flight data and voice recorders, survivability, readout and safety learning",
-   "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-y0DmeHJ8Aftp",
+   "titulo": "Gratitude without debt: appreciation, obligation, and the moral grammar of thanks",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-x21zdlT79wg0",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T14:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/flight-recorders-data-voice-survivability-readout-safety-learning/"
-  },
-  {
-   "titulo": "Você viu quem? Wh-in-situ, shared ground, and echo questions in Brazilian Portuguese",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-Uul0Lb40ddrq",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T13:59:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/voce-viu-quem-wh-in-situ-question-word-placement-brazilian-portuguese/"
-  },
-  {
-   "titulo": "Cujo, Cuja, Cujos: The Possessive Relative and Its Agreement Trap",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-EMeyzI4hjNCZ",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T17:19:25Z",
-   "url": "https://andradepsa.github.io/fly/articles/cujo-relative-possessive-cuja-cujos-agreement-portuguese/"
-  },
-  {
-   "titulo": "Mobile Interaction: Gestures, Attention and Context of Use",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-lURd0KQ1FFKP",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mobile-interaction-gestures-attention-context/"
-  },
-  {
-   "titulo": "Surrender Vote Thresholds, Comeback Hope and Exit Costs in MOBA Game Design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-c1X6nItIzNaL",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T17:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/surrender-vote-threshold-comeback-hope-exit-cost-moba-game-design/"
+   "publicado_em": "2026-12-26T20:34:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/gratitude-without-debt-appreciation-obligation-thanks-philosophy/"
   }
  ],
  "ok": false
