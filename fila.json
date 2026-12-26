@@ -1,94 +1,94 @@
 {
- "generated_at": "2026-12-25T21:52:16Z",
+ "generated_at": "2026-12-26T01:52:33Z",
  "disciplines": {
   "Mathematics": {
-   "chegou": 1055,
-   "fila": 2,
-   "publicado": 1053,
+   "chegou": 1090,
+   "fila": 0,
+   "publicado": 1090,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1378,
-   "fila": 2,
-   "publicado": 1376,
+   "chegou": 1436,
+   "fila": 0,
+   "publicado": 1436,
    "erro": ""
   },
   "English": {
-   "chegou": 1286,
-   "fila": 2,
-   "publicado": 1284,
+   "chegou": 1314,
+   "fila": 0,
+   "publicado": 1314,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1156,
-   "fila": 1,
-   "publicado": 1155,
+   "chegou": 1190,
+   "fila": 0,
+   "publicado": 1190,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1503,
-   "fila": 2,
-   "publicado": 1501,
+   "chegou": 1545,
+   "fila": 0,
+   "publicado": 1545,
    "erro": ""
   },
   "History": {
-   "chegou": 1862,
-   "fila": 2,
-   "publicado": 1860,
+   "chegou": 1907,
+   "fila": 0,
+   "publicado": 1907,
    "erro": ""
   },
   "Geography": {
-   "chegou": 998,
-   "fila": 2,
-   "publicado": 996,
+   "chegou": 1039,
+   "fila": 0,
+   "publicado": 1039,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3085,
+   "chegou": 3135,
    "fila": 0,
-   "publicado": 3085,
+   "publicado": 3135,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2026,
-   "fila": 1,
-   "publicado": 2025,
+   "chegou": 2071,
+   "fila": 0,
+   "publicado": 2071,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1092,
-   "fila": 1,
-   "publicado": 1091,
-   "erro": ""
-  },
-  "Literature": {
-   "chegou": 1194,
-   "fila": 2,
-   "publicado": 1192,
-   "erro": ""
-  },
-  "General Knowledge": {
-   "chegou": 1149,
-   "fila": 4,
+   "chegou": 1145,
+   "fila": 0,
    "publicado": 1145,
    "erro": ""
   },
+  "Literature": {
+   "chegou": 1299,
+   "fila": 3,
+   "publicado": 1296,
+   "erro": ""
+  },
+  "General Knowledge": {
+   "chegou": 1182,
+   "fila": 0,
+   "publicado": 1182,
+   "erro": ""
+  },
   "Computer Science": {
-   "chegou": 1152,
-   "fila": 6,
-   "publicado": 1146,
+   "chegou": 1240,
+   "fila": 3,
+   "publicado": 1237,
    "erro": ""
   },
   "Game": {
-   "chegou": 1212,
-   "fila": 5,
-   "publicado": 1207,
+   "chegou": 1286,
+   "fila": 1,
+   "publicado": 1285,
    "erro": ""
   }
  },
  "totals": {
-  "chegou": 20148,
-  "fila": 32,
-  "publicado": 20116
+  "chegou": 20879,
+  "fila": 7,
+  "publicado": 20872
  }
 }
