@@ -1,290 +1,290 @@
 {
- "generated_at": "2026-12-26T02:21:41Z",
+ "generated_at": "2026-12-26T08:53:06Z",
  "totals": {
-  "chegou": 21027,
-  "fila": 72,
-  "publicado": 20955,
-  "aprovado_ultima": 22,
+  "chegou": 21418,
+  "fila": 0,
+  "publicado": 21418,
+  "aprovado_ultima": 9,
   "reprovado_ultima": 8
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1094,
-   "fila": 1,
-   "publicado": 1093,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 2,
+   "chegou": 1108,
+   "fila": 0,
+   "publicado": 1108,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1453,
-   "fila": 11,
-   "publicado": 1442,
-   "aprovado_ultima": 3,
+   "chegou": 1522,
+   "fila": 0,
+   "publicado": 1522,
+   "aprovado_ultima": 4,
    "reprovado_ultima": 2,
    "erro": ""
   },
   "English": {
-   "chegou": 1324,
-   "fila": 6,
-   "publicado": 1318,
-   "aprovado_ultima": 1,
+   "chegou": 1334,
+   "fila": 0,
+   "publicado": 1334,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1200,
-   "fila": 6,
-   "publicado": 1194,
-   "aprovado_ultima": 1,
+   "chegou": 1212,
+   "fila": 0,
+   "publicado": 1212,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1560,
-   "fila": 6,
-   "publicado": 1554,
-   "aprovado_ultima": 2,
+   "chegou": 1594,
+   "fila": 0,
+   "publicado": 1594,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "History": {
-   "chegou": 1916,
-   "fila": 6,
-   "publicado": 1910,
-   "aprovado_ultima": 2,
+   "chegou": 1939,
+   "fila": 0,
+   "publicado": 1939,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1045,
-   "fila": 1,
-   "publicado": 1044,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 1,
+   "chegou": 1081,
+   "fila": 0,
+   "publicado": 1081,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3144,
-   "fila": 5,
-   "publicado": 3139,
-   "aprovado_ultima": 2,
+   "chegou": 3172,
+   "fila": 0,
+   "publicado": 3172,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2080,
-   "fila": 5,
-   "publicado": 2075,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 0,
+   "chegou": 2105,
+   "fila": 0,
+   "publicado": 2105,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1152,
-   "fila": 1,
-   "publicado": 1151,
-   "aprovado_ultima": 3,
+   "chegou": 1192,
+   "fila": 0,
+   "publicado": 1192,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1317,
-   "fila": 3,
-   "publicado": 1314,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 1,
+   "chegou": 1358,
+   "fila": 0,
+   "publicado": 1358,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1190,
-   "fila": 4,
-   "publicado": 1186,
+   "chegou": 1206,
+   "fila": 0,
+   "publicado": 1206,
    "aprovado_ultima": 0,
    "reprovado_ultima": 1,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1252,
-   "fila": 9,
-   "publicado": 1243,
-   "aprovado_ultima": 0,
+   "chegou": 1286,
+   "fila": 0,
+   "publicado": 1286,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Game": {
-   "chegou": 1300,
-   "fila": 8,
-   "publicado": 1292,
+   "chegou": 1309,
+   "fila": 0,
+   "publicado": 1309,
    "aprovado_ultima": 0,
    "reprovado_ultima": 1,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 2 reprovado(s) na ultima rodada",
+  "Mathematics: 1 reprovado(s) na ultima rodada",
   "Portuguese: 2 reprovado(s) na ultima rodada",
-  "Geography: 1 reprovado(s) na ultima rodada",
-  "Literature: 1 reprovado(s) na ultima rodada",
+  "Philosophy: 1 reprovado(s) na ultima rodada",
+  "Literature: 2 reprovado(s) na ultima rodada",
   "General Knowledge: 1 reprovado(s) na ultima rodada",
   "Game: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Swap, Taste, Reply, Remember: Reading an English Recipe Exchange Among Amateur Cooks by Ingredient, Voice, Thread, and Table",
+   "titulo": "Motorcycle Taxi Vests and Soi Queues in Bangkok",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-zXS2SNnpkEOS",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:47:03Z",
+   "url": "https://andradepsa.github.io/fly/articles/bangkok-motorcycle-taxi-vests-soi-queues/"
+  },
+  {
+   "titulo": "Caral Circular Plazas and Cotton Exchange in the Supe Valley",
+   "disciplina": "History",
+   "codigo": "Dragonfly-yyq7chHaYlGa",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/caral-supe-valley-circular-plazas/"
+  },
+  {
+   "titulo": "Cosmic Ray Dose Accumulated by Aircrew on Polar Routes",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-qBpAjoXSe5W8",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T20:35:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/aircrew-cosmic-ray-dose-polar-routes/"
+  },
+  {
+   "titulo": "Fogareu of Goias: Torch Procession and Holy Week Chant",
    "disciplina": "Literature",
-   "codigo": "Dragonfly-EOf8zNgYXGZ0",
+   "codigo": "Dragonfly-ZX1fSNIJkv9G",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T02:10:47Z",
-   "url": "https://andradepsa.github.io/fly/articles/english-recipe-exchange-amateur-cooks-forum-ingredient-voice-thread-table/"
+   "publicado_em": "2026-12-21T18:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/fogareu-goias-holy-week-procession-chant/"
   },
   {
-   "titulo": "Sixty-Two Worker-Weeks Hold: A Cooperative Game of Piaui Youth, Apple Harvests and the Road South",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-FzAOAxEWa1TH",
+   "titulo": "Designing Dark Patterns in Consent Interfaces for Bad Days: Containing hidden gesture dependence in cookie consent banners",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-8nmbLMWh7n1L",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T02:07:37Z",
-   "url": "https://andradepsa.github.io/fly/articles/piaui-youth-apple-harvest-santa-catarina-sixty-two-worker-weeks-game/"
+   "publicado_em": "2026-12-21T18:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/dark-patterns-consent-interface-ethics-failure-modes-recovery-design/"
   },
   {
-   "titulo": "Fasten, Listen, Look, Leave: Reading English Flight Safety Instructions by Card, Voice, Gesture, and Exit",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-tjRjS6zDDQI5",
+   "titulo": "Closing Syllables Late: The Acquisition Order of Portuguese Codas in Children",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-2cqMqSB6bXAW",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T02:07:22Z",
-   "url": "https://andradepsa.github.io/fly/articles/english-flight-safety-instructions-takeoff-card-voice-gesture-exit/"
+   "publicado_em": "2026-12-21T16:41:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/coda-acquisition-order-portuguese-children/"
   },
   {
-   "titulo": "Berry Bowl, White Disc: Reading English Words on an Acai and Tapioca Menu by Name, Gloss, Price, and Answer",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-yaHFi01brgO8",
+   "titulo": "Cochin Portuguese Creole: An Extinct Vernacular of the Malabar Coast",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-VdbV4kpDHo58",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T01:58:34Z",
-   "url": "https://andradepsa.github.io/fly/articles/english-words-acai-tapioca-menu-name-gloss-price-answer/"
+   "publicado_em": "2026-12-21T16:09:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/cochin-portuguese-creole-malabar-extinct-vernacular/"
   },
   {
-   "titulo": "Signs Above the Restaurants: Reading a Korean Neighbourhood by Sign, Taste, Gather, and Answer",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-Gtwd6uX966ti",
+   "titulo": "Vowels Through an Implant: Perception With Cochlear Devices",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-agTTpUJQp3rf",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T01:54:40Z",
-   "url": "https://andradepsa.github.io/fly/articles/korean-neighbourhood-signs-sign-taste-gather-answer/"
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/cochlear-implant-vowel-perception-portuguese/"
   },
   {
-   "titulo": "English choir rehearsal emails sharing part learning tracks",
-   "disciplina": "English",
-   "codigo": "Dragonfly-2VyElPSvcOtf",
+   "titulo": "Final l That Sounds Like u: Reading and Spelling in Portuguese",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-bb92JPfdUsoY",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T01:28:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/english-choir-rehearsal-email-part-learning-tracks/"
+   "publicado_em": "2026-12-21T08:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/coda-l-vocalisation-portuguese-reading-spelling/"
   },
   {
-   "titulo": "A football scout overlooks girls training on the same muddy pitch as boys",
-   "disciplina": "Philosophy",
-   "codigo": "Dragonfly-RRKqKQSdz8k0",
+   "titulo": "Subak Irrigation Temples and Rice Terraces in Bali",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-hBzZwTterwQF",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T01:20:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/a-football-scout-overlooks-girls-training-on-the-same-muddy-pitch-as-boys/"
+   "publicado_em": "2026-12-24T21:47:03Z",
+   "url": "https://andradepsa.github.io/fly/articles/bali-subak-irrigation-temples-rice-terraces/"
   },
   {
-   "titulo": "A goalkeeper admits handling the ball outside the area before the referee decides",
-   "disciplina": "Philosophy",
-   "codigo": "Dragonfly-j6VtdoAj9ClI",
+   "titulo": "Canadian Shield Peatlands and Boreal Carbon Geography",
+   "disciplina": "Geography",
+   "codigo": "Dragonfly-KJTib4j1cMcT",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T01:20:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/a-goalkeeper-admits-handling-the-ball-outside-the-area-before-the-referee-decides/"
+   "publicado_em": "2026-12-24T21:45:19Z",
+   "url": "https://andradepsa.github.io/fly/articles/canadian-shield-peatland-carbon/"
   },
   {
-   "titulo": "A lighthouse keeper writes tide tables as verses for a daughter inland",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-pJJVj166Epoe",
+   "titulo": "Canary Islands Desalination, Tourism and Arid Island Water",
+   "disciplina": "Geography",
+   "codigo": "Dragonfly-vOuqG25modQH",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T01:20:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/a-lighthouse-keeper-writes-tide-tables-as-verses-for-a-daughter-inland/"
-  },
-  {
-   "titulo": "A mural repaints a famous shipwreck with delivery riders crossing a flooded avenue",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-69l20Aqg9zZs",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T01:20:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/a-mural-repaints-a-famous-shipwreck-with-delivery-riders-crossing-a-flooded-avenue/"
-  },
-  {
-   "titulo": "Grandchildren narrate a dictatorship through photographs hidden inside a biscuit tin",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-XSeTHUt2uqwU",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T01:20:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/grandchildren-narrate-a-dictatorship-through-photographs-hidden-inside-a-biscuit-tin/"
-  },
-  {
-   "titulo": "School cooks turn stained recipe cards into a cookbook of migration stories",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-7jtdOsui4fIl",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T01:20:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/school-cooks-turn-stained-recipe-cards-into-a-cookbook-of-migration-stories/"
+   "publicado_em": "2026-12-24T21:45:19Z",
+   "url": "https://andradepsa.github.io/fly/articles/canary-islands-desalination-tourism-water/"
   }
  ],
  "ok": false
