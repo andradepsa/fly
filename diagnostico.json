@@ -1,286 +1,290 @@
 {
- "generated_at": "2026-12-25T22:08:06Z",
+ "generated_at": "2026-12-26T02:21:41Z",
  "totals": {
-  "chegou": 20166,
-  "fila": 9,
-  "publicado": 20157,
-  "aprovado_ultima": 23,
-  "reprovado_ultima": 2
+  "chegou": 21027,
+  "fila": 72,
+  "publicado": 20955,
+  "aprovado_ultima": 22,
+  "reprovado_ultima": 8
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1056,
-   "fila": 0,
-   "publicado": 1056,
+   "chegou": 1094,
+   "fila": 1,
+   "publicado": 1093,
    "aprovado_ultima": 2,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1378,
-   "fila": 0,
-   "publicado": 1378,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 0,
+   "chegou": 1453,
+   "fila": 11,
+   "publicado": 1442,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "English": {
-   "chegou": 1286,
-   "fila": 0,
-   "publicado": 1286,
+   "chegou": 1324,
+   "fila": 6,
+   "publicado": 1318,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1158,
-   "fila": 0,
-   "publicado": 1158,
+   "chegou": 1200,
+   "fila": 6,
+   "publicado": 1194,
    "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1504,
-   "fila": 0,
-   "publicado": 1504,
+   "chegou": 1560,
+   "fila": 6,
+   "publicado": 1554,
    "aprovado_ultima": 2,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "History": {
-   "chegou": 1862,
-   "fila": 0,
-   "publicado": 1862,
+   "chegou": 1916,
+   "fila": 6,
+   "publicado": 1910,
    "aprovado_ultima": 2,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Geography": {
-   "chegou": 999,
-   "fila": 0,
-   "publicado": 999,
+   "chegou": 1045,
+   "fila": 1,
+   "publicado": 1044,
    "aprovado_ultima": 2,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3087,
-   "fila": 1,
-   "publicado": 3086,
-   "aprovado_ultima": 0,
+   "chegou": 3144,
+   "fila": 5,
+   "publicado": 3139,
+   "aprovado_ultima": 2,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2027,
-   "fila": 1,
-   "publicado": 2026,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
-   "erro": ""
-  },
-  "Sociology": {
-   "chegou": 1094,
-   "fila": 1,
-   "publicado": 1093,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Literature": {
-   "chegou": 1202,
-   "fila": 3,
-   "publicado": 1199,
+   "chegou": 2080,
+   "fila": 5,
+   "publicado": 2075,
    "aprovado_ultima": 2,
    "reprovado_ultima": 0,
    "erro": ""
   },
-  "General Knowledge": {
-   "chegou": 1149,
-   "fila": 0,
-   "publicado": 1149,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Computer Science": {
-   "chegou": 1151,
-   "fila": 3,
-   "publicado": 1148,
+  "Sociology": {
+   "chegou": 1152,
+   "fila": 1,
+   "publicado": 1151,
    "aprovado_ultima": 3,
    "reprovado_ultima": 0,
    "erro": ""
   },
-  "Game": {
-   "chegou": 1213,
-   "fila": 0,
-   "publicado": 1213,
-   "aprovado_ultima": 1,
+  "Literature": {
+   "chegou": 1317,
+   "fila": 3,
+   "publicado": 1314,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 1,
+   "erro": ""
+  },
+  "General Knowledge": {
+   "chegou": 1190,
+   "fila": 4,
+   "publicado": 1186,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": ""
+  },
+  "Computer Science": {
+   "chegou": 1252,
+   "fila": 9,
+   "publicado": 1243,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Game": {
+   "chegou": 1300,
+   "fila": 8,
+   "publicado": 1292,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   }
  },
  "alerts": [
-  "English: 1 reprovado(s) na ultima rodada",
-  "Philosophy: 1 reprovado(s) na ultima rodada"
+  "Mathematics: 2 reprovado(s) na ultima rodada",
+  "Portuguese: 2 reprovado(s) na ultima rodada",
+  "Geography: 1 reprovado(s) na ultima rodada",
+  "Literature: 1 reprovado(s) na ultima rodada",
+  "General Knowledge: 1 reprovado(s) na ultima rodada",
+  "Game: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "The Blender That Smelled of Burning: A Cooperative Game of a Stalled Blade, Back EMF and Motor Heat",
+   "titulo": "Swap, Taste, Reply, Remember: Reading an English Recipe Exchange Among Amateur Cooks by Ingredient, Voice, Thread, and Table",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-EOf8zNgYXGZ0",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T02:10:47Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-recipe-exchange-amateur-cooks-forum-ingredient-voice-thread-table/"
+  },
+  {
+   "titulo": "Sixty-Two Worker-Weeks Hold: A Cooperative Game of Piaui Youth, Apple Harvests and the Road South",
    "disciplina": "Game",
-   "codigo": "Dragonfly-SxtMXv0iGnoC",
+   "codigo": "Dragonfly-FzAOAxEWa1TH",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T22:01:07Z",
-   "url": "https://andradepsa.github.io/fly/articles/blender-motor-burning-smell-blade-stall-game/"
+   "publicado_em": "2026-12-26T02:07:37Z",
+   "url": "https://andradepsa.github.io/fly/articles/piaui-youth-apple-harvest-santa-catarina-sixty-two-worker-weeks-game/"
   },
   {
-   "titulo": "The Garden That Clicks Softly: A Cooperative Game of Natural Potassium, Backyard Soil and Background Radiation",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-1UZ1iQZVFyrt",
+   "titulo": "Fasten, Listen, Look, Leave: Reading English Flight Safety Instructions by Card, Voice, Gesture, and Exit",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-tjRjS6zDDQI5",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:49:21Z",
-   "url": "https://andradepsa.github.io/fly/articles/natural-potassium-backyard-soil-samples-background-radiation-game/"
+   "publicado_em": "2026-12-26T02:07:22Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-flight-safety-instructions-takeoff-card-voice-gesture-exit/"
   },
   {
-   "titulo": "Weighing Oranges in the Wind: A Cooperative Game of Market Scales, Gusts and Honest Uncertainty",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-gjqfT8Ala9KN",
+   "titulo": "Berry Bowl, White Disc: Reading English Words on an Acai and Tapioca Menu by Name, Gloss, Price, and Answer",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-yaHFi01brgO8",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:45:05Z",
-   "url": "https://andradepsa.github.io/fly/articles/market-scale-wind-gusts-pan-oscillation-uncertainty-game/"
+   "publicado_em": "2026-12-26T01:58:34Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-words-acai-tapioca-menu-name-gloss-price-answer/"
   },
   {
-   "titulo": "Separating Leaf Pigments on Filter Paper: A Cooperative Game of Solvent Fronts and Retention Factors",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-8oFFLB6kdYTS",
+   "titulo": "Signs Above the Restaurants: Reading a Korean Neighbourhood by Sign, Taste, Gather, and Answer",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-Gtwd6uX966ti",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:41:34Z",
-   "url": "https://andradepsa.github.io/fly/articles/leaf-pigments-filter-paper-chromatography-retention-factor-game/"
+   "publicado_em": "2026-12-26T01:54:40Z",
+   "url": "https://andradepsa.github.io/fly/articles/korean-neighbourhood-signs-sign-taste-gather-answer/"
   },
   {
-   "titulo": "Why shoelaces end in hard tips and what aglets quietly prevent",
-   "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-vnF8yjvJNS07",
+   "titulo": "English choir rehearsal emails sharing part learning tracks",
+   "disciplina": "English",
+   "codigo": "Dragonfly-2VyElPSvcOtf",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:18:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/shoelaces-hard-tips-aglets-quietly-prevent/"
+   "publicado_em": "2026-12-26T01:28:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-choir-rehearsal-email-part-learning-tracks/"
   },
   {
-   "titulo": "Ice melting in a fish box on the ride from the harbour",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-QTtquw5Q1A4q",
+   "titulo": "A football scout overlooks girls training on the same muddy pitch as boys",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-RRKqKQSdz8k0",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:16:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/ice-melting-fish-box-ride-from-harbour/"
+   "publicado_em": "2026-12-26T01:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/a-football-scout-overlooks-girls-training-on-the-same-muddy-pitch-as-boys/"
   },
   {
-   "titulo": "A yellow fever vaccination card carried by a river boat crew",
-   "disciplina": "History",
-   "codigo": "Dragonfly-Im6H8AyGROuF",
+   "titulo": "A goalkeeper admits handling the ball outside the area before the referee decides",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-j6VtdoAj9ClI",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:15:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/yellow-fever-vaccination-card-carried-river-boat-crew/"
+   "publicado_em": "2026-12-26T01:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/a-goalkeeper-admits-handling-the-ball-outside-the-area-before-the-referee-decides/"
   },
   {
-   "titulo": "Lime stirred into muddy water settling clay before people drink",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-3gQb6qnYZDSO",
+   "titulo": "A lighthouse keeper writes tide tables as verses for a daughter inland",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-pJJVj166Epoe",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:14:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/lime-stirred-muddy-water-settling-clay-before-drinking/"
+   "publicado_em": "2026-12-26T01:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/a-lighthouse-keeper-writes-tide-tables-as-verses-for-a-daughter-inland/"
   },
   {
-   "titulo": "How a tide table predicts the hour a sandbank appears",
-   "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-lv5ZvwCxZyoW",
+   "titulo": "A mural repaints a famous shipwreck with delivery riders crossing a flooded avenue",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-69l20Aqg9zZs",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:13:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/tide-table-predicts-hour-sandbank-appears/"
+   "publicado_em": "2026-12-26T01:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/a-mural-repaints-a-famous-shipwreck-with-delivery-riders-crossing-a-flooded-avenue/"
   },
   {
-   "titulo": "Fruit sellers naming ripeness and adjectives that promise sweetness in Portuguese",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-whEiOc57sc6r",
+   "titulo": "Grandchildren narrate a dictatorship through photographs hidden inside a biscuit tin",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-XSeTHUt2uqwU",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:12:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/fruit-sellers-naming-ripeness-adjectives-promise-sweetness-portuguese/"
+   "publicado_em": "2026-12-26T01:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/grandchildren-narrate-a-dictatorship-through-photographs-hidden-inside-a-biscuit-tin/"
   },
   {
-   "titulo": "Counting mango crates by rows and bruised fruit hidden underneath",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-hoKbwuot72QP",
+   "titulo": "School cooks turn stained recipe cards into a cookbook of migration stories",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-7jtdOsui4fIl",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T21:09:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/counting-mango-crates-rows-bruised-fruit-hidden-underneath/"
-  },
-  {
-   "titulo": "Salt pans left by a shrinking lagoon and paths herders still walk",
-   "disciplina": "Geography",
-   "codigo": "Dragonfly-kiBBmVNtaKpy",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T21:08:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/salt-pans-shrinking-lagoon-paths-herders-still-walk/"
+   "publicado_em": "2026-12-26T01:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/school-cooks-turn-stained-recipe-cards-into-a-cookbook-of-migration-stories/"
   }
  ],
  "ok": false
