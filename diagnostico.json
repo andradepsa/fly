@@ -1,171 +1,232 @@
 {
- "generated_at": "2026-12-26T15:33:16Z",
+ "generated_at": "2026-12-26T19:42:43Z",
  "totals": {
-  "chegou": 22494,
-  "fila": 92,
-  "publicado": 22402,
-  "aprovado_ultima": 23,
-  "reprovado_ultima": 111
+  "chegou": 23059,
+  "fila": 98,
+  "publicado": 22961,
+  "aprovado_ultima": 11,
+  "reprovado_ultima": 47
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1148,
-   "fila": 11,
-   "publicado": 1137,
+   "chegou": 1170,
+   "fila": 10,
+   "publicado": 1160,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": ""
+  },
+  "Portuguese": {
+   "chegou": 1667,
+   "fila": 10,
+   "publicado": 1657,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 7,
+   "erro": ""
+  },
+  "English": {
+   "chegou": 1460,
+   "fila": 3,
+   "publicado": 1457,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 1,
+   "erro": ""
+  },
+  "Chemistry": {
+   "chegou": 1331,
+   "fila": 12,
+   "publicado": 1319,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
-  "Portuguese": {
-   "chegou": 1640,
-   "fila": 17,
-   "publicado": 1623,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 9,
-   "erro": ""
-  },
-  "English": {
-   "chegou": 1410,
-   "fila": 1,
-   "publicado": 1409,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 7,
-   "erro": ""
-  },
-  "Chemistry": {
-   "chegou": 1269,
-   "fila": 2,
-   "publicado": 1267,
-   "aprovado_ultima": 6,
-   "reprovado_ultima": 10,
-   "erro": ""
-  },
   "Physics": {
-   "chegou": 1670,
+   "chegou": 1705,
    "fila": 2,
-   "publicado": 1668,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 12,
-   "erro": ""
-  },
-  "History": {
-   "chegou": 2056,
-   "fila": 4,
-   "publicado": 2052,
-   "aprovado_ultima": 3,
+   "publicado": 1703,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 3,
    "erro": ""
   },
+  "History": {
+   "chegou": 2092,
+   "fila": 8,
+   "publicado": 2084,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
   "Geography": {
-   "chegou": 1136,
-   "fila": 7,
-   "publicado": 1129,
-   "aprovado_ultima": 1,
+   "chegou": 1194,
+   "fila": 4,
+   "publicado": 1190,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3238,
-   "fila": 8,
-   "publicado": 3230,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": ""
-  },
-  "Philosophy": {
-   "chegou": 2139,
-   "fila": 3,
-   "publicado": 2136,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 13,
-   "erro": ""
-  },
-  "Sociology": {
-   "chegou": 1254,
-   "fila": 2,
-   "publicado": 1252,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 3,
-   "erro": ""
-  },
-  "Literature": {
-   "chegou": 1465,
-   "fila": 4,
-   "publicado": 1461,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 15,
-   "erro": ""
-  },
-  "General Knowledge": {
-   "chegou": 1251,
-   "fila": 6,
-   "publicado": 1245,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 13,
-   "erro": ""
-  },
-  "Computer Science": {
-   "chegou": 1400,
-   "fila": 22,
-   "publicado": 1378,
-   "aprovado_ultima": 0,
+   "chegou": 3303,
+   "fila": 5,
+   "publicado": 3298,
+   "aprovado_ultima": 2,
    "reprovado_ultima": 5,
    "erro": ""
   },
-  "Game": {
-   "chegou": 1418,
-   "fila": 3,
-   "publicado": 1415,
+  "Philosophy": {
+   "chegou": 2188,
+   "fila": 5,
+   "publicado": 2183,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Sociology": {
+   "chegou": 1292,
+   "fila": 12,
+   "publicado": 1280,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Literature": {
+   "chegou": 1479,
+   "fila": 6,
+   "publicado": 1473,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": ""
+  },
+  "General Knowledge": {
+   "chegou": 1286,
+   "fila": 4,
+   "publicado": 1282,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 18,
+   "reprovado_ultima": 9,
+   "erro": ""
+  },
+  "Computer Science": {
+   "chegou": 1420,
+   "fila": 7,
+   "publicado": 1413,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 7,
+   "erro": ""
+  },
+  "Game": {
+   "chegou": 1472,
+   "fila": 10,
+   "publicado": 1462,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   }
  },
  "alerts": [
-  "Portuguese: 9 reprovado(s) na ultima rodada",
-  "English: 7 reprovado(s) na ultima rodada",
-  "Chemistry: 10 reprovado(s) na ultima rodada",
-  "Physics: 12 reprovado(s) na ultima rodada",
-  "History: 3 reprovado(s) na ultima rodada",
-  "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 13 reprovado(s) na ultima rodada",
-  "Sociology: 3 reprovado(s) na ultima rodada",
-  "Literature: 15 reprovado(s) na ultima rodada",
-  "General Knowledge: 13 reprovado(s) na ultima rodada",
-  "Computer Science: 5 reprovado(s) na ultima rodada",
-  "Game: 18 reprovado(s) na ultima rodada"
+  "Mathematics: 8 reprovado(s) na ultima rodada",
+  "Portuguese: 7 reprovado(s) na ultima rodada",
+  "English: 1 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "Biology: 5 reprovado(s) na ultima rodada",
+  "Literature: 7 reprovado(s) na ultima rodada",
+  "General Knowledge: 9 reprovado(s) na ultima rodada",
+  "Computer Science: 7 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "The Cloned Puppy Is Not the Same Dog: Children, Grief and Honest Naming",
-   "disciplina": "Philosophy",
-   "codigo": "Dragonfly-LOTQbN05Y2CP",
+   "titulo": "152 Markov triples below one trillion: Vieta tree census and uniqueness of maxima",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-O20nrFWWksgt",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T15:17:21Z",
-   "url": "https://andradepsa.github.io/fly/articles/cloned-dog-not-same-dog-children-grief-identity-philosophy/"
+   "publicado_em": "2026-12-26T17:10:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/markov-numbers-vieta-tree-census-trillion-uniqueness/"
   },
   {
-   "titulo": "Each or for the Pair? Agreement, Unit Price and Checkout Dispute in a Portuguese T-Shirt Poster",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-RZtn21TtQvmE",
+   "titulo": "History helps only when order repeats: local and gshare branch prediction across six patterns",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-dYMrBk31KFHH",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T15:09:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese/"
+   "publicado_em": "2026-12-26T17:10:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/branch-predictor-history-aliasing-pattern-accuracy-gshare-local/"
   },
   {
-   "titulo": "Neighbours lend ladders and drills through a building noticeboard",
-   "disciplina": "Sociology",
-   "codigo": "Dragonfly-JyDL0q42Ei0R",
+   "titulo": "The Head That Rebuilds the Body: Extreme Autotomy and Regeneration in Elysia Sea Slugs",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-KepZEbMjvLBk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T17:05:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/elysia-marginata-extreme-autotomy-head-survival-whole-body-regeneration-kleptoplasty/"
+  },
+  {
+   "titulo": "A Bacterial Compass Built by a Cytoskeleton: MamK, Magnetosome Chains, and Organelle Inheritance",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-XLfEy3X6keJ4",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T17:05:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/magnetospirillum-gryphiswaldense-mamk-magnetosome-chain-segregation-compass/"
+  },
+  {
+   "titulo": "The cushion that positions the belt: booster seats, belt fit, routing, posture and rear seating",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-QCT2uTvHw5eT",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T17:01:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/booster-seats-belt-fit-routing-posture-rear-seating-children/"
+  },
+  {
+   "titulo": "1037 after ten million terms: exact Mertens function sign census and Mobius summatory behaviour",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-9a07RwDeXMxy",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T16:59:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mertens-function-sign-census-ten-million-mobius-summatory/"
+  },
+  {
+   "titulo": "The gate that must latch: pool fencing, isolation barriers, inspection and child drowning prevention",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-7yF7rtikiEVj",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T16:58:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/pool-fencing-isolation-gates-inspection-child-drowning-prevention/"
+  },
+  {
+   "titulo": "The orange box is a chain: flight data and voice recorders, survivability, readout and safety learning",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-y0DmeHJ8Aftp",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -173,64 +234,38 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-26T14:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/neighbours-lend-ladders-and-drills-through-a-building-noticeboard/"
+   "url": "https://andradepsa.github.io/fly/articles/flight-recorders-data-voice-survivability-readout-safety-learning/"
   },
   {
-   "titulo": "Apprentice barbers sweep floors before cutting paying customers hair",
-   "disciplina": "Sociology",
-   "codigo": "Dragonfly-ixspVqLOAqXl",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T14:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/apprentice-barbers-sweep-floors-before-cutting-paying-customers-hair/"
-  },
-  {
-   "titulo": "Multilingual Classrooms, Translanguaging and the Use of Home Languages",
-   "disciplina": "English",
-   "codigo": "Dragonfly-yMMHlH0338X7",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/multilingual-classrooms-translanguaging-and-the-use-of-home-languages/"
-  },
-  {
-   "titulo": "Technical Terms in Nursing Handovers and the Risk of Near-Synonyms",
-   "disciplina": "English",
-   "codigo": "Dragonfly-w0xkucXqw6Jp",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/technical-terms-in-nursing-handovers-and-the-risk-of-near-synonyms/"
-  },
-  {
-   "titulo": "Counting What Holds Together: Correct Word Sequences in Portuguese Writing Samples",
+   "titulo": "Você viu quem? Wh-in-situ, shared ground, and echo questions in Brazilian Portuguese",
    "disciplina": "Portuguese",
-   "codigo": "Dragonfly-yHiOfLaZtzUi",
+   "codigo": "Dragonfly-Uul0Lb40ddrq",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T15:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/correct-word-sequences-scoring-portuguese-writing/"
+   "publicado_em": "2026-12-26T13:59:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/voce-viu-quem-wh-in-situ-question-word-placement-brazilian-portuguese/"
   },
   {
-   "titulo": "Not This, That: Prosody of Corrective Focus",
+   "titulo": "Cujo, Cuja, Cujos: The Possessive Relative and Its Agreement Trap",
    "disciplina": "Portuguese",
-   "codigo": "Dragonfly-TPRFlAngzacU",
+   "codigo": "Dragonfly-EMeyzI4hjNCZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:19:25Z",
+   "url": "https://andradepsa.github.io/fly/articles/cujo-relative-possessive-cuja-cujos-agreement-portuguese/"
+  },
+  {
+   "titulo": "Mobile Interaction: Gestures, Attention and Context of Use",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-lURd0KQ1FFKP",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -238,59 +273,20 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/corrective-focus-nao-x-y-prosody/"
+   "url": "https://andradepsa.github.io/fly/articles/mobile-interaction-gestures-attention-context/"
   },
   {
-   "titulo": "We Got It Wrong, Quietly: Correction Notes and Trust in Brazilian News",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-dHzzW6b4Y4eX",
+   "titulo": "Surrender Vote Thresholds, Comeback Hope and Exit Costs in MOBA Game Design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-c1X6nItIzNaL",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T10:03:57Z",
-   "url": "https://andradepsa.github.io/fly/articles/correction-note-wording-brazilian-news-trust/"
-  },
-  {
-   "titulo": "Lanmodulin and the Earbud Magnet: Auditing Biological Neodymium Recovery",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-ntPGVaHvyBn5",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T15:18:40Z",
-   "url": "https://andradepsa.github.io/fly/articles/lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit/"
-  },
-  {
-   "titulo": "Counting handshakes and diagonals through combinations in a classroom circle",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-RqTGYOdSZgjc",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T14:24:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle/"
-  },
-  {
-   "titulo": "Oyster reef restoration rebuilding shorelines in a subsiding delta bay",
-   "disciplina": "Geography",
-   "codigo": "Dragonfly-4Jvyexk8XtNW",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T14:20:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay/"
+   "publicado_em": "2026-12-26T17:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/surrender-vote-threshold-comeback-hope-exit-cost-moba-game-design/"
   }
  ],
  "ok": false
