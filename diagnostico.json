@@ -1,297 +1,297 @@
 {
- "generated_at": "2026-12-27T16:30:52Z",
+ "generated_at": "2026-12-27T18:25:08Z",
  "totals": {
-  "chegou": 24226,
-  "fila": 163,
-  "publicado": 24063,
-  "aprovado_ultima": 3,
-  "reprovado_ultima": 61
+  "chegou": 24215,
+  "fila": 71,
+  "publicado": 24144,
+  "aprovado_ultima": 1,
+  "reprovado_ultima": 90
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1219,
-   "fila": 4,
-   "publicado": 1215,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 14,
+   "chegou": 1226,
+   "fila": 10,
+   "publicado": 1216,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1744,
-   "fila": 7,
-   "publicado": 1737,
+   "chegou": 1760,
+   "fila": 9,
+   "publicado": 1751,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "English": {
-   "chegou": 1581,
-   "fila": 6,
-   "publicado": 1575,
+   "chegou": 1584,
+   "fila": 2,
+   "publicado": 1582,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 9,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1402,
-   "fila": 8,
-   "publicado": 1394,
+   "chegou": 1401,
+   "fila": 4,
+   "publicado": 1397,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1788,
-   "fila": 16,
-   "publicado": 1772,
+   "chegou": 1781,
+   "fila": 6,
+   "publicado": 1775,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "History": {
    "chegou": 2170,
-   "fila": 8,
-   "publicado": 2162,
+   "fila": 4,
+   "publicado": 2166,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": ""
+  },
+  "Geography": {
+   "chegou": 1281,
+   "fila": 5,
+   "publicado": 1276,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": ""
+  },
+  "Biology": {
+   "chegou": 3408,
+   "fila": 3,
+   "publicado": 3405,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 11,
+   "erro": ""
+  },
+  "Philosophy": {
+   "chegou": 2271,
+   "fila": 7,
+   "publicado": 2264,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
-  "Geography": {
-   "chegou": 1280,
-   "fila": 9,
-   "publicado": 1271,
+  "Sociology": {
+   "chegou": 1378,
+   "fila": 8,
+   "publicado": 1370,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
-   "erro": ""
-  },
-  "Biology": {
-   "chegou": 3400,
-   "fila": 9,
-   "publicado": 3391,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 6,
-   "erro": ""
-  },
-  "Philosophy": {
-   "chegou": 2268,
-   "fila": 10,
-   "publicado": 2258,
-   "aprovado_ultima": 1,
    "reprovado_ultima": 12,
    "erro": ""
   },
-  "Sociology": {
-   "chegou": 1387,
-   "fila": 21,
-   "publicado": 1366,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": ""
-  },
   "Literature": {
-   "chegou": 1530,
-   "fila": 19,
-   "publicado": 1511,
+   "chegou": 1520,
+   "fila": 3,
+   "publicado": 1517,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1390,
-   "fila": 18,
-   "publicado": 1372,
+   "chegou": 1381,
+   "fila": 4,
+   "publicado": 1377,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 10,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1475,
-   "fila": 9,
-   "publicado": 1466,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "chegou": 1476,
+   "fila": 2,
+   "publicado": 1474,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 11,
    "erro": ""
   },
   "Game": {
-   "chegou": 1592,
-   "fila": 19,
-   "publicado": 1573,
+   "chegou": 1578,
+   "fila": 4,
+   "publicado": 1574,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 11,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 14 reprovado(s) na ultima rodada",
-  "Portuguese: 3 reprovado(s) na ultima rodada",
-  "English: 3 reprovado(s) na ultima rodada",
+  "Mathematics: 2 reprovado(s) na ultima rodada",
+  "English: 9 reprovado(s) na ultima rodada",
   "Chemistry: 3 reprovado(s) na ultima rodada",
-  "Physics: 2 reprovado(s) na ultima rodada",
-  "History: 3 reprovado(s) na ultima rodada",
-  "Geography: 4 reprovado(s) na ultima rodada",
-  "Biology: 6 reprovado(s) na ultima rodada",
-  "Philosophy: 12 reprovado(s) na ultima rodada",
-  "Sociology: 2 reprovado(s) na ultima rodada",
-  "General Knowledge: 1 reprovado(s) na ultima rodada",
-  "Computer Science: 7 reprovado(s) na ultima rodada",
-  "Game: 1 reprovado(s) na ultima rodada"
+  "Physics: 1 reprovado(s) na ultima rodada",
+  "History: 6 reprovado(s) na ultima rodada",
+  "Geography: 8 reprovado(s) na ultima rodada",
+  "Biology: 11 reprovado(s) na ultima rodada",
+  "Philosophy: 3 reprovado(s) na ultima rodada",
+  "Sociology: 12 reprovado(s) na ultima rodada",
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 10 reprovado(s) na ultima rodada",
+  "Computer Science: 11 reprovado(s) na ultima rodada",
+  "Game: 11 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Turn taking cues in training session evaluations: Curriculum Sequencing and Progression",
-   "disciplina": "English",
-   "codigo": "Dragonfly-AGbXuhxN7Chz",
+   "titulo": "Streaming Algorithms and Sketching for Massive Data",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-OYtrOi800zaM",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-22T02:51:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/turn-taking-cues-in-training-session-evaluations/"
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/streaming-algorithms-sketching-summaries/"
   },
   {
-   "titulo": "Api reference descriptions in box office telephone calls: Processing Load and Comprehension Outcomes",
-   "disciplina": "English",
-   "codigo": "Dragonfly-19OmpCnogJHe",
+   "titulo": "Domain Adaptation for Medical Machine Translation into Portuguese: Data, Risk and Review",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-KaOmYXnUtj3N",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-22T02:49:30Z",
-   "url": "https://andradepsa.github.io/fly/articles/api-reference-descriptions-in-box-office-telephone-calls/"
+   "publicado_em": "2026-12-21T10:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/domain-adaptation-medical-mt-portuguese/"
   },
   {
-   "titulo": "Heterotopia and Other Spaces: Foucault in Literary Setting",
+   "titulo": "Interpreting in Domestic Violence Shelters: Safety Planning Across Portuguese and Other Languages",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-iz2MDM43A4kT",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T10:12:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/domestic-violence-shelter-interpreting-portuguese/"
+  },
+  {
+   "titulo": "Nationalism among Sauna Societies in Finland In Therapeutic Settings: Origins, Dynamics and Future Directions",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-XsKYWx62akNY",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T18:37:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/nationalism-sauna-societies-in-finland-in-therapeutic-settings/"
+  },
+  {
+   "titulo": "Invasive Pine Spread Across Patagonian Steppe",
+   "disciplina": "Geography",
+   "codigo": "Dragonfly-cz8NK1HQTK5i",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/invasive-pine-spread-across-patagonian-steppe/"
+  },
+  {
+   "titulo": "Mesh Routing Protocol Overhead in Disaster Response Ad Hoc Networks",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-uilX5KmrFUsX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mesh-routing-protocol-overhead-in-disaster-response-ad-hoc-networks/"
+  },
+  {
+   "titulo": "URAT1 renal urate reabsorption and gout susceptibility",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-i3LG9Q8AfNXJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T23:30:38Z",
+   "url": "https://andradepsa.github.io/fly/articles/urat1-slc22a12-renal-urate-reabsorption-gout/"
+  },
+  {
+   "titulo": "Uniparental disomy and imprinting disorders from both chromosomes of one parent",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-rjfmSHxu3tsz",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T21:30:07Z",
+   "url": "https://andradepsa.github.io/fly/articles/uniparental-disomy-imprinting-disorders-chromosome-inheritance/"
+  },
+  {
+   "titulo": "Unrealistic Assumptions and Credible Worlds in Economics",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-Up2oaswnOFgy",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T17:43:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/unrealistic-assumptions-and-credible-worlds-in-economics/"
+  },
+  {
+   "titulo": "Sburb and the End of the World: Homestuck, Webcomics, and Participatory Epic",
    "disciplina": "Literature",
-   "codigo": "Dragonfly-mzuIa6FPNVCd",
+   "codigo": "Dragonfly-F9f6mssamlra",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T15:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/heterotopia-other-spaces-foucault-literary-setting/"
+   "publicado_em": "2026-12-21T17:47:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/homestuck-hussie-webcomic-adventure/"
   },
   {
-   "titulo": "Two Letters, One Sound: Discovering CH, LH and NH with Beginning Readers",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-IqiLFksz248M",
+   "titulo": "Shark Fin Landing and Trade in Sulawesi Ports",
+   "disciplina": "Geography",
+   "codigo": "Dragonfly-pLhOM2tCD0Fh",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T13:18:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/digraph-discovery-ch-lh-nh-early-readers/"
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/shark-fin-landing-and-trade-in-sulawesi-ports/"
   },
   {
-   "titulo": "A Minutinho, Please: Diminutives, Affection and Mitigation in Brazilian Service Encounters",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-oMP2ZVfRmolM",
+   "titulo": "IPv6 Transition Mechanisms in University Networks with Legacy Laboratory Equipment",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-p9eg02Dfzen2",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T11:43:31Z",
-   "url": "https://andradepsa.github.io/fly/articles/diminutive-inho-affection-mitigation-brazilian-service-encounters/"
-  },
-  {
-   "titulo": "Reading Diminutives and Augmentatives as Meaning Chunks",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-vvmsALkSy9O2",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T08:44:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/diminutive-augmentative-morphology-portuguese-reading/"
-  },
-  {
-   "titulo": "Let alone in English: scalar focus, a fortiori inference and ellipsis",
-   "disciplina": "English",
-   "codigo": "Dragonfly-bc78IvN9rdCo",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T01:06:36Z",
-   "url": "https://andradepsa.github.io/fly/articles/english-let-alone-scalar-focus-a-fortiori-ellipsis/"
-  },
-  {
-   "titulo": "His leaving or him leaving: gerund subject case, reference and register in English",
-   "disciplina": "English",
-   "codigo": "Dragonfly-hZb3Ea711OIh",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T01:06:36Z",
-   "url": "https://andradepsa.github.io/fly/articles/english-poss-ing-acc-ing-gerund-subject-case-register/"
-  },
-  {
-   "titulo": "Reportedly and allegedly in English: evidential attribution, commitment and stance",
-   "disciplina": "English",
-   "codigo": "Dragonfly-4HVI6sNZGYN2",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T01:06:36Z",
-   "url": "https://andradepsa.github.io/fly/articles/english-reportedly-allegedly-evidential-attribution-stance/"
-  },
-  {
-   "titulo": "Mechanical resonance in optical fibre: measurement uncertainty",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-6lI1bouc1QID",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T01:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mechanical-resonance-optical-fibre-measurement-uncertainty/"
-  },
-  {
-   "titulo": "Mark scheme annotations in rsvp response messages: Multimodal Cues and Interpretation",
-   "disciplina": "English",
-   "codigo": "Dragonfly-Eour5BRw8ACV",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T02:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mark-scheme-annotations-in-rsvp-response-messages/"
-  },
-  {
-   "titulo": "Apology formulae in song lyric verses: Evidence from Production and Reception",
-   "disciplina": "English",
-   "codigo": "Dragonfly-syQORdgX4AA1",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T02:37:30Z",
-   "url": "https://andradepsa.github.io/fly/articles/apology-formulae-in-song-lyric-verses/"
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/ipv6-transition-mechanisms-in-university-networks-with-legacy-laboratory-equipment/"
   }
  ],
  "ok": false
