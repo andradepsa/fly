@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:42:11Z",
+ "generated_at": "2026-12-27T22:53:57Z",
  "disciplines": {
   "Mathematics": {
    "chegou": 1221,
@@ -8,87 +8,87 @@
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1765,
-   "fila": 1,
-   "publicado": 1764,
+   "chegou": 1772,
+   "fila": 7,
+   "publicado": 1765,
    "erro": ""
   },
   "English": {
-   "chegou": 1594,
-   "fila": 1,
+   "chegou": 1598,
+   "fila": 5,
    "publicado": 1593,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1407,
-   "fila": 0,
+   "chegou": 1413,
+   "fila": 6,
    "publicado": 1407,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1780,
-   "fila": 0,
+   "chegou": 1785,
+   "fila": 5,
    "publicado": 1780,
    "erro": ""
   },
   "History": {
-   "chegou": 2172,
-   "fila": 0,
+   "chegou": 2173,
+   "fila": 1,
    "publicado": 2172,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1282,
-   "fila": 0,
+   "chegou": 1287,
+   "fila": 5,
    "publicado": 1282,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3417,
-   "fila": 0,
+   "chegou": 3423,
+   "fila": 6,
    "publicado": 3417,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2270,
-   "fila": 0,
+   "chegou": 2272,
+   "fila": 2,
    "publicado": 2270,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1378,
-   "fila": 0,
+   "chegou": 1383,
+   "fila": 5,
    "publicado": 1378,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1521,
-   "fila": 0,
+   "chegou": 1526,
+   "fila": 5,
    "publicado": 1521,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1386,
-   "fila": 2,
+   "chegou": 1391,
+   "fila": 7,
    "publicado": 1384,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1484,
-   "fila": 0,
+   "chegou": 1489,
+   "fila": 5,
    "publicado": 1484,
    "erro": ""
   },
   "Game": {
-   "chegou": 1585,
-   "fila": 1,
+   "chegou": 1590,
+   "fila": 6,
    "publicado": 1584,
    "erro": ""
   }
  },
  "totals": {
-  "chegou": 24262,
-  "fila": 8,
-  "publicado": 24254
+  "chegou": 24323,
+  "fila": 68,
+  "publicado": 24255
  }
 }
