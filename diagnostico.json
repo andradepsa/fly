@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-27T22:09:31Z",
+ "generated_at": "2026-12-27T22:21:34Z",
  "totals": {
-  "chegou": 24282,
-  "fila": 46,
-  "publicado": 24236,
-  "aprovado_ultima": 16,
-  "reprovado_ultima": 59
+  "chegou": 24291,
+  "fila": 40,
+  "publicado": 24251,
+  "aprovado_ultima": 1,
+  "reprovado_ultima": 43
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1221,
-   "fila": 3,
+   "chegou": 1225,
+   "fila": 7,
    "publicado": 1218,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
@@ -18,17 +18,17 @@
   },
   "Portuguese": {
    "chegou": 1766,
-   "fila": 4,
-   "publicado": 1762,
-   "aprovado_ultima": 1,
+   "fila": 3,
+   "publicado": 1763,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 4,
    "erro": ""
   },
   "English": {
-   "chegou": 1593,
-   "fila": 3,
-   "publicado": 1590,
-   "aprovado_ultima": 2,
+   "chegou": 1594,
+   "fila": 2,
+   "publicado": 1592,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 2,
    "erro": ""
   },
@@ -36,15 +36,15 @@
    "chegou": 1410,
    "fila": 3,
    "publicado": 1407,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 4,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Physics": {
    "chegou": 1782,
-   "fila": 3,
-   "publicado": 1779,
-   "aprovado_ultima": 1,
+   "fila": 2,
+   "publicado": 1780,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
@@ -53,23 +53,23 @@
    "fila": 2,
    "publicado": 2172,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1283,
-   "fila": 2,
-   "publicado": 1281,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 5,
+   "chegou": 1285,
+   "fila": 3,
+   "publicado": 1282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3419,
+   "chegou": 3420,
    "fila": 3,
-   "publicado": 3416,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 5,
+   "publicado": 3417,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Philosophy": {
@@ -77,15 +77,15 @@
    "fila": 3,
    "publicado": 2270,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1377,
-   "fila": 2,
-   "publicado": 1375,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 3,
+   "chegou": 1381,
+   "fila": 3,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Literature": {
@@ -93,31 +93,31 @@
    "fila": 3,
    "publicado": 1521,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
-   "erro": ""
-  },
-  "General Knowledge": {
-   "chegou": 1385,
-   "fila": 4,
-   "publicado": 1381,
-   "aprovado_ultima": 3,
    "reprovado_ultima": 3,
    "erro": ""
   },
+  "General Knowledge": {
+   "chegou": 1387,
+   "fila": 3,
+   "publicado": 1384,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": ""
+  },
   "Computer Science": {
-   "chegou": 1491,
-   "fila": 8,
-   "publicado": 1483,
+   "chegou": 1484,
+   "fila": 0,
+   "publicado": 1484,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
   "Game": {
-   "chegou": 1584,
+   "chegou": 1586,
    "fila": 3,
-   "publicado": 1581,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 4,
+   "publicado": 1583,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   }
  },
@@ -125,174 +125,174 @@
   "Mathematics: 6 reprovado(s) na ultima rodada",
   "Portuguese: 4 reprovado(s) na ultima rodada",
   "English: 2 reprovado(s) na ultima rodada",
-  "Chemistry: 4 reprovado(s) na ultima rodada",
+  "Chemistry: 3 reprovado(s) na ultima rodada",
   "Physics: 3 reprovado(s) na ultima rodada",
-  "History: 5 reprovado(s) na ultima rodada",
-  "Geography: 5 reprovado(s) na ultima rodada",
-  "Biology: 5 reprovado(s) na ultima rodada",
-  "Philosophy: 6 reprovado(s) na ultima rodada",
-  "Sociology: 3 reprovado(s) na ultima rodada",
-  "Literature: 6 reprovado(s) na ultima rodada",
-  "General Knowledge: 3 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 3 reprovado(s) na ultima rodada",
+  "Sociology: 2 reprovado(s) na ultima rodada",
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 4 reprovado(s) na ultima rodada",
   "Computer Science: 3 reprovado(s) na ultima rodada",
-  "Game: 4 reprovado(s) na ultima rodada"
+  "Game: 3 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Iron Phenanthroline Spin Crossover Cooperativity, Enthalpy, Hysteresis and Width Ledger",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-ioxLVGh3CKP9",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:14:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/iron-phenanthroline-spin-crossover-cooperativity-enthalpy-hysteresis-width-ledger/"
-  },
-  {
-   "titulo": "Methane Hydrate Clathrate Dissociation Pressure Temperature Boundary and Enthalpy Ledger",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-TdGl4Fle7rhi",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:14:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/methane-hydrate-clathrate-dissociation-pressure-temperature-boundary-enthalpy-ledger/"
-  },
-  {
-   "titulo": "Hypertextuality after Genette: Palimpsests, Rewriting and the Second-Degree Text",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-JM4brrDHhAw2",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:22:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/hypertextuality-genette-palimpsests-rewriting/"
-  },
-  {
-   "titulo": "Agamben on Process Philosophy Through Memory and Forgetting: Arguments, Evidence and Implications",
-   "disciplina": "Philosophy",
-   "codigo": "Dragonfly-7MGgQ3MRKBcD",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T18:50:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/agamben-process-philosophy-through-memory-and-forgetting/"
-  },
-  {
-   "titulo": "The San Francisco Peace Treaty of 1951: Japan, Sovereignty, Okinawa and Bases",
-   "disciplina": "History",
-   "codigo": "Dragonfly-ZhTIxk0dIffm",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T14:11:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/san-francisco-peace-treaty-1951-japan-sovereignty-okinawa-bases/"
-  },
-  {
-   "titulo": "Usable Security: Human Factors in Authentication and Warnings",
+   "titulo": "Hungarian Assignment Work under Cost Degeneracy: Slack Scans, Augmenting Steps, and the Greedy Gap",
    "disciplina": "Computer Science",
-   "codigo": "Dragonfly-KXtRAokr1Prs",
+   "codigo": "Dragonfly-9gX1rEtQWK6m",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/usable-security-human-factors-authentication/"
+   "publicado_em": "2026-12-27T02:24:45Z",
+   "url": "https://andradepsa.github.io/fly/articles/hungarian-assignment-potentials-slack-scans-greedy-gap-degeneracy-census/"
   },
   {
-   "titulo": "Convex Hull Trick Maintenance for Dynamic Programming in Inventory Replenishment",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-ArZbV8M83ZVj",
+   "titulo": "Pajuba from Protective Code to Mainstream Slang in Brazilian Portuguese",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-SzwonfynuiZe",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T21:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/convex-hull-trick-maintenance-for-dynamic-programming-in-inventory-replenishment/"
+   "publicado_em": "2026-12-27T02:19:08Z",
+   "url": "https://andradepsa.github.io/fly/articles/pajuba-yoruba-lexicon-secrecy-mainstream-brazilian-portuguese/"
   },
   {
-   "titulo": "Tick rate as an error budget: snapshot interpolation, opponent age and bandwidth",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-udS9SH80TgMw",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:07:48Z",
-   "url": "https://andradepsa.github.io/fly/articles/server-tick-rate-snapshot-interpolation-buffer-opponent-age-design/"
-  },
-  {
-   "titulo": "Utility scoring without surprises: consideration curves, compensation and vetoes",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-1YvrzzsYIfe5",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:07:48Z",
-   "url": "https://andradepsa.github.io/fly/articles/utility-ai-consideration-curves-compensation-veto-scoring-design/"
-  },
-  {
-   "titulo": "Spin Hall source metals: angle, conductivity and power ledgers across thickness and diffusion length",
+   "titulo": "Non-Hermitian Skin Effect in the Hatano-Nelson Chain: Asymmetric Hopping, Spectral Winding and Boundary Localisation",
    "disciplina": "Physics",
-   "codigo": "Dragonfly-W8e9ZgInGJlK",
+   "codigo": "Dragonfly-QdkSU4lb9liE",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T02:07:44Z",
-   "url": "https://andradepsa.github.io/fly/articles/spin-hall-angle-conductivity-power-ledger-source-metals-thickness/"
+   "publicado_em": "2026-12-27T02:18:50Z",
+   "url": "https://andradepsa.github.io/fly/articles/non-hermitian-skin-effect-hatano-nelson-asymmetric-hopping-boundary-localisation/"
   },
   {
-   "titulo": "Halobacterium salinarum bacteriorhodopsin, salt in proteome, phototaxis and life in saturated brine",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-EoGeGmR8k7zD",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:07:36Z",
-   "url": "https://andradepsa.github.io/fly/articles/halobacterium-salinarum-bacteriorhodopsin-salt-in-proteome-phototaxis-brine/"
-  },
-  {
-   "titulo": "Waiting for the ring to fall: racing pigeon lofts, clocking and return",
+   "titulo": "Doorbell Camera Neighbour Footage Sharing, Police Requests and Street Trust",
    "disciplina": "Sociology",
-   "codigo": "Dragonfly-sgdGFGD3IJi6",
+   "codigo": "Dragonfly-IhGJMrhGA9Gt",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T02:04:47Z",
-   "url": "https://andradepsa.github.io/fly/articles/racing-pigeon-loft-clocking-ring-return-waiting-sociology/"
+   "publicado_em": "2026-12-27T02:18:37Z",
+   "url": "https://andradepsa.github.io/fly/articles/doorbell-camera-neighbour-footage-police-request-sharing-sociology/"
+  },
+  {
+   "titulo": "Funeral Livestream Condolence Chat Moderation, Grief and Mourner Recognition",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-bCfPAkEzVoJ1",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:18:37Z",
+   "url": "https://andradepsa.github.io/fly/articles/funeral-livestream-chat-condolence-moderation-grief-sociology/"
+  },
+  {
+   "titulo": "English Syllabic Consonants: Schwa Deletion, Sonority, Spelling and Perception",
+   "disciplina": "English",
+   "codigo": "Dragonfly-QAdIfCeyeudK",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:18:20Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-syllabic-consonants-schwa-deletion-sonority-spelling-perception/"
+  },
+  {
+   "titulo": "English T-Glottaling: Glottal Replacement, Position, Social Meaning and Intelligibility",
+   "disciplina": "English",
+   "codigo": "Dragonfly-Aq2ThgCQZM2W",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:18:20Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-t-glottaling-glottal-replacement-position-social-meaning-intelligibility/"
+  },
+  {
+   "titulo": "Freeze Treatment, Pest Eradication and Humidity Control in Herbarium Collection Game Design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-4QrVM4XRyFZQ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:14:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/herbarium-specimen-freeze-treatment-pest-eradication-humidity-game-design/"
+  },
+  {
+   "titulo": "Evaporation, Salinity and Thermal Refugia in Intertidal Tidepool Shore Game Design",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-pwEAjvryjtia",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:14:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/intertidal-tidepool-evaporation-salinity-thermal-refugia-shore-game-design/"
+  },
+  {
+   "titulo": "Five Magnitudes, One Hundred Times the Light: A Census of the Pogson Magnitude Scale from the Sun to the Deepest Telescopes",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-heOAYARuUPB4",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:13:12Z",
+   "url": "https://andradepsa.github.io/fly/articles/pogson-magnitude-scale-five-steps-hundredfold-flux-census/"
+  },
+  {
+   "titulo": "Scoville Heat Units from Bell Pepper to Pure Capsaicin: Dilution, Chromatography and a Census of Pungency",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-otef4ZAoiti1",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:13:12Z",
+   "url": "https://andradepsa.github.io/fly/articles/scoville-heat-units-capsaicin-dilution-hplc-pungency-census/"
+  },
+  {
+   "titulo": "Cards on the bench: horticultural show judging, vegetables and standards",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-9msVfS4or1Cw",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:07:37Z",
+   "url": "https://andradepsa.github.io/fly/articles/horticultural-show-bench-judging-vegetable-standards-sociology/"
   }
  ],
  "ok": false
