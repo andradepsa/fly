@@ -1,83 +1,83 @@
 {
- "generated_at": "2026-12-27T20:20:40Z",
+ "generated_at": "2026-12-27T20:31:28Z",
  "totals": {
-  "chegou": 24197,
-  "fila": 43,
-  "publicado": 24154,
-  "aprovado_ultima": 2,
-  "reprovado_ultima": 6
+  "chegou": 24223,
+  "fila": 68,
+  "publicado": 24155,
+  "aprovado_ultima": 3,
+  "reprovado_ultima": 55
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1220,
-   "fila": 4,
+   "chegou": 1219,
+   "fila": 3,
    "publicado": 1216,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 8,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1759,
-   "fila": 3,
+   "chegou": 1760,
+   "fila": 4,
    "publicado": 1756,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 0,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
    "erro": ""
   },
   "English": {
-   "chegou": 1584,
-   "fila": 2,
+   "chegou": 1589,
+   "fila": 7,
    "publicado": 1582,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Chemistry": {
-   "chegou": 1402,
-   "fila": 3,
-   "publicado": 1399,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Physics": {
-   "chegou": 1781,
-   "fila": 5,
-   "publicado": 1776,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
-  "History": {
-   "chegou": 2168,
+  "Chemistry": {
+   "chegou": 1401,
    "fila": 2,
+   "publicado": 1399,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": ""
+  },
+  "Physics": {
+   "chegou": 1779,
+   "fila": 3,
+   "publicado": 1776,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": ""
+  },
+  "History": {
+   "chegou": 2173,
+   "fila": 7,
    "publicado": 2166,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1279,
-   "fila": 3,
+   "chegou": 1278,
+   "fila": 2,
    "publicado": 1276,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 6,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3408,
-   "fila": 3,
+   "chegou": 3416,
+   "fila": 11,
    "publicado": 3405,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2267,
-   "fila": 3,
+   "chegou": 2275,
+   "fila": 11,
    "publicado": 2264,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Sociology": {
@@ -89,45 +89,68 @@
    "erro": ""
   },
   "Literature": {
-   "chegou": 1521,
-   "fila": 3,
+   "chegou": 1523,
+   "fila": 5,
    "publicado": 1518,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 6,
    "erro": ""
   },
   "General Knowledge": {
    "chegou": 1380,
    "fila": 3,
    "publicado": 1377,
-   "aprovado_ultima": 0,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 1,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1478,
-   "fila": 3,
+   "chegou": 1477,
+   "fila": 2,
    "publicado": 1475,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 0,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Game": {
-   "chegou": 1577,
-   "fila": 3,
-   "publicado": 1574,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "chegou": 1580,
+   "fila": 5,
+   "publicado": 1575,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 5,
    "erro": ""
   }
  },
  "alerts": [
-  "Physics: 2 reprovado(s) na ultima rodada",
+  "Mathematics: 8 reprovado(s) na ultima rodada",
+  "Portuguese: 5 reprovado(s) na ultima rodada",
+  "English: 2 reprovado(s) na ultima rodada",
+  "Chemistry: 5 reprovado(s) na ultima rodada",
+  "Physics: 6 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Geography: 6 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 3 reprovado(s) na ultima rodada",
   "Sociology: 1 reprovado(s) na ultima rodada",
-  "Literature: 2 reprovado(s) na ultima rodada",
-  "General Knowledge: 1 reprovado(s) na ultima rodada"
+  "Literature: 6 reprovado(s) na ultima rodada",
+  "General Knowledge: 1 reprovado(s) na ultima rodada",
+  "Computer Science: 2 reprovado(s) na ultima rodada",
+  "Game: 5 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Platforming and Avatar in Community Workshops: Evidence And Practice",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-vDoz7CQy0nLG",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/game-platforming-avatar-community-workshops-evidence-and-practice-270/"
+  },
   {
    "titulo": "Dynamic Assessment: Graduated Prompts and Reading Potential",
    "disciplina": "Portuguese",
@@ -270,19 +293,6 @@
    ],
    "publicado_em": "2026-12-21T12:00:00Z",
    "url": "https://andradepsa.github.io/fly/articles/streaming-algorithms-sketching-summaries/"
-  },
-  {
-   "titulo": "Domain Adaptation for Medical Machine Translation into Portuguese: Data, Risk and Review",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-KaOmYXnUtj3N",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T10:36:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/domain-adaptation-medical-mt-portuguese/"
   }
  ],
  "ok": false
