@@ -1,4 +1,27 @@
 #!/usr/bin/env python3
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 99 | fly/.github/scripts/diagnostico.py | TOP 22 | estado: usado
+# Resumo: diagnostico da fila
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA fly/.github/scripts/diagnostico.py#P01-get | parte get | linha 0034
+#   entrada: dados fila | saida: diagnostico.json | quem chama: workflow diagnostico
+#   erro que pega: divergencia desta parte contra o esperado do TOP 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA fly/.github/scripts/diagnostico.py#P02-main | parte main | linha 0045
+#   entrada: dados fila | saida: diagnostico.json | quem chama: workflow diagnostico
+#   erro que pega: divergencia desta parte contra o esperado do TOP 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA fly/.github/scripts/diagnostico.py#P03-main | parte main | linha 0086
+#   entrada: dados fila | saida: diagnostico.json | quem chama: workflow diagnostico
+#   erro que pega: divergencia desta parte contra o esperado do TOP 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Diagnostico Dragonfly, programa unico que recebe, so leitura.
 Rastreia pelo codigo identificador o caminho do paper em cada etapa:
 chegou na fila, na fila agora, aprovado, reprovado, publicado, codigo
@@ -7,6 +30,7 @@ Nao mexe no programa de publicacao nem para a producao."""
 import json, os, urllib.request
 from datetime import datetime, timezone
 DISC=[("Mathematics","mathematics"),("Portuguese","portuguese"),("English","english"),("Chemistry","chemistry"),("Physics","physics"),("History","history"),("Geography","geography"),("Biology","biology"),("Philosophy","philosophy"),("Sociology","sociology"),("Literature","literature"),("General Knowledge","general-knowledge"),("Computer Science","computer-science"),("Game","game")]
+# INDICE-MARCA fly/.github/scripts/diagnostico.py#P01-get
 def get(url):
     req=urllib.request.Request(url,headers={"Accept":"application/vnd.github+json","User-Agent":"dragonfly-diagnostico"})
     t=os.environ.get("GH_TOKEN","")
@@ -17,6 +41,7 @@ def get(url):
             with urllib.request.urlopen(req,timeout=15) as r: return json.load(r)
         except Exception as e: last=e
     raise last
+# INDICE-MARCA fly/.github/scripts/diagnostico.py#P02-main
 def main():
     try:
         index=get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json")
@@ -57,4 +82,5 @@ def main():
          "ok":len(alerts)==0}
     open("diagnostico.json","w",encoding="utf-8").write(json.dumps(out,ensure_ascii=False,indent=1)+"\n")
     print(json.dumps({"totals":totals,"alerts":alerts},ensure_ascii=False))
+# INDICE-MARCA fly/.github/scripts/diagnostico.py#P03-main
 if __name__=="__main__": main()

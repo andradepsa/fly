@@ -1,4 +1,27 @@
 #!/usr/bin/env python3
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 100 | fly/.github/scripts/fila.py | TOP 24 | estado: usado
+# Resumo: fila papers
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA fly/.github/scripts/fila.py#P01-get | parte get | linha 0049
+#   entrada: inbox disciplinas | saida: fila.json | quem chama: workflow fila
+#   erro que pega: divergencia desta parte contra o esperado do TOP 24, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA fly/.github/scripts/fila.py#P02-main | parte main | linha 0066
+#   entrada: inbox disciplinas | saida: fila.json | quem chama: workflow fila
+#   erro que pega: divergencia desta parte contra o esperado do TOP 24, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA fly/.github/scripts/fila.py#P03-main | parte main | linha 0097
+#   entrada: inbox disciplinas | saida: fila.json | quem chama: workflow fila
+#   erro que pega: divergencia desta parte contra o esperado do TOP 24, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Conta a fila Dragonfly e grava fila.json pronto para a pagina fila.html.
 
 So leitura: conta JSON em article-inbox de cada disciplina e le o indice
@@ -22,6 +45,7 @@ DISC = [
 ]
 
 
+# INDICE-MARCA fly/.github/scripts/fila.py#P01-get
 def get(url):
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json",
                                                 "User-Agent": "dragonfly-fila"})
@@ -38,6 +62,7 @@ def get(url):
     raise last
 
 
+# INDICE-MARCA fly/.github/scripts/fila.py#P02-main
 def main():
     try:
         index = get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json")
@@ -68,5 +93,6 @@ def main():
     print(json.dumps(totals))
 
 
+# INDICE-MARCA fly/.github/scripts/fila.py#P03-main
 if __name__ == "__main__":
     main()

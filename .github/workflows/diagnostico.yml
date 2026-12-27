@@ -1,3 +1,14 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 97 | fly/.github/workflows/diagnostico.yml | TOP 22 | estado: usado
+# Resumo: gera diagnostico.json da fly
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA fly/.github/workflows/diagnostico.yml#P01-job-diagnosticar | parte job-diagnosticar | linha 0026
+#   entrada: filas e rodadas | saida: diagnostico.json | quem chama: agendamento 5 min
+#   erro que pega: divergencia desta parte contra o esperado do TOP 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 name: diagnostico-papers
 # Programa a parte, so leitura: gera diagnostico.json pronto.
 # Nao mexe no programa de publicacao nem para a producao.
@@ -11,6 +22,7 @@ concurrency:
   group: diagnostico-papers
   cancel-in-progress: true
 jobs:
+# INDICE-MARCA fly/.github/workflows/diagnostico.yml#P01-job-diagnosticar
   diagnosticar:
     runs-on: ubuntu-latest
     timeout-minutes: 5
