@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:38:19Z",
+ "generated_at": "2026-12-27T20:38:12Z",
  "disciplines": {
   "Mathematics": {
    "chegou": 1216,
@@ -8,8 +8,8 @@
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1760,
-   "fila": 2,
+   "chegou": 1759,
+   "fila": 1,
    "publicado": 1758,
    "erro": ""
   },
@@ -56,8 +56,8 @@
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1371,
-   "fila": 0,
+   "chegou": 1374,
+   "fila": 3,
    "publicado": 1371,
    "erro": ""
   },
@@ -68,8 +68,8 @@
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1379,
-   "fila": 1,
+   "chegou": 1378,
+   "fila": 0,
    "publicado": 1378,
    "erro": ""
   },
@@ -87,8 +87,8 @@
   }
  },
  "totals": {
-  "chegou": 24223,
-  "fila": 60,
+  "chegou": 24224,
+  "fila": 61,
   "publicado": 24163
  }
 }
