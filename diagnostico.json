@@ -1,143 +1,154 @@
 {
- "generated_at": "2026-12-27T23:25:04Z",
+ "generated_at": "2026-12-27T23:37:58Z",
  "totals": {
-  "chegou": 24331,
-  "fila": 68,
-  "publicado": 24263,
-  "aprovado_ultima": 3,
-  "reprovado_ultima": 45
+  "chegou": 24324,
+  "fila": 60,
+  "publicado": 24264,
+  "aprovado_ultima": 0,
+  "reprovado_ultima": 42
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1228,
+   "chegou": 1229,
    "fila": 8,
-   "publicado": 1220,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 2,
+   "publicado": 1221,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1769,
-   "fila": 1,
+   "chegou": 1775,
+   "fila": 7,
    "publicado": 1768,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "English": {
-   "chegou": 1599,
-   "fila": 4,
+   "chegou": 1597,
+   "fila": 2,
    "publicado": 1595,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 2,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1413,
-   "fila": 6,
+   "chegou": 1410,
+   "fila": 3,
    "publicado": 1407,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": ""
-  },
-  "Physics": {
-   "chegou": 1784,
-   "fila": 4,
-   "publicado": 1780,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": ""
-  },
-  "History": {
-   "chegou": 2172,
-   "fila": 0,
-   "publicado": 2172,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
-   "erro": ""
-  },
-  "Geography": {
-   "chegou": 1288,
-   "fila": 6,
-   "publicado": 1282,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
+  "Physics": {
+   "chegou": 1782,
+   "fila": 2,
+   "publicado": 1780,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": ""
+  },
+  "History": {
+   "chegou": 2177,
+   "fila": 5,
+   "publicado": 2172,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Geography": {
+   "chegou": 1284,
+   "fila": 2,
+   "publicado": 1282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": ""
+  },
   "Biology": {
-   "chegou": 3427,
-   "fila": 9,
+   "chegou": 3420,
+   "fila": 2,
    "publicado": 3418,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 5,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2270,
-   "fila": 0,
+   "chegou": 2280,
+   "fila": 10,
    "publicado": 2270,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Sociology": {
+   "chegou": 1380,
+   "fila": 2,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": ""
+  },
+  "Literature": {
+   "chegou": 1523,
+   "fila": 2,
+   "publicado": 1521,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": ""
+  },
+  "General Knowledge": {
+   "chegou": 1388,
+   "fila": 4,
+   "publicado": 1384,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
    "erro": ""
   },
-  "Sociology": {
-   "chegou": 1384,
-   "fila": 6,
-   "publicado": 1378,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": ""
-  },
-  "Literature": {
-   "chegou": 1527,
-   "fila": 6,
-   "publicado": 1521,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": ""
-  },
-  "General Knowledge": {
-   "chegou": 1390,
-   "fila": 6,
-   "publicado": 1384,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
-   "erro": ""
-  },
   "Computer Science": {
-   "chegou": 1490,
-   "fila": 6,
+   "chegou": 1493,
+   "fila": 9,
    "publicado": 1484,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Game": {
-   "chegou": 1590,
-   "fila": 6,
+   "chegou": 1586,
+   "fila": 2,
    "publicado": 1584,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 9,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 2 reprovado(s) na ultima rodada",
-  "Portuguese: 5 reprovado(s) na ultima rodada",
-  "English: 2 reprovado(s) na ultima rodada",
-  "Chemistry: 3 reprovado(s) na ultima rodada",
-  "Physics: 3 reprovado(s) na ultima rodada",
-  "History: 4 reprovado(s) na ultima rodada",
-  "Geography: 2 reprovado(s) na ultima rodada",
-  "Biology: 5 reprovado(s) na ultima rodada",
-  "Philosophy: 6 reprovado(s) na ultima rodada",
-  "Sociology: 2 reprovado(s) na ultima rodada",
-  "Literature: 2 reprovado(s) na ultima rodada",
-  "General Knowledge: 4 reprovado(s) na ultima rodada",
-  "Computer Science: 2 reprovado(s) na ultima rodada",
-  "Game: 3 reprovado(s) na ultima rodada"
+  "Mathematics: 8 reprovado(s) na ultima rodada",
+  "Portuguese: 1 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
+  "Chemistry: 2 reprovado(s) na ultima rodada",
+  "Physics: 2 reprovado(s) na ultima rodada",
+  "Geography: 1 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Sociology: 1 reprovado(s) na ultima rodada",
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 6 reprovado(s) na ultima rodada",
+  "Computer Science: 3 reprovado(s) na ultima rodada",
+  "Game: 9 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Numerical Linear Algebra for Voting system design under Convergence diagnostics and stopping rules",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-ms5mSB36yMsX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T14:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/numerical-linear-algebra-for-voting-system-design-under-convergence-diagnostics-and-stopping-rules/"
+  },
   {
    "titulo": "Rethinking Genetic Diversity Maintenance in Wheat during Pollinator Decline",
    "disciplina": "Biology",
@@ -280,19 +291,6 @@
    ],
    "publicado_em": "2026-12-25T03:00:00Z",
    "url": "https://andradepsa.github.io/fly/articles/game-exploration-quest-peer-mentoring-equity-and-access-299/"
-  },
-  {
-   "titulo": "Consonant cluster simplification in peer review reports: Evidence from Production and Reception",
-   "disciplina": "English",
-   "codigo": "Dragonfly-NDe957CnmpvL",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T04:27:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/consonant-cluster-simplification-in-peer-review-reports/"
   }
  ],
  "ok": false
