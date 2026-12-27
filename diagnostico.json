@@ -1,280 +1,277 @@
 {
- "generated_at": "2026-12-27T20:38:12Z",
+ "generated_at": "2026-12-27T20:44:07Z",
  "totals": {
-  "chegou": 24224,
-  "fila": 61,
-  "publicado": 24163,
-  "aprovado_ultima": 12,
-  "reprovado_ultima": 66
+  "chegou": 24237,
+  "fila": 57,
+  "publicado": 24180,
+  "aprovado_ultima": 14,
+  "reprovado_ultima": 83
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1216,
-   "fila": 0,
-   "publicado": 1216,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 3,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 3
-   }
+   "chegou": 1218,
+   "fila": 1,
+   "publicado": 1217,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": ""
   },
   "Portuguese": {
-   "chegou": 1759,
-   "fila": 1,
-   "publicado": 1758,
+   "chegou": 1768,
+   "fila": 9,
+   "publicado": 1759,
    "aprovado_ultima": 1,
    "reprovado_ultima": 7,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 10,
-    "content quality 98/100 barred (minimum 85 and every criterio": 1,
-    "referencias fora do tema": 3
-   }
+   "erro": ""
   },
   "English": {
-   "chegou": 1595,
-   "fila": 13,
+   "chegou": 1583,
+   "fila": 1,
    "publicado": 1582,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 1,
-    "tema similar/repetido": 1,
-    "ja publicado duplicado": 1
-   }
+   "aprovado_ultima": 5,
+   "reprovado_ultima": 9,
+   "erro": ""
   },
   "Chemistry": {
-   "chegou": 1401,
-   "fila": 1,
+   "chegou": 1407,
+   "fila": 7,
    "publicado": 1400,
    "aprovado_ultima": 0,
    "reprovado_ultima": 4,
-   "erro": "",
-   "motivos_reprovacao": {
-    "content quality 96/100 barred (minimum 85 and every criterio": 1,
-    "tema similar/repetido": 14
-   }
+   "erro": ""
   },
   "Physics": {
-   "chegou": 1785,
-   "fila": 9,
+   "chegou": 1791,
+   "fila": 15,
    "publicado": 1776,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 17
-   }
+   "erro": ""
   },
   "History": {
-   "chegou": 2176,
-   "fila": 10,
+   "chegou": 2169,
+   "fila": 3,
    "publicado": 2166,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 5
-   }
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 9,
+   "erro": ""
   },
   "Geography": {
    "chegou": 1279,
-   "fila": 2,
-   "publicado": 1277,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 8,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 8,
-    "tema similar/repetido": 5
-   }
-  },
-  "Biology": {
-   "chegou": 3408,
-   "fila": 2,
-   "publicado": 3406,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 7,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 7,
-    "tema similar/repetido": 3
-   }
-  },
-  "Philosophy": {
-   "chegou": 2283,
-   "fila": 19,
-   "publicado": 2264,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 4
-   }
-  },
-  "Sociology": {
-   "chegou": 1374,
-   "fila": 3,
-   "publicado": 1371,
+   "fila": 1,
+   "publicado": 1278,
    "aprovado_ultima": 0,
    "reprovado_ultima": 5,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 5,
-    "tema similar/repetido": 6
-   }
+   "erro": ""
+  },
+  "Biology": {
+   "chegou": 3415,
+   "fila": 5,
+   "publicado": 3410,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 2,
+   "erro": ""
+  },
+  "Philosophy": {
+   "chegou": 2268,
+   "fila": 4,
+   "publicado": 2264,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 12,
+   "erro": ""
+  },
+  "Sociology": {
+   "chegou": 1376,
+   "fila": 3,
+   "publicado": 1373,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": ""
   },
   "Literature": {
-   "chegou": 1518,
-   "fila": 0,
-   "publicado": 1518,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 1,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 1
-   }
+   "chegou": 1523,
+   "fila": 3,
+   "publicado": 1520,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1378,
-   "fila": 0,
-   "publicado": 1378,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 3,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 4
-   }
+   "chegou": 1381,
+   "fila": 1,
+   "publicado": 1380,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": ""
   },
   "Computer Science": {
-   "chegou": 1476,
-   "fila": 1,
-   "publicado": 1475,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 2,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 2
-   }
+   "chegou": 1479,
+   "fila": 2,
+   "publicado": 1477,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": ""
   },
   "Game": {
-   "chegou": 1576,
-   "fila": 0,
-   "publicado": 1576,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 12,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 16,
-    "referencias fora do tema": 1
-   }
+   "chegou": 1580,
+   "fila": 2,
+   "publicado": 1578,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 3 reprovado(s) na ultima rodada",
+  "Mathematics: 6 reprovado(s) na ultima rodada",
   "Portuguese: 7 reprovado(s) na ultima rodada",
-  "English: 2 reprovado(s) na ultima rodada",
+  "English: 9 reprovado(s) na ultima rodada",
   "Chemistry: 4 reprovado(s) na ultima rodada",
   "Physics: 6 reprovado(s) na ultima rodada",
-  "History: 3 reprovado(s) na ultima rodada",
-  "Geography: 8 reprovado(s) na ultima rodada",
-  "Biology: 7 reprovado(s) na ultima rodada",
-  "Philosophy: 3 reprovado(s) na ultima rodada",
-  "Sociology: 5 reprovado(s) na ultima rodada",
-  "Literature: 1 reprovado(s) na ultima rodada",
-  "General Knowledge: 3 reprovado(s) na ultima rodada",
-  "Computer Science: 2 reprovado(s) na ultima rodada",
-  "Game: 12 reprovado(s) na ultima rodada"
+  "History: 9 reprovado(s) na ultima rodada",
+  "Geography: 5 reprovado(s) na ultima rodada",
+  "Biology: 2 reprovado(s) na ultima rodada",
+  "Philosophy: 12 reprovado(s) na ultima rodada",
+  "Sociology: 4 reprovado(s) na ultima rodada",
+  "Literature: 4 reprovado(s) na ultima rodada",
+  "General Knowledge: 7 reprovado(s) na ultima rodada",
+  "Computer Science: 3 reprovado(s) na ultima rodada",
+  "Game: 5 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Vale a pena: worth, weighing and advice in Brazilian Portuguese",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-xvyhCN6Bod4l",
+   "titulo": "Rearranging the alternating harmonic series: block limits, greedy targets and ratio law",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-6SfwyDL1u2qy",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T01:56:29Z",
-   "url": "https://andradepsa.github.io/fly/articles/vale-a-pena-worth-weighing-advice-decision-brazilian-portuguese/"
+   "publicado_em": "2026-12-27T01:58:07Z",
+   "url": "https://andradepsa.github.io/fly/articles/alternating-harmonic-rearrangements-block-greedy-ratio-census/"
   },
   {
-   "titulo": "Hummers graphene oxide: a permanganate, manganese and washing inventory ledger",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-hB64Tc96zlaT",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T01:55:40Z",
-   "url": "https://andradepsa.github.io/fly/articles/hummers-graphene-oxide-permanganate-manganese-washing-inventory-ledger/"
-  },
-  {
-   "titulo": "Three lunar clocks in near agreement: a census of the Saros eclipse cycle",
+   "titulo": "Seven bars, 128 states: a census of the seven-segment display and its digits",
    "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-DOJMteOePc4r",
+   "codigo": "Dragonfly-ShudxhePcfeX",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T01:46:05Z",
-   "url": "https://andradepsa.github.io/fly/articles/saros-eclipse-cycle-three-lunar-months-commensurability-census/"
+   "publicado_em": "2026-12-27T01:55:51Z",
+   "url": "https://andradepsa.github.io/fly/articles/seven-segment-display-one-hundred-twenty-eight-states-digit-census/"
   },
   {
-   "titulo": "A basket that breathes: silica lattice, buckling resistance and passive ventilation in Euplectella",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-VPykvcohc8IY",
+   "titulo": "Thirteen vitamins and four missing numbers: a census of the essential micronutrients",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-7vEJmPTrtem1",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T01:44:49Z",
-   "url": "https://andradepsa.github.io/fly/articles/euplectella-aspergillum-glass-sponge-silica-lattice-buckling-passive-ventilation-flow/"
+   "publicado_em": "2026-12-27T01:55:51Z",
+   "url": "https://andradepsa.github.io/fly/articles/thirteen-essential-vitamins-missing-b-numbers-solubility-census/"
   },
   {
-   "titulo": "Boxes, keys and the last room: moving house, removal crews and the transfer of home",
+   "titulo": "Blue-Red Hackenbush stalks: dyadic values, sign rule and injective census to height 16",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-Cz6krp8saJ8O",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T01:55:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/blue-red-hackenbush-stalks-dyadic-values-injective-census/"
+  },
+  {
+   "titulo": "Bounded accompaniment: community radio overnight phone-ins, presenter boundaries and belonging",
    "disciplina": "Sociology",
-   "codigo": "Dragonfly-6TscL8lyeJgt",
+   "codigo": "Dragonfly-jGy2VjKYOxsc",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T01:39:45Z",
-   "url": "https://andradepsa.github.io/fly/articles/moving-house-removal-crew-boxes-keys-threshold-home-sociology/"
+   "publicado_em": "2026-12-27T01:52:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/community-radio-overnight-phone-in-presenter-belonging-sociology/"
   },
   {
-   "titulo": "Quem não tem cão caça com gato: improvisation and resourcefulness in a Portuguese proverb",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-hG2SkX0MlAYv",
+   "titulo": "Photoparasitism before parasitism: Chromera velia, the apicoplast and timed zoospores",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-OPw94OtcNeDI",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T01:39:19Z",
-   "url": "https://andradepsa.github.io/fly/articles/quem-nao-tem-cao-caca-com-gato-proverb-improvisation-resourcefulness-portuguese/"
+   "publicado_em": "2026-12-27T01:51:02Z",
+   "url": "https://andradepsa.github.io/fly/articles/chromera-velia-photoparasitism-apicoplast-antenna-circadian-zoospore/"
   },
   {
-   "titulo": "Why rivers divide: anabranching channels, stream power and shear stress",
+   "titulo": "One diatom, three bodies: morphotype plasticity, silica and nitrogen recycling in Phaeodactylum",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-PF3d73IFb73e",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T01:51:02Z",
+   "url": "https://andradepsa.github.io/fly/articles/phaeodactylum-tricornutum-morphotype-plasticity-silica-urea-cycle-epigenome/"
+  },
+  {
+   "titulo": "Disciplined compassion: wildlife rehabilitation triage, volunteer restraint and the ethics of release",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-2dSCpKlWgAjJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T01:51:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/wildlife-rehabilitation-centre-triage-release-disciplined-compassion-sociology/"
+  },
+  {
+   "titulo": "Objects vanish first: enforced forgetting and the body in Yoko Ogawa",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-Y0uyEs32ewRr",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T01:50:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/objects-vanish-first-memory-police-ogawa-disappearance/"
+  },
+  {
+   "titulo": "One-versus-one Amazons on small boards: exact corner starts, winning openings and placement census",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-sYMv8k5Xuhzj",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T01:46:54Z",
+   "url": "https://andradepsa.github.io/fly/articles/amazons-one-versus-one-small-boards-exact-solver-census/"
+  },
+  {
+   "titulo": "From buried ice to kettle lake: burial depth, basin volume and infill time",
    "disciplina": "Geography",
-   "codigo": "Dragonfly-W9IGTpzBWFKa",
+   "codigo": "Dragonfly-Ggg3hlneIDPk",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -282,82 +279,21 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-27T01:15:59Z",
-   "url": "https://andradepsa.github.io/fly/articles/anabranching-river-channel-division-stream-power-shear-stress-geography/"
+   "url": "https://andradepsa.github.io/fly/articles/glacial-kettle-buried-ice-burial-depth-infill-lake-geography/"
   },
   {
-   "titulo": "Competition and Avatar in Teacher Training: Concepts And Misconceptions",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-drLHhpDOfujm",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T03:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/game-competition-avatar-teacher-training-concepts-and-misconceptions-275/"
-  },
-  {
-   "titulo": "Platforming and Avatar in Community Workshops: Evidence And Practice",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-vDoz7CQy0nLG",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T03:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/game-platforming-avatar-community-workshops-evidence-and-practice-270/"
-  },
-  {
-   "titulo": "Dynamic Assessment: Graduated Prompts and Reading Potential",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-4RywBybcRfQy",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/dynamic-assessment-graduated-prompts-reading/"
-  },
-  {
-   "titulo": "Transformer Attention Mechanisms and Their Scaling Behaviour",
+   "titulo": "Algorithms and Mining in Public Libraries: Observation And Reflection",
    "disciplina": "Computer Science",
-   "codigo": "Dragonfly-TaY4ZVpUc5uF",
+   "codigo": "Dragonfly-JbpURxx71zyR",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/transformer-attention-mechanisms-scaling/"
-  },
-  {
-   "titulo": "Hernani by Victor Hugo: The 1830 Battle That Broke French Classical Tragedy",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-TEmuxO4z7Y0v",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T15:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/hugo-hernani-romantic-drama-battle-1830/"
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/computer-science-algorithms-mining-public-libraries-observation-and-reflection-493/"
   }
  ],
- "ok": false,
- "ok_maquina": true,
- "motivos_reprovacao": {
-  "referencias fora do tema": 37,
-  "tema similar/repetido": 90,
-  "content quality 98/100 barred (minimum 85 and every criterio": 1,
-  "ja publicado duplicado": 1,
-  "content quality 96/100 barred (minimum 85 and every criterio": 1
- },
- "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+ "ok": false
 }
