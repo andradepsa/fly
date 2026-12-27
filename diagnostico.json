@@ -1,297 +1,295 @@
 {
- "generated_at": "2026-12-26T23:06:24Z",
+ "generated_at": "2026-12-27T02:33:20Z",
  "totals": {
-  "chegou": 23445,
-  "fila": 66,
-  "publicado": 23379,
-  "aprovado_ultima": 16,
-  "reprovado_ultima": 65
+  "chegou": 23787,
+  "fila": 59,
+  "publicado": 23728,
+  "aprovado_ultima": 18,
+  "reprovado_ultima": 27
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1190,
-   "fila": 7,
-   "publicado": 1183,
+   "chegou": 1208,
+   "fila": 5,
+   "publicado": 1203,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
-   "erro": ""
+   "reprovado_ultima": 0,
+   "erro": "relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
   },
   "Portuguese": {
-   "chegou": 1683,
+   "chegou": 1710,
    "fila": 8,
-   "publicado": 1675,
+   "publicado": 1702,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "English": {
-   "chegou": 1515,
-   "fila": 7,
-   "publicado": 1508,
+   "chegou": 1540,
+   "fila": 3,
+   "publicado": 1537,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 2,
+   "erro": ""
+  },
+  "Chemistry": {
+   "chegou": 1371,
+   "fila": 3,
+   "publicado": 1368,
    "aprovado_ultima": 2,
    "reprovado_ultima": 3,
    "erro": ""
   },
-  "Chemistry": {
-   "chegou": 1345,
-   "fila": 0,
-   "publicado": 1345,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": ""
-  },
   "Physics": {
-   "chegou": 1728,
-   "fila": 4,
-   "publicado": 1724,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "chegou": 1753,
+   "fila": 1,
+   "publicado": 1752,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 5,
    "erro": ""
   },
   "History": {
-   "chegou": 2115,
-   "fila": 2,
-   "publicado": 2113,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 0,
+   "chegou": 2134,
+   "fila": 3,
+   "publicado": 2131,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1228,
-   "fila": 6,
-   "publicado": 1222,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
-   "erro": ""
-  },
-  "Biology": {
-   "chegou": 3329,
-   "fila": 4,
-   "publicado": 3325,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 15,
-   "erro": ""
-  },
-  "Philosophy": {
-   "chegou": 2214,
-   "fila": 5,
-   "publicado": 2209,
-   "aprovado_ultima": 3,
+   "chegou": 1255,
+   "fila": 3,
+   "publicado": 1252,
+   "aprovado_ultima": 2,
    "reprovado_ultima": 3,
    "erro": ""
   },
-  "Sociology": {
-   "chegou": 1311,
-   "fila": 0,
-   "publicado": 1311,
+  "Biology": {
+   "chegou": 3361,
+   "fila": 2,
+   "publicado": 3359,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
+  },
+  "Philosophy": {
+   "chegou": 2238,
+   "fila": 8,
+   "publicado": 2230,
    "aprovado_ultima": 1,
    "reprovado_ultima": 3,
    "erro": ""
   },
-  "Literature": {
-   "chegou": 1492,
-   "fila": 5,
-   "publicado": 1487,
+  "Sociology": {
+   "chegou": 1354,
+   "fila": 8,
+   "publicado": 1346,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Literature": {
+   "chegou": 1505,
+   "fila": 7,
+   "publicado": 1498,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1327,
+   "chegou": 1358,
    "fila": 7,
-   "publicado": 1320,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 3,
+   "publicado": 1351,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1437,
-   "fila": 4,
-   "publicado": 1433,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "chegou": 1447,
+   "fila": 0,
+   "publicado": 1447,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 6,
    "erro": ""
   },
   "Game": {
-   "chegou": 1531,
-   "fila": 7,
-   "publicado": 1524,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 10,
+   "chegou": 1553,
+   "fila": 1,
+   "publicado": 1552,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 2,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 7 reprovado(s) na ultima rodada",
-  "Portuguese: 4 reprovado(s) na ultima rodada",
-  "English: 3 reprovado(s) na ultima rodada",
-  "Chemistry: 2 reprovado(s) na ultima rodada",
-  "Physics: 3 reprovado(s) na ultima rodada",
-  "Geography: 6 reprovado(s) na ultima rodada",
-  "Biology: 15 reprovado(s) na ultima rodada",
+  "Mathematics: relatorio nao lido: HTTP Error 503: Backend.max_conn reached",
+  "English: 2 reprovado(s) na ultima rodada",
+  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "Physics: 5 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Geography: 3 reprovado(s) na ultima rodada",
+  "Biology: relatorio nao lido: HTTP Error 503: Backend.max_conn reached",
   "Philosophy: 3 reprovado(s) na ultima rodada",
-  "Sociology: 3 reprovado(s) na ultima rodada",
-  "Literature: 3 reprovado(s) na ultima rodada",
-  "General Knowledge: 3 reprovado(s) na ultima rodada",
-  "Computer Science: 3 reprovado(s) na ultima rodada",
-  "Game: 10 reprovado(s) na ultima rodada"
+  "General Knowledge: 1 reprovado(s) na ultima rodada",
+  "Computer Science: 6 reprovado(s) na ultima rodada",
+  "Game: 2 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Ferrihydrite and arsenate adsorption: phosphate competition, mineral aging and the dose that actually matters",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-Fj14JWijAVGT",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T20:42:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/ferrihydrite-arsenate-adsorption-phosphate-competition-aging-goethite-water-treatment/"
-  },
-  {
-   "titulo": "Diffusive gradients in thin films: labile metals, diffusion layers and the kinetic window of passive sampling",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-mBWUhcOhR9Uk",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T20:40:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/diffusive-gradients-thin-films-labile-metals-passive-sampling-diffusion-layer-kinetics/"
-  },
-  {
-   "titulo": "Reactor four at Chernobyl in 1986: secrecy, evacuation and the long containment of a Soviet disaster",
-   "disciplina": "History",
-   "codigo": "Dragonfly-z90Yc3zveSiH",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T20:40:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/chernobyl-reactor-four-evacuation-liquidators-containment-1986-2019/"
-  },
-  {
-   "titulo": "The influenza pandemic of 1918 and 1919: troop movement, city closures and a forgotten mortality crisis",
-   "disciplina": "History",
-   "codigo": "Dragonfly-G7uzLwMul3OR",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T20:40:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/influenza-pandemic-1918-troop-movement-city-closures-mortality/"
-  },
-  {
-   "titulo": "Mulberry harbours at Normandy in 1944: artificial ports, the June storm and Allied supply ashore",
-   "disciplina": "History",
-   "codigo": "Dragonfly-CFH61veZp8vp",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T20:40:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mulberry-harbours-normandy-artificial-ports-storm-supply-1944/"
-  },
-  {
-   "titulo": "Silica aerogels dried at ambient pressure: capillary stress, spring-back and surface hydrophobisation",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-JZuZO7TBgraO",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T20:38:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation/"
-  },
-  {
-   "titulo": "Big red ball: adjective order, subjectivity and restrictiveness in English",
-   "disciplina": "English",
-   "codigo": "Dragonfly-rzmeA8NS7KOH",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T20:36:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/adjective-order-subjectivity-restrictiveness-length-english-noun-phrase/"
-  },
-  {
-   "titulo": "The vanishing vowel: schwa syncope, frequency and predictability in English speech",
-   "disciplina": "English",
-   "codigo": "Dragonfly-mldLmxoNsFxt",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T20:36:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech/"
-  },
-  {
-   "titulo": "Manuscripts of Timbuktu: Sankore scholarship, family libraries and the book trade",
-   "disciplina": "History",
-   "codigo": "Dragonfly-wvMX3cHh4oAH",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T20:36:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/timbuktu-sankore-manuscripts-songhai-scholarship-book-trade/"
-  },
-  {
-   "titulo": "The locker is not the delivery: parcel lockers, collection distance and dwell time",
+   "titulo": "The Consultation Arrived, the Referral Did Not: Auditing Video Telemedicine Denominators in a Remote Village",
    "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-VC2LU1HsZo7R",
+   "codigo": "Dragonfly-Y99HeUSnO4VF",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T20:36:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/automated-parcel-lockers-collection-distance-dwell-time-last-mile-delivery/"
+   "publicado_em": "2026-12-27T02:15:18Z",
+   "url": "https://andradepsa.github.io/fly/articles/telemedicine-video-village-referral-completion-connection-drop-audit/"
   },
   {
-   "titulo": "Written in worn grass: desire lines, pedestrian shortcuts and when to pave them",
-   "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-WVCwAWrgNHLl",
+   "titulo": "A Warning That Fades in Metres: Auditing Volatile Priming Between Neighbouring Trees",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-phQ5lTekO9C5",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T20:36:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/desire-lines-worn-shortcuts-pedestrian-paths-pave-redirect-restore/"
+   "publicado_em": "2026-12-27T02:14:28Z",
+   "url": "https://andradepsa.github.io/fly/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/"
   },
   {
-   "titulo": "Gratitude without debt: appreciation, obligation, and the moral grammar of thanks",
-   "disciplina": "Philosophy",
-   "codigo": "Dragonfly-x21zdlT79wg0",
+   "titulo": "Allotetraploid Subgenome Asymmetry and Homeolog Retention in Xenopus laevis",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-KkB11ysEM8Lv",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T20:34:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/gratitude-without-debt-appreciation-obligation-thanks-philosophy/"
+   "publicado_em": "2026-12-26T23:19:05Z",
+   "url": "https://andradepsa.github.io/fly/articles/xenopus-laevis-allotetraploid-subgenome-asymmetry-homeolog-retention-genome-evolution/"
+  },
+  {
+   "titulo": "Neutron interferometry phase sensitivity: enclosed area, wavelength and gravitational tilt",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-jaO4TYLBElcj",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T23:18:43Z",
+   "url": "https://andradepsa.github.io/fly/articles/neutron-interferometry-phase-sensitivity-enclosed-area-wavelength-gravitational-tilt/"
+  },
+  {
+   "titulo": "One inserted byte, two storage bills: content-defined chunking, boundary shift and fixed block deduplication",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-L10qWJlCOZA4",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T23:17:16Z",
+   "url": "https://andradepsa.github.io/fly/articles/content-defined-chunking-boundary-shift-fixed-block-deduplication-storage/"
+  },
+  {
+   "titulo": "Solar sail radiation pressure: reflectivity, areal density and characteristic acceleration",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-FgIHZF6bUDVC",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T23:01:28Z",
+   "url": "https://andradepsa.github.io/fly/articles/solar-sail-radiation-pressure-reflectivity-areal-density-characteristic-acceleration/"
+  },
+  {
+   "titulo": "Rich but Refusing: Greedy Note Dispensing, Stranded Remainders and False Refusals",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-fjywF405B8Xz",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:16:04Z",
+   "url": "https://andradepsa.github.io/fly/articles/atm-note-denomination-exact-change-greedy-failure-audit-game/"
+  },
+  {
+   "titulo": "The Ninety-Five Percent Can: Energy Boundary and Yield Chain Audit for Aluminium Recycling",
+   "disciplina": "Chemistry",
+   "codigo": "Dragonfly-t5qBBstHW495",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:14:39Z",
+   "url": "https://andradepsa.github.io/fly/articles/aluminium-can-ninety-five-percent-energy-boundary-yield-chain-audit-chemistry/"
+  },
+  {
+   "titulo": "Copper Wire Beyond Conductivity: Equal Resistance Mass, Ductility and Joint Heat Audit",
+   "disciplina": "Chemistry",
+   "codigo": "Dragonfly-ywYQzDpD5Z75",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:07:39Z",
+   "url": "https://andradepsa.github.io/fly/articles/copper-wire-conductivity-ductility-equal-resistance-mass-joint-audit-chemistry/"
+  },
+  {
+   "titulo": "After the Oven Swap: Normalising a Bakery Electricity Bill by Days, Loaves and Gas",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-C2zXP6HYXaTN",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:02:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/bakery-oven-swap-bill-days-per-loaf-energy-normalisation-audit-mathematics/"
+  },
+  {
+   "titulo": "Too heavy to lift, strong enough to try: degree constructions, excess and sufficiency in English",
+   "disciplina": "English",
+   "codigo": "Dragonfly-Aromqbxo726t",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T23:17:26Z",
+   "url": "https://andradepsa.github.io/fly/articles/degree-constructions-too-enough-excess-sufficiency-english/"
+  },
+  {
+   "titulo": "You did what? Echo questions, incredulity, focus and prosody in English dialogue",
+   "disciplina": "English",
+   "codigo": "Dragonfly-BqvNpNBB9AFr",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T23:17:26Z",
+   "url": "https://andradepsa.github.io/fly/articles/echo-questions-incredulity-focus-prosody-english-dialogue/"
   }
  ],
  "ok": false
