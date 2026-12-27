@@ -1,44 +1,51 @@
 {
- "generated_at": "2026-12-27T19:06:54Z",
+ "generated_at": "2026-12-27T19:11:59Z",
  "totals": {
-  "chegou": 24236,
-  "fila": 88,
+  "chegou": 24246,
+  "fila": 98,
   "publicado": 24148,
   "aprovado_ultima": 0,
-  "reprovado_ultima": 45
+  "reprovado_ultima": 53
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1224,
-   "fila": 8,
+   "chegou": 1230,
+   "fila": 14,
    "publicado": 1216,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 13,
-   "erro": ""
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
   },
   "Portuguese": {
-   "chegou": 1759,
-   "fila": 7,
+   "chegou": 1763,
+   "fila": 11,
    "publicado": 1752,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
-   "erro": ""
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
   },
   "English": {
-   "chegou": 1587,
-   "fila": 5,
+   "chegou": 1591,
+   "fila": 9,
    "publicado": 1582,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
-   "erro": ""
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
   },
   "Chemistry": {
-   "chegou": 1405,
-   "fila": 6,
+   "chegou": 1404,
+   "fila": 5,
    "publicado": 1399,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": ""
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 5,
+    "referencias fora do tema": 2
+   }
   },
   "Physics": {
    "chegou": 1784,
@@ -46,92 +53,126 @@
    "publicado": 1776,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
-   "erro": ""
+   "erro": "",
+   "motivos_reprovacao": {}
   },
   "History": {
-   "chegou": 2169,
-   "fila": 3,
+   "chegou": 2168,
+   "fila": 2,
    "publicado": 2166,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
-   "erro": ""
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "ja publicado duplicado": 2,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 1
+   }
   },
   "Geography": {
-   "chegou": 1284,
-   "fila": 8,
+   "chegou": 1282,
+   "fila": 6,
    "publicado": 1276,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6
+   }
   },
   "Biology": {
    "chegou": 3408,
    "fila": 3,
    "publicado": 3405,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
-   "erro": ""
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 3
+   }
   },
   "Philosophy": {
-   "chegou": 2270,
-   "fila": 6,
+   "chegou": 2274,
+   "fila": 10,
    "publicado": 2264,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
-   "erro": ""
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 2
+   }
   },
   "Sociology": {
-   "chegou": 1377,
-   "fila": 7,
+   "chegou": 1376,
+   "fila": 6,
    "publicado": 1370,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
-   "erro": ""
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 6
+   }
   },
   "Literature": {
-   "chegou": 1524,
-   "fila": 7,
+   "chegou": 1522,
+   "fila": 5,
    "publicado": 1517,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7,
+    "PDF must be 10-15 pages": 1,
+    "tema similar/repetido": 1
+   }
   },
   "General Knowledge": {
-   "chegou": 1384,
-   "fila": 7,
+   "chegou": 1389,
+   "fila": 12,
    "publicado": 1377,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
-   "erro": ""
+   "erro": "",
+   "motivos_reprovacao": {}
   },
   "Computer Science": {
-   "chegou": 1481,
-   "fila": 7,
+   "chegou": 1478,
+   "fila": 4,
    "publicado": 1474,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
-   "erro": ""
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 1
+   }
   },
   "Game": {
-   "chegou": 1580,
-   "fila": 6,
+   "chegou": 1577,
+   "fila": 3,
    "publicado": 1574,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
-   "erro": ""
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 4,
+    "referencias fora do tema": 5
+   }
   }
  },
  "alerts": [
-  "Mathematics: 13 reprovado(s) na ultima rodada",
-  "Portuguese: 6 reprovado(s) na ultima rodada",
-  "English: 4 reprovado(s) na ultima rodada",
-  "Chemistry: 2 reprovado(s) na ultima rodada",
-  "History: 4 reprovado(s) na ultima rodada",
-  "Biology: 1 reprovado(s) na ultima rodada",
+  "Chemistry: 5 reprovado(s) na ultima rodada",
+  "History: 5 reprovado(s) na ultima rodada",
+  "Geography: 6 reprovado(s) na ultima rodada",
+  "Biology: 5 reprovado(s) na ultima rodada",
   "Philosophy: 2 reprovado(s) na ultima rodada",
   "Sociology: 6 reprovado(s) na ultima rodada",
-  "Computer Science: 1 reprovado(s) na ultima rodada",
-  "Game: 6 reprovado(s) na ultima rodada"
+  "Literature: 8 reprovado(s) na ultima rodada",
+  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Game: 8 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
@@ -291,5 +332,13 @@
    "url": "https://andradepsa.github.io/fly/articles/uniparental-disomy-imprinting-disorders-chromosome-inheritance/"
   }
  ],
- "ok": false
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "tema similar/repetido": 23,
+  "referencias fora do tema": 43,
+  "ja publicado duplicado": 2,
+  "PDF must be 10-15 pages": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
