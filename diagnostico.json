@@ -1,120 +1,120 @@
 {
- "generated_at": "2026-12-27T19:07:20Z",
+ "generated_at": "2026-12-27T19:06:54Z",
  "totals": {
-  "chegou": 24254,
-  "fila": 106,
+  "chegou": 24236,
+  "fila": 88,
   "publicado": 24148,
   "aprovado_ultima": 0,
   "reprovado_ultima": 45
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1226,
-   "fila": 10,
+   "chegou": 1224,
+   "fila": 8,
    "publicado": 1216,
    "aprovado_ultima": 0,
    "reprovado_ultima": 13,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1760,
-   "fila": 8,
+   "chegou": 1759,
+   "fila": 7,
    "publicado": 1752,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
    "erro": ""
   },
   "English": {
-   "chegou": 1589,
-   "fila": 7,
+   "chegou": 1587,
+   "fila": 5,
    "publicado": 1582,
    "aprovado_ultima": 0,
    "reprovado_ultima": 4,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1406,
-   "fila": 7,
+   "chegou": 1405,
+   "fila": 6,
    "publicado": 1399,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1785,
-   "fila": 9,
+   "chegou": 1784,
+   "fila": 8,
    "publicado": 1776,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "History": {
-   "chegou": 2171,
-   "fila": 5,
+   "chegou": 2169,
+   "fila": 3,
    "publicado": 2166,
    "aprovado_ultima": 0,
    "reprovado_ultima": 4,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1285,
-   "fila": 9,
+   "chegou": 1284,
+   "fila": 8,
    "publicado": 1276,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3409,
-   "fila": 4,
+   "chegou": 3408,
+   "fila": 3,
    "publicado": 3405,
    "aprovado_ultima": 0,
    "reprovado_ultima": 1,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2271,
-   "fila": 7,
+   "chegou": 2270,
+   "fila": 6,
    "publicado": 2264,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1378,
-   "fila": 8,
+   "chegou": 1377,
+   "fila": 7,
    "publicado": 1370,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1526,
-   "fila": 9,
+   "chegou": 1524,
+   "fila": 7,
    "publicado": 1517,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1385,
-   "fila": 8,
+   "chegou": 1384,
+   "fila": 7,
    "publicado": 1377,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1482,
-   "fila": 8,
+   "chegou": 1481,
+   "fila": 7,
    "publicado": 1474,
    "aprovado_ultima": 0,
    "reprovado_ultima": 1,
    "erro": ""
   },
   "Game": {
-   "chegou": 1581,
-   "fila": 7,
+   "chegou": 1580,
+   "fila": 6,
    "publicado": 1574,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
