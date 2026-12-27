@@ -1,75 +1,75 @@
 {
- "generated_at": "2026-12-27T21:57:58Z",
+ "generated_at": "2026-12-27T22:09:16Z",
  "disciplines": {
   "Mathematics": {
-   "chegou": 1228,
-   "fila": 10,
+   "chegou": 1221,
+   "fila": 3,
    "publicado": 1218,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1770,
-   "fila": 8,
+   "chegou": 1766,
+   "fila": 4,
    "publicado": 1762,
    "erro": ""
   },
   "English": {
-   "chegou": 1596,
-   "fila": 6,
+   "chegou": 1593,
+   "fila": 3,
    "publicado": 1590,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1413,
-   "fila": 8,
-   "publicado": 1405,
+   "chegou": 1410,
+   "fila": 3,
+   "publicado": 1407,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1785,
-   "fila": 6,
+   "chegou": 1782,
+   "fila": 3,
    "publicado": 1779,
    "erro": ""
   },
   "History": {
-   "chegou": 2178,
-   "fila": 6,
+   "chegou": 2174,
+   "fila": 2,
    "publicado": 2172,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1289,
-   "fila": 8,
+   "chegou": 1283,
+   "fila": 2,
    "publicado": 1281,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3424,
-   "fila": 8,
+   "chegou": 3419,
+   "fila": 3,
    "publicado": 3416,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2278,
-   "fila": 8,
+   "chegou": 2273,
+   "fila": 3,
    "publicado": 2270,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1383,
-   "fila": 8,
+   "chegou": 1377,
+   "fila": 2,
    "publicado": 1375,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1528,
-   "fila": 8,
-   "publicado": 1520,
+   "chegou": 1524,
+   "fila": 3,
+   "publicado": 1521,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1389,
-   "fila": 8,
+   "chegou": 1385,
+   "fila": 4,
    "publicado": 1381,
    "erro": ""
   },
@@ -80,15 +80,15 @@
    "erro": ""
   },
   "Game": {
-   "chegou": 1589,
-   "fila": 8,
+   "chegou": 1584,
+   "fila": 3,
    "publicado": 1581,
    "erro": ""
   }
  },
  "totals": {
-  "chegou": 24341,
-  "fila": 108,
-  "publicado": 24233
+  "chegou": 24282,
+  "fila": 46,
+  "publicado": 24236
  }
 }
