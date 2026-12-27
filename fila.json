@@ -1,94 +1,94 @@
 {
- "generated_at": "2026-12-27T20:26:38Z",
+ "generated_at": "2026-12-27T20:38:19Z",
  "disciplines": {
   "Mathematics": {
-   "chegou": 1224,
-   "fila": 8,
+   "chegou": 1216,
+   "fila": 0,
    "publicado": 1216,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1762,
-   "fila": 6,
-   "publicado": 1756,
+   "chegou": 1760,
+   "fila": 2,
+   "publicado": 1758,
    "erro": ""
   },
   "English": {
-   "chegou": 1586,
-   "fila": 4,
+   "chegou": 1595,
+   "fila": 13,
    "publicado": 1582,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1405,
-   "fila": 6,
-   "publicado": 1399,
+   "chegou": 1401,
+   "fila": 1,
+   "publicado": 1400,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1783,
-   "fila": 7,
+   "chegou": 1785,
+   "fila": 9,
    "publicado": 1776,
    "erro": ""
   },
   "History": {
-   "chegou": 2170,
-   "fila": 4,
+   "chegou": 2176,
+   "fila": 10,
    "publicado": 2166,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1282,
-   "fila": 6,
-   "publicado": 1276,
+   "chegou": 1279,
+   "fila": 2,
+   "publicado": 1277,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3411,
-   "fila": 6,
-   "publicado": 3405,
+   "chegou": 3408,
+   "fila": 2,
+   "publicado": 3406,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2270,
-   "fila": 6,
+   "chegou": 2283,
+   "fila": 19,
    "publicado": 2264,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1376,
-   "fila": 6,
-   "publicado": 1370,
+   "chegou": 1371,
+   "fila": 0,
+   "publicado": 1371,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1524,
-   "fila": 6,
+   "chegou": 1518,
+   "fila": 0,
    "publicado": 1518,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1383,
-   "fila": 6,
-   "publicado": 1377,
+   "chegou": 1379,
+   "fila": 1,
+   "publicado": 1378,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1481,
-   "fila": 6,
+   "chegou": 1476,
+   "fila": 1,
    "publicado": 1475,
    "erro": ""
   },
   "Game": {
-   "chegou": 1580,
-   "fila": 6,
-   "publicado": 1574,
+   "chegou": 1576,
+   "fila": 0,
+   "publicado": 1576,
    "erro": ""
   }
  },
  "totals": {
-  "chegou": 24237,
-  "fila": 83,
-  "publicado": 24154
+  "chegou": 24223,
+  "fila": 60,
+  "publicado": 24163
  }
 }
