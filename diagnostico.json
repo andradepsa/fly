@@ -1,135 +1,192 @@
 {
- "generated_at": "2026-12-27T22:54:04Z",
+ "generated_at": "2026-12-27T23:11:10Z",
  "totals": {
-  "chegou": 24323,
-  "fila": 68,
-  "publicado": 24255,
+  "chegou": 24312,
+  "fila": 53,
+  "publicado": 24259,
   "aprovado_ultima": 1,
-  "reprovado_ultima": 14
+  "reprovado_ultima": 42
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1221,
-   "fila": 3,
-   "publicado": 1218,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "chegou": 1225,
+   "fila": 6,
+   "publicado": 1219,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1772,
-   "fila": 7,
-   "publicado": 1765,
-   "aprovado_ultima": 1,
+   "chegou": 1771,
+   "fila": 4,
+   "publicado": 1767,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "English": {
-   "chegou": 1598,
-   "fila": 5,
-   "publicado": 1593,
+   "chegou": 1597,
+   "fila": 3,
+   "publicado": 1594,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": ""
+  },
+  "Chemistry": {
+   "chegou": 1410,
+   "fila": 3,
+   "publicado": 1407,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": ""
+  },
+  "Physics": {
+   "chegou": 1783,
+   "fila": 3,
+   "publicado": 1780,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": ""
+  },
+  "History": {
+   "chegou": 2176,
+   "fila": 4,
+   "publicado": 2172,
    "aprovado_ultima": 0,
    "reprovado_ultima": 1,
    "erro": ""
   },
-  "Chemistry": {
-   "chegou": 1413,
-   "fila": 6,
-   "publicado": 1407,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Physics": {
-   "chegou": 1785,
-   "fila": 5,
-   "publicado": 1780,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "History": {
-   "chegou": 2173,
-   "fila": 1,
-   "publicado": 2172,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": ""
-  },
   "Geography": {
-   "chegou": 1287,
-   "fila": 5,
-   "publicado": 1282,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Biology": {
-   "chegou": 3423,
-   "fila": 6,
-   "publicado": 3417,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Philosophy": {
-   "chegou": 2272,
+   "chegou": 1284,
    "fila": 2,
-   "publicado": 2270,
+   "publicado": 1282,
    "aprovado_ultima": 0,
    "reprovado_ultima": 4,
    "erro": ""
   },
-  "Sociology": {
-   "chegou": 1383,
-   "fila": 5,
-   "publicado": 1378,
+  "Biology": {
+   "chegou": 3426,
+   "fila": 9,
+   "publicado": 3417,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
-  "Literature": {
-   "chegou": 1526,
-   "fila": 5,
-   "publicado": 1521,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "General Knowledge": {
-   "chegou": 1391,
-   "fila": 7,
-   "publicado": 1384,
+  "Philosophy": {
+   "chegou": 2276,
+   "fila": 6,
+   "publicado": 2270,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
-  "Computer Science": {
-   "chegou": 1489,
-   "fila": 5,
-   "publicado": 1484,
+  "Sociology": {
+   "chegou": 1380,
+   "fila": 2,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": ""
+  },
+  "Literature": {
+   "chegou": 1523,
+   "fila": 2,
+   "publicado": 1521,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": ""
+  },
+  "General Knowledge": {
+   "chegou": 1388,
+   "fila": 4,
+   "publicado": 1384,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
+  "Computer Science": {
+   "chegou": 1486,
+   "fila": 2,
+   "publicado": 1484,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": ""
+  },
   "Game": {
-   "chegou": 1590,
-   "fila": 6,
+   "chegou": 1587,
+   "fila": 3,
    "publicado": 1584,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 3 reprovado(s) na ultima rodada",
-  "English: 1 reprovado(s) na ultima rodada",
-  "History: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 4 reprovado(s) na ultima rodada",
-  "General Knowledge: 2 reprovado(s) na ultima rodada",
-  "Game: 1 reprovado(s) na ultima rodada"
+  "Mathematics: 2 reprovado(s) na ultima rodada",
+  "English: 5 reprovado(s) na ultima rodada",
+  "Chemistry: 6 reprovado(s) na ultima rodada",
+  "Physics: 6 reprovado(s) na ultima rodada",
+  "History: 1 reprovado(s) na ultima rodada",
+  "Geography: 4 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 2 reprovado(s) na ultima rodada",
+  "Sociology: 4 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
+  "Computer Science: 4 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Markov Chain Mixing in Educational assessment design: Adaptive strategies and sequential design",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-6n9OVB77BJuR",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T06:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/markov-chain-mixing-in-educational-assessment-design-adaptive-strategies-and-sequential-design/"
+  },
+  {
+   "titulo": "Communities of Practice and School Portuguese: Reading Eckert in Brazil",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-qH4EgWS1hy63",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:51:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/eckert-communities-of-practice-school-portuguese/"
+  },
+  {
+   "titulo": "The Economy Breathes Again: Body Metaphors in Brazilian Economic Headlines",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-9vdEgG8ccusL",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T10:35:05Z",
+   "url": "https://andradepsa.github.io/fly/articles/economy-breathes-metaphor-brazilian-headlines/"
+  },
+  {
+   "titulo": "Letters That Arrive Late: Epistolary Delay and Knowledge in the English Novel",
+   "disciplina": "English",
+   "codigo": "Dragonfly-MDRpDfV8WEXb",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T00:41:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/epistolary-delay-letters-knowledge-english-novel-reading/"
+  },
   {
    "titulo": "Echo Reading in Pairs: Prosody Modelling, Phrase Boundaries and Fluency Without Shame",
    "disciplina": "Portuguese",
@@ -233,58 +290,6 @@
    ],
    "publicado_em": "2026-12-27T02:18:37Z",
    "url": "https://andradepsa.github.io/fly/articles/doorbell-camera-neighbour-footage-police-request-sharing-sociology/"
-  },
-  {
-   "titulo": "Funeral Livestream Condolence Chat Moderation, Grief and Mourner Recognition",
-   "disciplina": "Sociology",
-   "codigo": "Dragonfly-bCfPAkEzVoJ1",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:18:37Z",
-   "url": "https://andradepsa.github.io/fly/articles/funeral-livestream-chat-condolence-moderation-grief-sociology/"
-  },
-  {
-   "titulo": "English Syllabic Consonants: Schwa Deletion, Sonority, Spelling and Perception",
-   "disciplina": "English",
-   "codigo": "Dragonfly-QAdIfCeyeudK",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:18:20Z",
-   "url": "https://andradepsa.github.io/fly/articles/english-syllabic-consonants-schwa-deletion-sonority-spelling-perception/"
-  },
-  {
-   "titulo": "English T-Glottaling: Glottal Replacement, Position, Social Meaning and Intelligibility",
-   "disciplina": "English",
-   "codigo": "Dragonfly-Aq2ThgCQZM2W",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:18:20Z",
-   "url": "https://andradepsa.github.io/fly/articles/english-t-glottaling-glottal-replacement-position-social-meaning-intelligibility/"
-  },
-  {
-   "titulo": "Freeze Treatment, Pest Eradication and Humidity Control in Herbarium Collection Game Design",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-4QrVM4XRyFZQ",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:14:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/herbarium-specimen-freeze-treatment-pest-eradication-humidity-game-design/"
   }
  ],
  "ok": false
