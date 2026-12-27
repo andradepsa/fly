@@ -1,286 +1,297 @@
 {
- "generated_at": "2026-12-27T09:25:49Z",
+ "generated_at": "2026-12-27T16:30:52Z",
  "totals": {
-  "chegou": 23998,
-  "fila": 37,
-  "publicado": 23961,
-  "aprovado_ultima": 1,
-  "reprovado_ultima": 4
+  "chegou": 24226,
+  "fila": 163,
+  "publicado": 24063,
+  "aprovado_ultima": 3,
+  "reprovado_ultima": 61
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1216,
+   "chegou": 1219,
    "fila": 4,
-   "publicado": 1212,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "publicado": 1215,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 14,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1721,
-   "fila": 3,
-   "publicado": 1718,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "English": {
-   "chegou": 1564,
-   "fila": 2,
-   "publicado": 1562,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Chemistry": {
-   "chegou": 1388,
-   "fila": 3,
-   "publicado": 1385,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Physics": {
-   "chegou": 1769,
-   "fila": 2,
-   "publicado": 1767,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "History": {
-   "chegou": 2150,
-   "fila": 2,
-   "publicado": 2148,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Geography": {
-   "chegou": 1272,
-   "fila": 3,
-   "publicado": 1269,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Biology": {
-   "chegou": 3386,
-   "fila": 3,
-   "publicado": 3383,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
-  "Philosophy": {
-   "chegou": 2252,
-   "fila": 0,
-   "publicado": 2252,
+   "chegou": 1744,
+   "fila": 7,
+   "publicado": 1737,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
-  "Sociology": {
-   "chegou": 1365,
-   "fila": 3,
-   "publicado": 1362,
+  "English": {
+   "chegou": 1581,
+   "fila": 6,
+   "publicado": 1575,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": ""
+  },
+  "Chemistry": {
+   "chegou": 1402,
+   "fila": 8,
+   "publicado": 1394,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": ""
+  },
+  "Physics": {
+   "chegou": 1788,
+   "fila": 16,
+   "publicado": 1772,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": ""
+  },
+  "History": {
+   "chegou": 2170,
+   "fila": 8,
+   "publicado": 2162,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": ""
+  },
+  "Geography": {
+   "chegou": 1280,
+   "fila": 9,
+   "publicado": 1271,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": ""
+  },
+  "Biology": {
+   "chegou": 3400,
+   "fila": 9,
+   "publicado": 3391,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 6,
+   "erro": ""
+  },
+  "Philosophy": {
+   "chegou": 2268,
+   "fila": 10,
+   "publicado": 2258,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 12,
+   "erro": ""
+  },
+  "Sociology": {
+   "chegou": 1387,
+   "fila": 21,
+   "publicado": 1366,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1507,
-   "fila": 3,
-   "publicado": 1504,
+   "chegou": 1530,
+   "fila": 19,
+   "publicado": 1511,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1371,
-   "fila": 3,
-   "publicado": 1368,
+   "chegou": 1390,
+   "fila": 18,
+   "publicado": 1372,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1467,
-   "fila": 3,
-   "publicado": 1464,
+   "chegou": 1475,
+   "fila": 9,
+   "publicado": 1466,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 7,
    "erro": ""
   },
   "Game": {
-   "chegou": 1570,
-   "fila": 3,
-   "publicado": 1567,
+   "chegou": 1592,
+   "fila": 19,
+   "publicado": 1573,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   }
  },
  "alerts": [
-  "Philosophy: 3 reprovado(s) na ultima rodada",
-  "Sociology: 1 reprovado(s) na ultima rodada"
+  "Mathematics: 14 reprovado(s) na ultima rodada",
+  "Portuguese: 3 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
+  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "Physics: 2 reprovado(s) na ultima rodada",
+  "History: 3 reprovado(s) na ultima rodada",
+  "Geography: 4 reprovado(s) na ultima rodada",
+  "Biology: 6 reprovado(s) na ultima rodada",
+  "Philosophy: 12 reprovado(s) na ultima rodada",
+  "Sociology: 2 reprovado(s) na ultima rodada",
+  "General Knowledge: 1 reprovado(s) na ultima rodada",
+  "Computer Science: 7 reprovado(s) na ultima rodada",
+  "Game: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Departed Without Saying Died: Euphemism and Family Voice in Portuguese Obituary Notices",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-Y4ss9H1fxrgr",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T11:42:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/departed-without-saying-died-obituary-notices-portuguese/"
-  },
-  {
-   "titulo": "Redox potential in paint coating: environmental fate",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-8AuzWqozl7I9",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T20:54:20Z",
-   "url": "https://andradepsa.github.io/fly/articles/redox-potential-paint-coating-environmental-fate/"
-  },
-  {
-   "titulo": "Lexical bundles in staff room briefings: Evidence from Production and Reception",
+   "titulo": "Turn taking cues in training session evaluations: Curriculum Sequencing and Progression",
    "disciplina": "English",
-   "codigo": "Dragonfly-qljNEAVn6P3I",
+   "codigo": "Dragonfly-AGbXuhxN7Chz",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-22T01:36:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/lexical-bundles-in-staff-room-briefings/"
+   "publicado_em": "2026-12-22T02:51:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/turn-taking-cues-in-training-session-evaluations/"
   },
   {
-   "titulo": "Dental Treatment Plans in Portuguese: Itemised Costs, Stages and Informed Consent",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-yBPxf9KWPMro",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:05:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/dental-treatment-plan-orcamento-portuguese/"
-  },
-  {
-   "titulo": "Entropy change in bicycle wheel: temporal variability",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-UWUXl8iddNGQ",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T01:27:20Z",
-   "url": "https://andradepsa.github.io/fly/articles/entropy-change-bicycle-wheel-temporal-variability/"
-  },
-  {
-   "titulo": "Cordel Chapbooks and Market Poets in Northeast Brazil, 1890-1960",
-   "disciplina": "History",
-   "codigo": "Dragonfly-NirGYQ1ZUj4i",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T00:00:55Z",
-   "url": "https://andradepsa.github.io/fly/articles/cordel-chapbooks-market-poets-northeast-brazil-1890-1960/"
-  },
-  {
-   "titulo": "Carnot efficiency in electric motor: modelling assumptions",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-8orBUpiwzeUk",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T01:26:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/carnot-efficiency-electric-motor-modelling-assumptions/"
-  },
-  {
-   "titulo": "Dating profile self presentation in fieldwork diary entries: Curriculum Sequencing and Progression",
+   "titulo": "Api reference descriptions in box office telephone calls: Processing Load and Comprehension Outcomes",
    "disciplina": "English",
-   "codigo": "Dragonfly-pKbpCOneenUr",
+   "codigo": "Dragonfly-19OmpCnogJHe",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-22T01:28:30Z",
-   "url": "https://andradepsa.github.io/fly/articles/dating-profile-self-presentation-in-fieldwork-diary-entries/"
+   "publicado_em": "2026-12-22T02:49:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/api-reference-descriptions-in-box-office-telephone-calls/"
   },
   {
-   "titulo": "Buoyancy in nuclear reactor core: spatial heterogeneity",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-sRxfDbh6pz7c",
+   "titulo": "Heterotopia and Other Spaces: Foucault in Literary Setting",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-mzuIa6FPNVCd",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-25T01:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/buoyancy-nuclear-reactor-core-spatial-heterogeneity/"
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/heterotopia-other-spaces-foucault-literary-setting/"
   },
   {
-   "titulo": "Portfolio reflection prompts in travel blog posts: Form Function and Teaching Implications",
+   "titulo": "Two Letters, One Sound: Discovering CH, LH and NH with Beginning Readers",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-IqiLFksz248M",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:18:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/digraph-discovery-ch-lh-nh-early-readers/"
+  },
+  {
+   "titulo": "A Minutinho, Please: Diminutives, Affection and Mitigation in Brazilian Service Encounters",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-oMP2ZVfRmolM",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T11:43:31Z",
+   "url": "https://andradepsa.github.io/fly/articles/diminutive-inho-affection-mitigation-brazilian-service-encounters/"
+  },
+  {
+   "titulo": "Reading Diminutives and Augmentatives as Meaning Chunks",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-vvmsALkSy9O2",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T08:44:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/diminutive-augmentative-morphology-portuguese-reading/"
+  },
+  {
+   "titulo": "Let alone in English: scalar focus, a fortiori inference and ellipsis",
    "disciplina": "English",
-   "codigo": "Dragonfly-nCPejO3BFv8d",
+   "codigo": "Dragonfly-bc78IvN9rdCo",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-22T01:25:30Z",
-   "url": "https://andradepsa.github.io/fly/articles/portfolio-reflection-prompts-in-travel-blog-posts/"
+   "publicado_em": "2026-12-27T01:06:36Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-let-alone-scalar-focus-a-fortiori-ellipsis/"
   },
   {
-   "titulo": "Pauses That Tell a Story: Speech Timing in Portuguese Dementia Narratives",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-Kw69meKR8grq",
+   "titulo": "His leaving or him leaving: gerund subject case, reference and register in English",
+   "disciplina": "English",
+   "codigo": "Dragonfly-hZb3Ea711OIh",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T16:16:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/dementia-pause-narratives-portuguese-picture-description/"
+   "publicado_em": "2026-12-27T01:06:36Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-poss-ing-acc-ing-gerund-subject-case-register/"
   },
   {
-   "titulo": "Delivery Tracking Updates in Portuguese: Stages, Delays and the Doorbell Moment",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-yDHAz4iWxqH2",
+   "titulo": "Reportedly and allegedly in English: evidential attribution, commitment and stance",
+   "disciplina": "English",
+   "codigo": "Dragonfly-4HVI6sNZGYN2",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T13:01:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/delivery-tracking-status-updates-portuguese/"
+   "publicado_em": "2026-12-27T01:06:36Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-reportedly-allegedly-evidential-attribution-stance/"
+  },
+  {
+   "titulo": "Mechanical resonance in optical fibre: measurement uncertainty",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-6lI1bouc1QID",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T01:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mechanical-resonance-optical-fibre-measurement-uncertainty/"
+  },
+  {
+   "titulo": "Mark scheme annotations in rsvp response messages: Multimodal Cues and Interpretation",
+   "disciplina": "English",
+   "codigo": "Dragonfly-Eour5BRw8ACV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T02:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mark-scheme-annotations-in-rsvp-response-messages/"
+  },
+  {
+   "titulo": "Apology formulae in song lyric verses: Evidence from Production and Reception",
+   "disciplina": "English",
+   "codigo": "Dragonfly-syQORdgX4AA1",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T02:37:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/apology-formulae-in-song-lyric-verses/"
   }
  ],
  "ok": false
