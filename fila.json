@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-27T18:25:49Z",
+ "generated_at": "2026-12-27T18:39:12Z",
  "disciplines": {
   "Mathematics": {
-   "chegou": 1227,
-   "fila": 11,
+   "chegou": 1217,
+   "fila": 1,
    "publicado": 1216,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1762,
+   "chegou": 1763,
    "fila": 11,
-   "publicado": 1751,
+   "publicado": 1752,
    "erro": ""
   },
   "English": {
-   "chegou": 1585,
-   "fila": 3,
+   "chegou": 1587,
+   "fila": 5,
    "publicado": 1582,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1402,
-   "fila": 5,
+   "chegou": 1397,
+   "fila": 0,
    "publicado": 1397,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1782,
-   "fila": 7,
-   "publicado": 1775,
+   "chegou": 1777,
+   "fila": 1,
+   "publicado": 1776,
    "erro": ""
   },
   "History": {
@@ -38,32 +38,32 @@
    "erro": ""
   },
   "Geography": {
-   "chegou": 1282,
-   "fila": 6,
+   "chegou": 1277,
+   "fila": 1,
    "publicado": 1276,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3410,
-   "fila": 5,
+   "chegou": 3411,
+   "fila": 6,
    "publicado": 3405,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2273,
-   "fila": 9,
+   "chegou": 2274,
+   "fila": 10,
    "publicado": 2264,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1380,
-   "fila": 10,
+   "chegou": 1379,
+   "fila": 9,
    "publicado": 1370,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1521,
-   "fila": 4,
+   "chegou": 1534,
+   "fila": 17,
    "publicado": 1517,
    "erro": ""
   },
@@ -74,21 +74,21 @@
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1478,
-   "fila": 4,
+   "chegou": 1489,
+   "fila": 15,
    "publicado": 1474,
    "erro": ""
   },
   "Game": {
-   "chegou": 1579,
-   "fila": 5,
+   "chegou": 1580,
+   "fila": 6,
    "publicado": 1574,
    "erro": ""
   }
  },
  "totals": {
-  "chegou": 24234,
-  "fila": 90,
-  "publicado": 24144
+  "chegou": 24238,
+  "fila": 92,
+  "publicado": 24146
  }
 }

@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-27T18:25:49Z",
+ "generated_at": "2026-12-27T18:39:12Z",
  "totals": {
-  "chegou": 24234,
-  "fila": 90,
-  "publicado": 24144,
+  "chegou": 24238,
+  "fila": 92,
+  "publicado": 24146,
   "aprovado_ultima": 1,
-  "reprovado_ultima": 72
+  "reprovado_ultima": 67
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1227,
-   "fila": 11,
+   "chegou": 1217,
+   "fila": 1,
    "publicado": 1216,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 11,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1762,
+   "chegou": 1763,
    "fila": 11,
-   "publicado": 1751,
+   "publicado": 1752,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "English": {
-   "chegou": 1585,
-   "fila": 3,
+   "chegou": 1587,
+   "fila": 5,
    "publicado": 1582,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 9,
+   "reprovado_ultima": 6,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1402,
-   "fila": 5,
+   "chegou": 1397,
+   "fila": 0,
    "publicado": 1397,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 4,
+   "erro": ""
   },
   "Physics": {
-   "chegou": 1782,
-   "fila": 7,
-   "publicado": 1775,
+   "chegou": 1777,
+   "fila": 1,
+   "publicado": 1776,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 9,
    "erro": ""
   },
   "History": {
@@ -57,43 +57,43 @@
    "erro": ""
   },
   "Geography": {
-   "chegou": 1282,
-   "fila": 6,
+   "chegou": 1277,
+   "fila": 1,
    "publicado": 1276,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 5,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3410,
-   "fila": 5,
+   "chegou": 3411,
+   "fila": 6,
    "publicado": 3405,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 11,
+   "reprovado_ultima": 9,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2273,
-   "fila": 9,
+   "chegou": 2274,
+   "fila": 10,
    "publicado": 2264,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1380,
-   "fila": 10,
+   "chegou": 1379,
+   "fila": 9,
    "publicado": 1370,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
+   "reprovado_ultima": 10,
+   "erro": ""
   },
   "Literature": {
-   "chegou": 1521,
-   "fila": 4,
+   "chegou": 1534,
+   "fila": 17,
    "publicado": 1517,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "General Knowledge": {
@@ -101,41 +101,65 @@
    "fila": 6,
    "publicado": 1377,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 10,
+   "reprovado_ultima": 7,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1478,
-   "fila": 4,
+   "chegou": 1489,
+   "fila": 15,
    "publicado": 1474,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 11,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Game": {
-   "chegou": 1579,
-   "fila": 5,
+   "chegou": 1580,
+   "fila": 6,
    "publicado": 1574,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 11,
-   "erro": ""
+   "reprovado_ultima": 0,
+   "erro": "relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
   }
  },
  "alerts": [
-  "Mathematics: 2 reprovado(s) na ultima rodada",
-  "English: 9 reprovado(s) na ultima rodada",
-  "Chemistry: relatorio nao lido: HTTP Error 503: Backend.max_conn reached",
-  "Physics: 1 reprovado(s) na ultima rodada",
+  "Mathematics: 11 reprovado(s) na ultima rodada",
+  "English: 6 reprovado(s) na ultima rodada",
+  "Chemistry: 4 reprovado(s) na ultima rodada",
+  "Physics: 9 reprovado(s) na ultima rodada",
   "History: 6 reprovado(s) na ultima rodada",
-  "Geography: 8 reprovado(s) na ultima rodada",
-  "Biology: 11 reprovado(s) na ultima rodada",
-  "Sociology: relatorio nao lido: HTTP Error 503: Backend.max_conn reached",
-  "Literature: 3 reprovado(s) na ultima rodada",
-  "General Knowledge: 10 reprovado(s) na ultima rodada",
-  "Computer Science: 11 reprovado(s) na ultima rodada",
-  "Game: 11 reprovado(s) na ultima rodada"
+  "Geography: 5 reprovado(s) na ultima rodada",
+  "Biology: 9 reprovado(s) na ultima rodada",
+  "Sociology: 10 reprovado(s) na ultima rodada",
+  "General Knowledge: 7 reprovado(s) na ultima rodada",
+  "Game: relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
  ],
  "latest": [
+  {
+   "titulo": "Damping in seismometer: ageing and degradation",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-iwRTqot1FDCO",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T02:00:40Z",
+   "url": "https://andradepsa.github.io/fly/articles/damping-seismometer-ageing-and-degradation/"
+  },
+  {
+   "titulo": "Double-Entry Diaries: Quotation on the Left, Response on the Right",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-M1aIG80Zo4SE",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:58:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/double-entry-reading-diary-quotation-response/"
+  },
   {
    "titulo": "Streaming Algorithms and Sketching for Massive Data",
    "disciplina": "Computer Science",
@@ -265,32 +289,6 @@
    ],
    "publicado_em": "2026-12-21T17:47:00Z",
    "url": "https://andradepsa.github.io/fly/articles/homestuck-hussie-webcomic-adventure/"
-  },
-  {
-   "titulo": "Shark Fin Landing and Trade in Sulawesi Ports",
-   "disciplina": "Geography",
-   "codigo": "Dragonfly-pLhOM2tCD0Fh",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/shark-fin-landing-and-trade-in-sulawesi-ports/"
-  },
-  {
-   "titulo": "IPv6 Transition Mechanisms in University Networks with Legacy Laboratory Equipment",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-p9eg02Dfzen2",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/ipv6-transition-mechanisms-in-university-networks-with-legacy-laboratory-equipment/"
   }
  ],
  "ok": false
