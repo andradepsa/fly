@@ -88,7 +88,7 @@ def main():
         "totals": totals,
     }
     with open("fila.json", "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=1)
+        json.dump(out, f, ensure_ascii=False, separators=(',',':'))
         f.write("\n")
     print(json.dumps(totals))
 
