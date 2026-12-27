@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-27T21:20:38Z",
+ "generated_at": "2026-12-27T21:32:30Z",
  "totals": {
-  "chegou": 24274,
-  "fila": 44,
-  "publicado": 24230,
-  "aprovado_ultima": 1,
-  "reprovado_ultima": 8
+  "chegou": 24264,
+  "fila": 33,
+  "publicado": 24231,
+  "aprovado_ultima": 0,
+  "reprovado_ultima": 43
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1222,
-   "fila": 4,
+   "chegou": 1221,
+   "fila": 3,
    "publicado": 1218,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 4,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1769,
-   "fila": 7,
+   "chegou": 1762,
+   "fila": 0,
    "publicado": 1762,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 6,
    "erro": ""
   },
   "English": {
@@ -29,12 +29,12 @@
    "fila": 2,
    "publicado": 1590,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1408,
-   "fila": 3,
+   "chegou": 1407,
+   "fila": 2,
    "publicado": 1405,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
@@ -45,7 +45,7 @@
    "fila": 2,
    "publicado": 1779,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "History": {
@@ -53,7 +53,7 @@
    "fila": 2,
    "publicado": 2171,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Geography": {
@@ -61,7 +61,7 @@
    "fila": 3,
    "publicado": 1281,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Biology": {
@@ -69,15 +69,15 @@
    "fila": 3,
    "publicado": 3416,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2272,
-   "fila": 3,
+   "chegou": 2271,
+   "fila": 2,
    "publicado": 2269,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Sociology": {
@@ -85,7 +85,7 @@
    "fila": 3,
    "publicado": 1375,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Literature": {
@@ -93,23 +93,23 @@
    "fila": 3,
    "publicado": 1520,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1384,
-   "fila": 3,
+   "chegou": 1383,
+   "fila": 2,
    "publicado": 1381,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1485,
+   "chegou": 1486,
    "fila": 3,
-   "publicado": 1482,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 1,
+   "publicado": 1483,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Game": {
@@ -117,16 +117,40 @@
    "fila": 3,
    "publicado": 1581,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   }
  },
  "alerts": [
+  "Mathematics: 4 reprovado(s) na ultima rodada",
+  "Portuguese: 6 reprovado(s) na ultima rodada",
+  "English: 2 reprovado(s) na ultima rodada",
   "Chemistry: 3 reprovado(s) na ultima rodada",
-  "General Knowledge: 4 reprovado(s) na ultima rodada",
-  "Computer Science: 1 reprovado(s) na ultima rodada"
+  "Physics: 2 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Geography: 3 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 3 reprovado(s) na ultima rodada",
+  "Sociology: 3 reprovado(s) na ultima rodada",
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 3 reprovado(s) na ultima rodada",
+  "Computer Science: 3 reprovado(s) na ultima rodada",
+  "Game: 3 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Usable Security: Human Factors in Authentication and Warnings",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-KXtRAokr1Prs",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/usable-security-human-factors-authentication/"
+  },
   {
    "titulo": "Convex Hull Trick Maintenance for Dynamic Programming in Inventory Replenishment",
    "disciplina": "Computer Science",
@@ -269,19 +293,6 @@
    ],
    "publicado_em": "2026-12-27T01:54:04Z",
    "url": "https://andradepsa.github.io/fly/articles/semi-empirical-mass-formula-binding-peak-valley-stability-census/"
-  },
-  {
-   "titulo": "Progression and Quest in Blended Courses: Assessment And Feedback",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-9KHcGSUGWDWi",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T03:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/game-progression-quest-blended-courses-assessment-and-feedback-286/"
   }
  ],
  "ok": false
