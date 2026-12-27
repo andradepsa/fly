@@ -1,107 +1,107 @@
 {
- "generated_at": "2026-12-27T22:21:34Z",
+ "generated_at": "2026-12-27T22:33:53Z",
  "totals": {
-  "chegou": 24291,
-  "fila": 40,
-  "publicado": 24251,
+  "chegou": 24253,
+  "fila": 0,
+  "publicado": 24253,
   "aprovado_ultima": 1,
-  "reprovado_ultima": 43
+  "reprovado_ultima": 42
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1225,
-   "fila": 7,
+   "chegou": 1218,
+   "fila": 0,
    "publicado": 1218,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 7,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1766,
-   "fila": 3,
+   "chegou": 1763,
+   "fila": 0,
    "publicado": 1763,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "English": {
-   "chegou": 1594,
-   "fila": 2,
-   "publicado": 1592,
-   "aprovado_ultima": 1,
+   "chegou": 1593,
+   "fila": 0,
+   "publicado": 1593,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1410,
-   "fila": 3,
+   "chegou": 1407,
+   "fila": 0,
    "publicado": 1407,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1782,
-   "fila": 2,
+   "chegou": 1780,
+   "fila": 0,
    "publicado": 1780,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "History": {
-   "chegou": 2174,
-   "fila": 2,
+   "chegou": 2172,
+   "fila": 0,
    "publicado": 2172,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1285,
-   "fila": 3,
+   "chegou": 1282,
+   "fila": 0,
    "publicado": 1282,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3420,
-   "fila": 3,
+   "chegou": 3417,
+   "fila": 0,
    "publicado": 3417,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2273,
-   "fila": 3,
+   "chegou": 2270,
+   "fila": 0,
    "publicado": 2270,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1381,
-   "fila": 3,
+   "chegou": 1378,
+   "fila": 0,
    "publicado": 1378,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1524,
-   "fila": 3,
+   "chegou": 1521,
+   "fila": 0,
    "publicado": 1521,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1387,
-   "fila": 3,
+   "chegou": 1384,
+   "fila": 0,
    "publicado": 1384,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Computer Science": {
@@ -113,31 +113,57 @@
    "erro": ""
   },
   "Game": {
-   "chegou": 1586,
-   "fila": 3,
-   "publicado": 1583,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "chegou": 1584,
+   "fila": 0,
+   "publicado": 1584,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 6 reprovado(s) na ultima rodada",
-  "Portuguese: 4 reprovado(s) na ultima rodada",
+  "Mathematics: 7 reprovado(s) na ultima rodada",
+  "Portuguese: 3 reprovado(s) na ultima rodada",
   "English: 2 reprovado(s) na ultima rodada",
   "Chemistry: 3 reprovado(s) na ultima rodada",
-  "Physics: 3 reprovado(s) na ultima rodada",
+  "Physics: 2 reprovado(s) na ultima rodada",
   "History: 2 reprovado(s) na ultima rodada",
-  "Geography: 2 reprovado(s) na ultima rodada",
+  "Geography: 3 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
   "Philosophy: 3 reprovado(s) na ultima rodada",
-  "Sociology: 2 reprovado(s) na ultima rodada",
+  "Sociology: 3 reprovado(s) na ultima rodada",
   "Literature: 3 reprovado(s) na ultima rodada",
-  "General Knowledge: 4 reprovado(s) na ultima rodada",
+  "General Knowledge: 3 reprovado(s) na ultima rodada",
   "Computer Science: 3 reprovado(s) na ultima rodada",
-  "Game: 3 reprovado(s) na ultima rodada"
+  "Game: 2 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Exploration and Quest in Peer Mentoring: Equity And Access",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-DgDSPZHtuBnZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/game-exploration-quest-peer-mentoring-equity-and-access-299/"
+  },
+  {
+   "titulo": "Consonant cluster simplification in peer review reports: Evidence from Production and Reception",
+   "disciplina": "English",
+   "codigo": "Dragonfly-NDe957CnmpvL",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T04:27:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/consonant-cluster-simplification-in-peer-review-reports/"
+  },
   {
    "titulo": "Hungarian Assignment Work under Cost Degeneracy: Slack Scans, Augmenting Steps, and the Greedy Gap",
    "disciplina": "Computer Science",
@@ -267,32 +293,6 @@
    ],
    "publicado_em": "2026-12-27T02:13:12Z",
    "url": "https://andradepsa.github.io/fly/articles/pogson-magnitude-scale-five-steps-hundredfold-flux-census/"
-  },
-  {
-   "titulo": "Scoville Heat Units from Bell Pepper to Pure Capsaicin: Dilution, Chromatography and a Census of Pungency",
-   "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-otef4ZAoiti1",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:13:12Z",
-   "url": "https://andradepsa.github.io/fly/articles/scoville-heat-units-capsaicin-dilution-hplc-pungency-census/"
-  },
-  {
-   "titulo": "Cards on the bench: horticultural show judging, vegetables and standards",
-   "disciplina": "Sociology",
-   "codigo": "Dragonfly-9msVfS4or1Cw",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:07:37Z",
-   "url": "https://andradepsa.github.io/fly/articles/horticultural-show-bench-judging-vegetable-standards-sociology/"
   }
  ],
  "ok": false
