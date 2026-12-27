@@ -1,0 +1,37 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 108 | fly/.github/workflows/sinal-vida-auditores.yml | Auditor 20 | estado: usado, correcao lacunas 2026-12-27 10:57
+# Resumo: sinal de vida dos auditores fora do repo auditado
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA fly/.github/workflows/sinal-vida-auditores.yml#P01-job | parte job | linha 0021
+#   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
+#   erro que pega: caso ruim da lacuna, com prova, nunca silencio
+#   teste: caso bom passa e caso ruim barra na rodada testes-linha
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
+name: Sinal de vida dos Auditores
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+# INDICE-MARCA fly/.github/workflows/sinal-vida-auditores.yml#P01-job
+  sinal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ultima rodada do Auditor 1 a 35 com menos de 13 horas
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ultimo=$(gh run list -R andradepsa/dragonfly --workflow auditoria-top.yml -L 1 --json createdAt -q '.[0].createdAt')
+          echo "ultima rodada: $ultimo"
+          python3 - "$ultimo" <<'PY'
+          import sys, datetime
+          t=datetime.datetime.fromisoformat(sys.argv[1].replace("Z","+00:00"))
+          idade=(datetime.datetime.now(datetime.timezone.utc)-t).total_seconds()/3600
+          print(f"idade horas: {idade:.1f}")
+          raise SystemExit(0 if idade<13 else 1)
+          PY
