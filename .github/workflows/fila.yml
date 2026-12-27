@@ -15,7 +15,7 @@ name: fila-papers
 # Nao mexe no programa de publicacao nem para a producao.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "4,9,14,19,24,29,34,39,44,49,54,59 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
