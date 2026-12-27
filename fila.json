@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-27T22:53:57Z",
+ "generated_at": "2026-12-27T23:17:12Z",
  "disciplines": {
   "Mathematics": {
-   "chegou": 1221,
-   "fila": 3,
-   "publicado": 1218,
+   "chegou": 1227,
+   "fila": 7,
+   "publicado": 1220,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1772,
+   "chegou": 1774,
    "fila": 7,
-   "publicado": 1765,
+   "publicado": 1767,
    "erro": ""
   },
   "English": {
-   "chegou": 1598,
-   "fila": 5,
-   "publicado": 1593,
+   "chegou": 1596,
+   "fila": 2,
+   "publicado": 1594,
    "erro": ""
   },
   "Chemistry": {
@@ -32,8 +32,8 @@
    "erro": ""
   },
   "History": {
-   "chegou": 2173,
-   "fila": 1,
+   "chegou": 2176,
+   "fila": 4,
    "publicado": 2172,
    "erro": ""
   },
@@ -50,8 +50,8 @@
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2272,
-   "fila": 2,
+   "chegou": 2276,
+   "fila": 6,
    "publicado": 2270,
    "erro": ""
   },
@@ -87,8 +87,8 @@
   }
  },
  "totals": {
-  "chegou": 24323,
-  "fila": 68,
-  "publicado": 24255
+  "chegou": 24336,
+  "fila": 76,
+  "publicado": 24260
  }
 }
