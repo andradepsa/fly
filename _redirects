@@ -1,0 +1,6 @@
+# Dragonfly redirects (Cloudflare Pages / Netlify syntax; GitHub Pages ignores this file and uses 404.html)
+# Canonical home is https://andradepsa.github.io/fly/
+/r/* /resolver.html 200
+/urn/* /resolver.html 200
+/download /resolver.html 200
+/api/resolve/* /resolve-map.json 200

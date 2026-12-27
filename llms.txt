@@ -1,0 +1,45 @@
+# Dragonfly
+
+> Dragonfly is a science communication website with scientific articles of 10 to 15 pages across 14 disciplines, in English, each with a persistent Dragonfly code and open PDF and LaTeX. Editor: Paulo Sérgio de Andrade (ORCID 0009-0007-6299-2008). License: CC BY 4.0.
+
+Canonical home: https://andradepsa.github.io/fly/
+
+## Main pages
+- [Home](https://andradepsa.github.io/fly/): articles, search and disciplines
+- [Statistics](https://andradepsa.github.io/fly/stats.html)
+- [HD / storage](https://andradepsa.github.io/fly/hd.html)
+- [Submit](https://andradepsa.github.io/fly/submit.html)
+- [Submit without login](https://andradepsa.github.io/fly/sem-login.html)
+- [Orientation without login](https://andradepsa.github.io/fly/orientacao-sem-login.html)
+- [Identifier resolver](https://andradepsa.github.io/fly/resolver.html)
+- [Organization chart](https://andradepsa.github.io/fly/organograma.html)
+- [Diagnostic](https://andradepsa.github.io/fly/diagnostico.html)
+- [Start here](https://andradepsa.github.io/dragonfly/start-here.html)
+- [Sources](https://andradepsa.github.io/dragonfly/sources.html)
+- [Policies](https://andradepsa.github.io/dragonfly/policies.html)
+- [Sitemap](https://andradepsa.github.io/fly/sitemap.xml)
+- [Atom feed](https://andradepsa.github.io/dragonfly/feed.xml)
+
+## Disciplines
+- [Mathematics](https://andradepsa.github.io/dragonfly-mathematics/)
+- [Portuguese](https://andradepsa.github.io/dragonfly-portuguese/)
+- [English](https://andradepsa.github.io/dragonfly-english/)
+- [Chemistry](https://andradepsa.github.io/dragonfly-chemistry/)
+- [Physics](https://andradepsa.github.io/dragonfly-physics/)
+- [History](https://andradepsa.github.io/dragonfly-history/)
+- [Geography](https://andradepsa.github.io/dragonfly-geography/)
+- [Biology](https://andradepsa.github.io/dragonfly-biology/)
+- [Philosophy](https://andradepsa.github.io/dragonfly-philosophy/)
+- [Sociology](https://andradepsa.github.io/dragonfly-sociology/)
+- [Literature](https://andradepsa.github.io/dragonfly-literature/)
+- [General Knowledge](https://andradepsa.github.io/dragonfly-general-knowledge/)
+- [Computer Science](https://andradepsa.github.io/dragonfly-computer-science/)
+- [Game](https://andradepsa.github.io/dragonfly-game/)
+
+## Editor
+- [ORCID](https://orcid.org/0009-0007-6299-2008)
+- [Matemático 10](https://andradepsa.github.io/MATEMATICO10/)
+- [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458)
+
+## Citation
+Cite the Dragonfly code printed on each article, in the form Dragonfly-<12 characters>; it resolves at https://andradepsa.github.io/fly/resolver.html?code=Dragonfly-<code>
