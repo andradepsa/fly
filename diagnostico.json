@@ -1,180 +1,181 @@
 {
- "generated_at": "2026-12-27T19:11:59Z",
+ "generated_at": "2026-12-27T19:23:25Z",
  "totals": {
-  "chegou": 24246,
-  "fila": 98,
-  "publicado": 24148,
+  "chegou": 24225,
+  "fila": 74,
+  "publicado": 24151,
   "aprovado_ultima": 0,
-  "reprovado_ultima": 53
+  "reprovado_ultima": 90
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1230,
-   "fila": 14,
+   "chegou": 1216,
+   "fila": 0,
    "publicado": 1216,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "",
-   "motivos_reprovacao": {}
+   "reprovado_ultima": 11,
+   "erro": ""
   },
   "Portuguese": {
-   "chegou": 1763,
-   "fila": 11,
-   "publicado": 1752,
+   "chegou": 1756,
+   "fila": 1,
+   "publicado": 1755,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "",
-   "motivos_reprovacao": {}
+   "reprovado_ultima": 7,
+   "erro": ""
   },
   "English": {
-   "chegou": 1591,
-   "fila": 9,
+   "chegou": 1588,
+   "fila": 6,
    "publicado": 1582,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "",
-   "motivos_reprovacao": {}
+   "reprovado_ultima": 7,
+   "erro": ""
   },
   "Chemistry": {
-   "chegou": 1404,
-   "fila": 5,
+   "chegou": 1407,
+   "fila": 8,
    "publicado": 1399,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 5,
-    "referencias fora do tema": 2
-   }
+   "reprovado_ultima": 3,
+   "erro": ""
   },
   "Physics": {
-   "chegou": 1784,
-   "fila": 8,
+   "chegou": 1778,
+   "fila": 2,
    "publicado": 1776,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "",
-   "motivos_reprovacao": {}
+   "reprovado_ultima": 10,
+   "erro": ""
   },
   "History": {
-   "chegou": 2168,
-   "fila": 2,
+   "chegou": 2166,
+   "fila": 0,
    "publicado": 2166,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
-   "erro": "",
-   "motivos_reprovacao": {
-    "ja publicado duplicado": 2,
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 1
-   }
+   "reprovado_ultima": 6,
+   "erro": ""
   },
   "Geography": {
-   "chegou": 1282,
-   "fila": 6,
+   "chegou": 1280,
+   "fila": 4,
    "publicado": 1276,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 6
-   }
+   "reprovado_ultima": 8,
+   "erro": ""
   },
   "Biology": {
-   "chegou": 3408,
-   "fila": 3,
+   "chegou": 3410,
+   "fila": 5,
    "publicado": 3405,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 5,
-    "tema similar/repetido": 3
-   }
+   "reprovado_ultima": 4,
+   "erro": ""
   },
   "Philosophy": {
-   "chegou": 2274,
-   "fila": 10,
+   "chegou": 2280,
+   "fila": 16,
    "publicado": 2264,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 2
-   }
+   "erro": ""
   },
   "Sociology": {
-   "chegou": 1376,
-   "fila": 6,
+   "chegou": 1382,
+   "fila": 12,
    "publicado": 1370,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 6,
-    "tema similar/repetido": 6
-   }
+   "erro": ""
   },
   "Literature": {
-   "chegou": 1522,
-   "fila": 5,
+   "chegou": 1518,
+   "fila": 1,
    "publicado": 1517,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 7,
-    "PDF must be 10-15 pages": 1,
-    "tema similar/repetido": 1
-   }
+   "reprovado_ultima": 9,
+   "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1389,
-   "fila": 12,
+   "chegou": 1395,
+   "fila": 18,
    "publicado": 1377,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
-   "erro": "",
-   "motivos_reprovacao": {}
+   "erro": ""
   },
   "Computer Science": {
-   "chegou": 1478,
-   "fila": 4,
+   "chegou": 1475,
+   "fila": 1,
    "publicado": 1474,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 8,
-    "tema similar/repetido": 1
-   }
+   "erro": ""
   },
   "Game": {
-   "chegou": 1577,
-   "fila": 3,
+   "chegou": 1574,
+   "fila": 0,
    "publicado": 1574,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 4,
-    "referencias fora do tema": 5
-   }
+   "reprovado_ultima": 9,
+   "erro": ""
   }
  },
  "alerts": [
-  "Chemistry: 5 reprovado(s) na ultima rodada",
-  "History: 5 reprovado(s) na ultima rodada",
-  "Geography: 6 reprovado(s) na ultima rodada",
-  "Biology: 5 reprovado(s) na ultima rodada",
+  "Mathematics: 11 reprovado(s) na ultima rodada",
+  "Portuguese: 7 reprovado(s) na ultima rodada",
+  "English: 7 reprovado(s) na ultima rodada",
+  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "Physics: 10 reprovado(s) na ultima rodada",
+  "History: 6 reprovado(s) na ultima rodada",
+  "Geography: 8 reprovado(s) na ultima rodada",
+  "Biology: 4 reprovado(s) na ultima rodada",
   "Philosophy: 2 reprovado(s) na ultima rodada",
   "Sociology: 6 reprovado(s) na ultima rodada",
-  "Literature: 8 reprovado(s) na ultima rodada",
+  "Literature: 9 reprovado(s) na ultima rodada",
   "Computer Science: 8 reprovado(s) na ultima rodada",
-  "Game: 8 reprovado(s) na ultima rodada"
+  "Game: 9 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Grade the Journey: Draft Histories as Evidence in Writing Assessment",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-GlRp4lINVP46",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:44:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/draft-history-revision-grading/"
+  },
+  {
+   "titulo": "Fixing Is Not Revising: Teaching the Drafting and Revision Distinction",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-CACzRjNSrCKT",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:03:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/drafting-revision-distinction-student-writers/"
+  },
+  {
+   "titulo": "Driving Licence Points Notifications in Portuguese: Infractions, Defence Deadlines and Suspension Risk",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-6fD1xhYB7fTr",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:50:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/driving-licence-points-cnh-notification-portuguese/"
+  },
   {
    "titulo": "Electrochemistry and Geometry in Science Fairs: Future Directions",
    "disciplina": "Chemistry",
@@ -291,54 +292,7 @@
    ],
    "publicado_em": "2026-12-24T21:00:00Z",
    "url": "https://andradepsa.github.io/fly/articles/invasive-pine-spread-across-patagonian-steppe/"
-  },
-  {
-   "titulo": "Mesh Routing Protocol Overhead in Disaster Response Ad Hoc Networks",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-uilX5KmrFUsX",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mesh-routing-protocol-overhead-in-disaster-response-ad-hoc-networks/"
-  },
-  {
-   "titulo": "URAT1 renal urate reabsorption and gout susceptibility",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-i3LG9Q8AfNXJ",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T23:30:38Z",
-   "url": "https://andradepsa.github.io/fly/articles/urat1-slc22a12-renal-urate-reabsorption-gout/"
-  },
-  {
-   "titulo": "Uniparental disomy and imprinting disorders from both chromosomes of one parent",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-rjfmSHxu3tsz",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T21:30:07Z",
-   "url": "https://andradepsa.github.io/fly/articles/uniparental-disomy-imprinting-disorders-chromosome-inheritance/"
   }
  ],
- "ok": false,
- "ok_maquina": true,
- "motivos_reprovacao": {
-  "tema similar/repetido": 23,
-  "referencias fora do tema": 43,
-  "ja publicado duplicado": 2,
-  "PDF must be 10-15 pages": 1
- },
- "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+ "ok": false
 }
