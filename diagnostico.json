@@ -1,185 +1,188 @@
 {
- "generated_at": "2026-12-27T20:58:15Z",
+ "generated_at": "2026-12-27T21:20:38Z",
  "totals": {
-  "chegou": 24273,
-  "fila": 62,
-  "publicado": 24211,
-  "aprovado_ultima": 13,
-  "reprovado_ultima": 81
+  "chegou": 24274,
+  "fila": 44,
+  "publicado": 24230,
+  "aprovado_ultima": 1,
+  "reprovado_ultima": 8
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1218,
-   "fila": 0,
+   "chegou": 1222,
+   "fila": 4,
    "publicado": 1218,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1779,
-   "fila": 20,
-   "publicado": 1759,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 7,
+   "chegou": 1769,
+   "fila": 7,
+   "publicado": 1762,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "English": {
-   "chegou": 1590,
-   "fila": 0,
+   "chegou": 1592,
+   "fila": 2,
    "publicado": 1590,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1405,
-   "fila": 1,
-   "publicado": 1404,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 11,
+   "chegou": 1408,
+   "fila": 3,
+   "publicado": 1405,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1776,
-   "fila": 0,
-   "publicado": 1776,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 23,
+   "chegou": 1781,
+   "fila": 2,
+   "publicado": 1779,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "History": {
-   "chegou": 2178,
-   "fila": 9,
-   "publicado": 2169,
+   "chegou": 2173,
+   "fila": 2,
+   "publicado": 2171,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1280,
-   "fila": 0,
-   "publicado": 1280,
+   "chegou": 1284,
+   "fila": 3,
+   "publicado": 1281,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Biology": {
+   "chegou": 3419,
+   "fila": 3,
+   "publicado": 3416,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Philosophy": {
+   "chegou": 2272,
+   "fila": 3,
+   "publicado": 2269,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Sociology": {
+   "chegou": 1378,
+   "fila": 3,
+   "publicado": 1375,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Literature": {
+   "chegou": 1523,
+   "fila": 3,
+   "publicado": 1520,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "General Knowledge": {
+   "chegou": 1384,
+   "fila": 3,
+   "publicado": 1381,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": ""
+  },
+  "Computer Science": {
+   "chegou": 1485,
+   "fila": 3,
+   "publicado": 1482,
    "aprovado_ultima": 1,
    "reprovado_ultima": 1,
    "erro": ""
   },
-  "Biology": {
-   "chegou": 3414,
-   "fila": 0,
-   "publicado": 3414,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 4,
-   "erro": ""
-  },
-  "Philosophy": {
-   "chegou": 2271,
-   "fila": 3,
-   "publicado": 2268,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": ""
-  },
-  "Sociology": {
-   "chegou": 1384,
-   "fila": 11,
-   "publicado": 1373,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": ""
-  },
-  "Literature": {
-   "chegou": 1520,
-   "fila": 0,
-   "publicado": 1520,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 14,
-   "erro": ""
-  },
-  "General Knowledge": {
-   "chegou": 1382,
-   "fila": 1,
-   "publicado": 1381,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
-   "erro": ""
-  },
-  "Computer Science": {
-   "chegou": 1484,
-   "fila": 3,
-   "publicado": 1481,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 3,
-   "erro": ""
-  },
   "Game": {
-   "chegou": 1592,
-   "fila": 14,
-   "publicado": 1578,
+   "chegou": 1584,
+   "fila": 3,
+   "publicado": 1581,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 3 reprovado(s) na ultima rodada",
-  "Portuguese: 7 reprovado(s) na ultima rodada",
-  "English: 1 reprovado(s) na ultima rodada",
-  "Chemistry: 11 reprovado(s) na ultima rodada",
-  "Physics: 23 reprovado(s) na ultima rodada",
-  "History: 2 reprovado(s) na ultima rodada",
-  "Geography: 1 reprovado(s) na ultima rodada",
-  "Biology: 4 reprovado(s) na ultima rodada",
-  "Philosophy: 2 reprovado(s) na ultima rodada",
-  "Sociology: 2 reprovado(s) na ultima rodada",
-  "Literature: 14 reprovado(s) na ultima rodada",
-  "General Knowledge: 8 reprovado(s) na ultima rodada",
-  "Computer Science: 3 reprovado(s) na ultima rodada"
+  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 4 reprovado(s) na ultima rodada",
+  "Computer Science: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Belousov-Zhabotinsky ferroin oscillation period under bromide control: a kinetic ledger",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-InkMscxlRE54",
+   "titulo": "Convex Hull Trick Maintenance for Dynamic Programming in Inventory Replenishment",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-ArZbV8M83ZVj",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T02:08:23Z",
-   "url": "https://andradepsa.github.io/fly/articles/belousov-zhabotinsky-ferroin-oscillation-period-bromide-control-ledger/"
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/convex-hull-trick-maintenance-for-dynamic-programming-in-inventory-replenishment/"
   },
   {
-   "titulo": "Citrate gold nanoparticle size in the Turkevich synthesis: nucleation, plasmon response, and a particle ledger",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-NsPhsn5a1eFh",
+   "titulo": "Tick rate as an error budget: snapshot interpolation, opponent age and bandwidth",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-udS9SH80TgMw",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T02:08:23Z",
-   "url": "https://andradepsa.github.io/fly/articles/citrate-gold-nanoparticle-turkevich-nucleation-size-plasmon-ledger/"
+   "publicado_em": "2026-12-27T02:07:48Z",
+   "url": "https://andradepsa.github.io/fly/articles/server-tick-rate-snapshot-interpolation-buffer-opponent-age-design/"
   },
   {
-   "titulo": "Luminol chemiluminescence under alkaline peroxide conditions: iron catalysis, photon yield, and a reaction ledger",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-9Mcp1ddrbVFn",
+   "titulo": "Utility scoring without surprises: consideration curves, compensation and vetoes",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-1YvrzzsYIfe5",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T02:08:23Z",
-   "url": "https://andradepsa.github.io/fly/articles/luminol-chemiluminescence-alkaline-peroxide-iron-catalysis-photon-yield-ledger/"
+   "publicado_em": "2026-12-27T02:07:48Z",
+   "url": "https://andradepsa.github.io/fly/articles/utility-ai-consideration-curves-compensation-veto-scoring-design/"
   },
   {
-   "titulo": "Botryllus schlosseri allorecognition, blastogenesis, stem cell competition and whole body regeneration",
+   "titulo": "Spin Hall source metals: angle, conductivity and power ledgers across thickness and diffusion length",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-W8e9ZgInGJlK",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:07:44Z",
+   "url": "https://andradepsa.github.io/fly/articles/spin-hall-angle-conductivity-power-ledger-source-metals-thickness/"
+  },
+  {
+   "titulo": "Halobacterium salinarum bacteriorhodopsin, salt in proteome, phototaxis and life in saturated brine",
    "disciplina": "Biology",
-   "codigo": "Dragonfly-O9fAvNluD0eA",
+   "codigo": "Dragonfly-EoGeGmR8k7zD",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -187,25 +190,90 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-27T02:07:36Z",
-   "url": "https://andradepsa.github.io/fly/articles/botryllus-schlosseri-allorecognition-blastogenesis-stem-cell-competition-regeneration/"
+   "url": "https://andradepsa.github.io/fly/articles/halobacterium-salinarum-bacteriorhodopsin-salt-in-proteome-phototaxis-brine/"
   },
   {
-   "titulo": "Why mountains attract lightning: flash density, orographic lifting and settlement exposure",
-   "disciplina": "Geography",
-   "codigo": "Dragonfly-xNvMrwMXiJ9r",
+   "titulo": "Waiting for the ring to fall: racing pigeon lofts, clocking and return",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-sgdGFGD3IJi6",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T01:39:56Z",
-   "url": "https://andradepsa.github.io/fly/articles/lightning-flash-density-elevation-orographic-lifting-settlement-exposure-geography/"
+   "publicado_em": "2026-12-27T02:04:47Z",
+   "url": "https://andradepsa.github.io/fly/articles/racing-pigeon-loft-clocking-ring-return-waiting-sociology/"
   },
   {
-   "titulo": "Databases and Mining in Blended Courses: Comparison And Synthesis",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-ENPsIau1jX1E",
+   "titulo": "Clay, colophons and conquest: the library of Ashurbanipal at Nineveh and the making of an imperial archive",
+   "disciplina": "History",
+   "codigo": "Dragonfly-yl0JXJSF62ap",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:04:38Z",
+   "url": "https://andradepsa.github.io/fly/articles/ashurbanipal-nineveh-clay-tablet-library-colophons-scribes/"
+  },
+  {
+   "titulo": "A grid against silence: Ventris, Linear B and the decipherment of Mycenaean Greek in 1952",
+   "disciplina": "History",
+   "codigo": "Dragonfly-JKsoJfr9zd9z",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T02:02:44Z",
+   "url": "https://andradepsa.github.io/fly/articles/ventris-linear-b-grid-decipherment-knossos-pylos-1952/"
+  },
+  {
+   "titulo": "Tomar café, banho, decisão e susto: one verb in Brazilian Portuguese",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-q0t0Obtq6lf7",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T01:56:29Z",
+   "url": "https://andradepsa.github.io/fly/articles/tomar-cafe-banho-decisao-susto-light-verb-reception-brazilian-portuguese/"
+  },
+  {
+   "titulo": "Lane-Emden polytrope census: surface radius, mass constant and central concentration by index",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-0LBMAmqpkHZx",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T01:54:04Z",
+   "url": "https://andradepsa.github.io/fly/articles/lane-emden-polytrope-census-index-radius-mass-concentration/"
+  },
+  {
+   "titulo": "Semi-empirical mass formula census: binding peak, valley of stability and fission budget",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-dWAGMVz6Ue7q",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-27T01:54:04Z",
+   "url": "https://andradepsa.github.io/fly/articles/semi-empirical-mass-formula-binding-peak-valley-stability-census/"
+  },
+  {
+   "titulo": "Progression and Quest in Blended Courses: Assessment And Feedback",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-9KHcGSUGWDWi",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -213,85 +281,7 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-25T03:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/computer-science-databases-mining-blended-courses-comparison-and-synthesis-496/"
-  },
-  {
-   "titulo": "Pen Pal Letter Exchanges and Audience Awareness in School Partnerships",
-   "disciplina": "English",
-   "codigo": "Dragonfly-Fmh4pXJKpsmk",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/pen-pal-letter-exchanges-and-audience-awareness-in-school-partnerships/"
-  },
-  {
-   "titulo": "Trunk Based Development Adoption in Regulated Medical Device Software Teams",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-MmfE38Ty4foH",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/trunk-based-development-adoption-in-regulated-medical-device-software-teams/"
-  },
-  {
-   "titulo": "Utricularia gibba: Suction traps and an unusually compact genome",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-z98PnMh8umdE",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T22:42:07Z",
-   "url": "https://andradepsa.github.io/fly/articles/utricularia-gibba-bladder-traps/"
-  },
-  {
-   "titulo": "Vacant property taxes and speculation in housing-shortage cities",
-   "disciplina": "Philosophy",
-   "codigo": "Dragonfly-LYv69Up2SW2e",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T18:36:31Z",
-   "url": "https://andradepsa.github.io/fly/articles/vacant-property-taxes-housing-speculation/"
-  },
-  {
-   "titulo": "Turing Machines, Computability and the Halting Problem",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-9Sze0iys5BeT",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/turing-machines-computability-halting/"
-  },
-  {
-   "titulo": "Pixel counting the Mandelbrot set: escape-time bias, exact components and boundary box dimension",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-oMD2XVTUvG5e",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:10:10Z",
-   "url": "https://andradepsa.github.io/fly/articles/mandelbrot-set-pixel-counting-area-escape-time-boundary-box-dimension-census/"
+   "url": "https://andradepsa.github.io/fly/articles/game-progression-quest-blended-courses-assessment-and-feedback-286/"
   }
  ],
  "ok": false
