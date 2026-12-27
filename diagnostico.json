@@ -1,48 +1,48 @@
 {
- "generated_at": "2026-12-27T18:25:08Z",
+ "generated_at": "2026-12-27T18:25:49Z",
  "totals": {
-  "chegou": 24215,
-  "fila": 71,
+  "chegou": 24234,
+  "fila": 90,
   "publicado": 24144,
   "aprovado_ultima": 1,
-  "reprovado_ultima": 90
+  "reprovado_ultima": 72
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1226,
-   "fila": 10,
+   "chegou": 1227,
+   "fila": 11,
    "publicado": 1216,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1760,
-   "fila": 9,
+   "chegou": 1762,
+   "fila": 11,
    "publicado": 1751,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "English": {
-   "chegou": 1584,
-   "fila": 2,
+   "chegou": 1585,
+   "fila": 3,
    "publicado": 1582,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1401,
-   "fila": 4,
+   "chegou": 1402,
+   "fila": 5,
    "publicado": 1397,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": ""
+   "reprovado_ultima": 0,
+   "erro": "relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
   },
   "Physics": {
-   "chegou": 1781,
-   "fila": 6,
+   "chegou": 1782,
+   "fila": 7,
    "publicado": 1775,
    "aprovado_ultima": 0,
    "reprovado_ultima": 1,
@@ -57,64 +57,64 @@
    "erro": ""
   },
   "Geography": {
-   "chegou": 1281,
-   "fila": 5,
+   "chegou": 1282,
+   "fila": 6,
    "publicado": 1276,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3408,
-   "fila": 3,
+   "chegou": 3410,
+   "fila": 5,
    "publicado": 3405,
    "aprovado_ultima": 0,
    "reprovado_ultima": 11,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2271,
-   "fila": 7,
+   "chegou": 2273,
+   "fila": 9,
    "publicado": 2264,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1378,
-   "fila": 8,
+   "chegou": 1380,
+   "fila": 10,
    "publicado": 1370,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 12,
-   "erro": ""
+   "reprovado_ultima": 0,
+   "erro": "relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
   },
   "Literature": {
-   "chegou": 1520,
-   "fila": 3,
+   "chegou": 1521,
+   "fila": 4,
    "publicado": 1517,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1381,
-   "fila": 4,
+   "chegou": 1383,
+   "fila": 6,
    "publicado": 1377,
    "aprovado_ultima": 0,
    "reprovado_ultima": 10,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1476,
-   "fila": 2,
+   "chegou": 1478,
+   "fila": 4,
    "publicado": 1474,
    "aprovado_ultima": 1,
    "reprovado_ultima": 11,
    "erro": ""
   },
   "Game": {
-   "chegou": 1578,
-   "fila": 4,
+   "chegou": 1579,
+   "fila": 5,
    "publicado": 1574,
    "aprovado_ultima": 0,
    "reprovado_ultima": 11,
@@ -124,13 +124,12 @@
  "alerts": [
   "Mathematics: 2 reprovado(s) na ultima rodada",
   "English: 9 reprovado(s) na ultima rodada",
-  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "Chemistry: relatorio nao lido: HTTP Error 503: Backend.max_conn reached",
   "Physics: 1 reprovado(s) na ultima rodada",
   "History: 6 reprovado(s) na ultima rodada",
   "Geography: 8 reprovado(s) na ultima rodada",
   "Biology: 11 reprovado(s) na ultima rodada",
-  "Philosophy: 3 reprovado(s) na ultima rodada",
-  "Sociology: 12 reprovado(s) na ultima rodada",
+  "Sociology: relatorio nao lido: HTTP Error 503: Backend.max_conn reached",
   "Literature: 3 reprovado(s) na ultima rodada",
   "General Knowledge: 10 reprovado(s) na ultima rodada",
   "Computer Science: 11 reprovado(s) na ultima rodada",
