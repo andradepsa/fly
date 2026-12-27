@@ -43,8 +43,11 @@
 </table></div>
 <p><a href="./">Dragonfly</a> · <a href="stats.html">Estatísticas</a> · <a href="https://github.com/andradepsa/dragonfly/blob/main/volumes.json">volumes.json</a> · <a href="https://github.com/andradepsa/dragonfly/blob/main/program/hd_tabelinha.py">program/hd_tabelinha.py</a></p>
 <p>Correção 2026-12-27 10:02 America/Sao_Paulo, andradepsageral2@gmail.com: numeros velhos de reserva tirados, tamanhos automaticos ao vivo ao abrir, menu completo e rodape intactos.</p>
+<script>/* Relogio unico pasta central program/relogio.py: fonte Cloudflare, reserva relogio navegador */
+var __relOffset=0;var __relPronto=fetch("https://www.cloudflare.com/cdn-cgi/trace",{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/^ts=([0-9.]+)/m);if(m)__relOffset=parseFloat(m[1])*1000-Date.now()}).catch(function(){});
+function agoraRelogio(){return Date.now()+__relOffset}function dataRelogio(){return new Date(agoraRelogio())}</script>
 <script>
-(async()=>{const el=document.getElementById('medicao');
+(async()=>{await __relPronto;const el=document.getElementById('medicao');
 try{let repos={},page=1;
 while(page<=3){const r=await fetch('https://api.github.com/users/andradepsa/repos?per_page=100&page='+page);if(!r.ok)throw new Error('GitHub API '+r.status);
 const list=await r.json();list.forEach(x=>repos[x.name]=x.size*1024);if(list.length<100)break;page++;}
@@ -56,7 +59,7 @@ tr.children[6].textContent=pct>=100?'ESTOURADO':pct>=95?'CRIAR PRÓXIMA':pct>=80
 const t=document.getElementById('total-row');
 if(t&&n){t.children[2].innerHTML='<strong>'+(total/1e6).toFixed(1)+' MB</strong>';t.children[4].innerHTML='<strong>'+(total/1e7/n).toFixed(2)+'%</strong>';}
 document.querySelectorAll('[data-size]').forEach(sp=>{const b=repos[sp.dataset.size];sp.textContent=b==null?'(ainda não criada)':'('+(b/1e6).toFixed(1)+' MB)';});
-const quando=new Date().toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',dateStyle:'short',timeStyle:'medium'});
+const quando=dataRelogio().toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',dateStyle:'short',timeStyle:'medium'});
 el.innerHTML='Tamanhos medidos ao vivo em <strong>'+quando+' America/Sao_Paulo</strong>, direto na API pública do GitHub ao abrir a página. Limite por pasta/volume: <strong>1 GB</strong>. Pastas novas (-4, -5…) entram sozinhas pelo padrão de nome.';
-}catch(e){el.textContent='Não consegui medir ao vivo agora ('+e.message+') em '+new Date().toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'})+' America/Sao_Paulo. Os números abaixo são a última foto guardada, sem data de medição, e NÃO valem como estado atual: idade máxima para valer é 2 horas da medição ao vivo. Recarregue a página para tentar de novo.';}})();
+}catch(e){el.textContent='Não consegui medir ao vivo agora ('+e.message+') em '+dataRelogio().toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'})+' America/Sao_Paulo. Os números abaixo são a última foto guardada, sem data de medição, e NÃO valem como estado atual: idade máxima para valer é 2 horas da medição ao vivo. Recarregue a página para tentar de novo.';}})();
 </script></main><footer style="text-align:center"><strong style="color:var(--gold)">🪰 Dragonfly</strong> · Paulo Sérgio de Andrade<br><span style="font-size:.92em">ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> · <a href="https://andradepsa.github.io/MATEMATICO10/">Matemático 10</a> · <a href="https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458">Currículo Lattes</a></span></footer></body></html>
