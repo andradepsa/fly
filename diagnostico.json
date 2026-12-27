@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-27T22:33:53Z",
+ "generated_at": "2026-12-27T22:42:02Z",
  "totals": {
-  "chegou": 24253,
-  "fila": 0,
-  "publicado": 24253,
+  "chegou": 24262,
+  "fila": 8,
+  "publicado": 24254,
   "aprovado_ultima": 1,
-  "reprovado_ultima": 42
+  "reprovado_ultima": 38
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1218,
-   "fila": 0,
+   "chegou": 1221,
+   "fila": 3,
    "publicado": 1218,
    "aprovado_ultima": 0,
    "reprovado_ultima": 7,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1763,
-   "fila": 0,
-   "publicado": 1763,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "chegou": 1765,
+   "fila": 1,
+   "publicado": 1764,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "English": {
-   "chegou": 1593,
-   "fila": 0,
+   "chegou": 1594,
+   "fila": 1,
    "publicado": 1593,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
@@ -45,7 +45,7 @@
    "fila": 0,
    "publicado": 1780,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "History": {
@@ -61,7 +61,7 @@
    "fila": 0,
    "publicado": 1282,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Biology": {
@@ -85,7 +85,7 @@
    "fila": 0,
    "publicado": 1378,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Literature": {
@@ -97,11 +97,11 @@
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1384,
-   "fila": 0,
+   "chegou": 1386,
+   "fila": 2,
    "publicado": 1384,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Computer Science": {
@@ -109,35 +109,48 @@
    "fila": 0,
    "publicado": 1484,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Game": {
-   "chegou": 1584,
-   "fila": 0,
+   "chegou": 1585,
+   "fila": 1,
    "publicado": 1584,
-   "aprovado_ultima": 1,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   }
  },
  "alerts": [
   "Mathematics: 7 reprovado(s) na ultima rodada",
-  "Portuguese: 3 reprovado(s) na ultima rodada",
+  "Portuguese: 2 reprovado(s) na ultima rodada",
   "English: 2 reprovado(s) na ultima rodada",
   "Chemistry: 3 reprovado(s) na ultima rodada",
-  "Physics: 2 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
   "History: 2 reprovado(s) na ultima rodada",
-  "Geography: 3 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
   "Philosophy: 3 reprovado(s) na ultima rodada",
-  "Sociology: 3 reprovado(s) na ultima rodada",
+  "Sociology: 2 reprovado(s) na ultima rodada",
   "Literature: 3 reprovado(s) na ultima rodada",
-  "General Knowledge: 3 reprovado(s) na ultima rodada",
-  "Computer Science: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 2 reprovado(s) na ultima rodada",
+  "Computer Science: 2 reprovado(s) na ultima rodada",
   "Game: 2 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "He Did What? Echo Questions and Surprised Repetition",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-ymQLuuhTSksk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/echo-question-intonation-surprise-repetition/"
+  },
   {
    "titulo": "Exploration and Quest in Peer Mentoring: Equity And Access",
    "disciplina": "Game",
@@ -280,19 +293,6 @@
    ],
    "publicado_em": "2026-12-27T02:14:00Z",
    "url": "https://andradepsa.github.io/fly/articles/intertidal-tidepool-evaporation-salinity-thermal-refugia-shore-game-design/"
-  },
-  {
-   "titulo": "Five Magnitudes, One Hundred Times the Light: A Census of the Pogson Magnitude Scale from the Sun to the Deepest Telescopes",
-   "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-heOAYARuUPB4",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:13:12Z",
-   "url": "https://andradepsa.github.io/fly/articles/pogson-magnitude-scale-five-steps-hundredfold-flux-census/"
   }
  ],
  "ok": false
