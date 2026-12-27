@@ -1,295 +1,286 @@
 {
- "generated_at": "2026-12-27T02:33:20Z",
+ "generated_at": "2026-12-27T09:25:49Z",
  "totals": {
-  "chegou": 23787,
-  "fila": 59,
-  "publicado": 23728,
-  "aprovado_ultima": 18,
-  "reprovado_ultima": 27
+  "chegou": 23998,
+  "fila": 37,
+  "publicado": 23961,
+  "aprovado_ultima": 1,
+  "reprovado_ultima": 4
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1208,
-   "fila": 5,
-   "publicado": 1203,
+   "chegou": 1216,
+   "fila": 4,
+   "publicado": 1212,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
-   "erro": "relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
+   "erro": ""
   },
   "Portuguese": {
-   "chegou": 1710,
-   "fila": 8,
-   "publicado": 1702,
-   "aprovado_ultima": 0,
+   "chegou": 1721,
+   "fila": 3,
+   "publicado": 1718,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "English": {
-   "chegou": 1540,
-   "fila": 3,
-   "publicado": 1537,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 2,
+   "chegou": 1564,
+   "fila": 2,
+   "publicado": 1562,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1371,
+   "chegou": 1388,
    "fila": 3,
-   "publicado": 1368,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 3,
+   "publicado": 1385,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1753,
-   "fila": 1,
-   "publicado": 1752,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 5,
+   "chegou": 1769,
+   "fila": 2,
+   "publicado": 1767,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "History": {
-   "chegou": 2134,
-   "fila": 3,
-   "publicado": 2131,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 2,
+   "chegou": 2150,
+   "fila": 2,
+   "publicado": 2148,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1255,
+   "chegou": 1272,
    "fila": 3,
-   "publicado": 1252,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 3,
+   "publicado": 1269,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3361,
-   "fila": 2,
-   "publicado": 3359,
+   "chegou": 3386,
+   "fila": 3,
+   "publicado": 3383,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
-   "erro": "relatorio nao lido: HTTP Error 503: Backend.max_conn reached"
+   "erro": ""
   },
   "Philosophy": {
-   "chegou": 2238,
-   "fila": 8,
-   "publicado": 2230,
-   "aprovado_ultima": 1,
+   "chegou": 2252,
+   "fila": 0,
+   "publicado": 2252,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1354,
-   "fila": 8,
-   "publicado": 1346,
+   "chegou": 1365,
+   "fila": 3,
+   "publicado": 1362,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1505,
-   "fila": 7,
-   "publicado": 1498,
+   "chegou": 1507,
+   "fila": 3,
+   "publicado": 1504,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1358,
-   "fila": 7,
-   "publicado": 1351,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 1,
+   "chegou": 1371,
+   "fila": 3,
+   "publicado": 1368,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1447,
-   "fila": 0,
-   "publicado": 1447,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 6,
+   "chegou": 1467,
+   "fila": 3,
+   "publicado": 1464,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Game": {
-   "chegou": 1553,
-   "fila": 1,
-   "publicado": 1552,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 2,
+   "chegou": 1570,
+   "fila": 3,
+   "publicado": 1567,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: relatorio nao lido: HTTP Error 503: Backend.max_conn reached",
-  "English: 2 reprovado(s) na ultima rodada",
-  "Chemistry: 3 reprovado(s) na ultima rodada",
-  "Physics: 5 reprovado(s) na ultima rodada",
-  "History: 2 reprovado(s) na ultima rodada",
-  "Geography: 3 reprovado(s) na ultima rodada",
-  "Biology: relatorio nao lido: HTTP Error 503: Backend.max_conn reached",
   "Philosophy: 3 reprovado(s) na ultima rodada",
-  "General Knowledge: 1 reprovado(s) na ultima rodada",
-  "Computer Science: 6 reprovado(s) na ultima rodada",
-  "Game: 2 reprovado(s) na ultima rodada"
+  "Sociology: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "The Consultation Arrived, the Referral Did Not: Auditing Video Telemedicine Denominators in a Remote Village",
-   "disciplina": "General Knowledge",
-   "codigo": "Dragonfly-Y99HeUSnO4VF",
+   "titulo": "Departed Without Saying Died: Euphemism and Family Voice in Portuguese Obituary Notices",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-Y4ss9H1fxrgr",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T02:15:18Z",
-   "url": "https://andradepsa.github.io/fly/articles/telemedicine-video-village-referral-completion-connection-drop-audit/"
+   "publicado_em": "2026-12-21T11:42:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/departed-without-saying-died-obituary-notices-portuguese/"
   },
   {
-   "titulo": "A Warning That Fades in Metres: Auditing Volatile Priming Between Neighbouring Trees",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-phQ5lTekO9C5",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:14:28Z",
-   "url": "https://andradepsa.github.io/fly/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/"
-  },
-  {
-   "titulo": "Allotetraploid Subgenome Asymmetry and Homeolog Retention in Xenopus laevis",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-KkB11ysEM8Lv",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T23:19:05Z",
-   "url": "https://andradepsa.github.io/fly/articles/xenopus-laevis-allotetraploid-subgenome-asymmetry-homeolog-retention-genome-evolution/"
-  },
-  {
-   "titulo": "Neutron interferometry phase sensitivity: enclosed area, wavelength and gravitational tilt",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-jaO4TYLBElcj",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T23:18:43Z",
-   "url": "https://andradepsa.github.io/fly/articles/neutron-interferometry-phase-sensitivity-enclosed-area-wavelength-gravitational-tilt/"
-  },
-  {
-   "titulo": "One inserted byte, two storage bills: content-defined chunking, boundary shift and fixed block deduplication",
-   "disciplina": "Computer Science",
-   "codigo": "Dragonfly-L10qWJlCOZA4",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T23:17:16Z",
-   "url": "https://andradepsa.github.io/fly/articles/content-defined-chunking-boundary-shift-fixed-block-deduplication-storage/"
-  },
-  {
-   "titulo": "Solar sail radiation pressure: reflectivity, areal density and characteristic acceleration",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-FgIHZF6bUDVC",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T23:01:28Z",
-   "url": "https://andradepsa.github.io/fly/articles/solar-sail-radiation-pressure-reflectivity-areal-density-characteristic-acceleration/"
-  },
-  {
-   "titulo": "Rich but Refusing: Greedy Note Dispensing, Stranded Remainders and False Refusals",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-fjywF405B8Xz",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:16:04Z",
-   "url": "https://andradepsa.github.io/fly/articles/atm-note-denomination-exact-change-greedy-failure-audit-game/"
-  },
-  {
-   "titulo": "The Ninety-Five Percent Can: Energy Boundary and Yield Chain Audit for Aluminium Recycling",
+   "titulo": "Redox potential in paint coating: environmental fate",
    "disciplina": "Chemistry",
-   "codigo": "Dragonfly-t5qBBstHW495",
+   "codigo": "Dragonfly-8AuzWqozl7I9",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-27T02:14:39Z",
-   "url": "https://andradepsa.github.io/fly/articles/aluminium-can-ninety-five-percent-energy-boundary-yield-chain-audit-chemistry/"
+   "publicado_em": "2026-12-24T20:54:20Z",
+   "url": "https://andradepsa.github.io/fly/articles/redox-potential-paint-coating-environmental-fate/"
   },
   {
-   "titulo": "Copper Wire Beyond Conductivity: Equal Resistance Mass, Ductility and Joint Heat Audit",
-   "disciplina": "Chemistry",
-   "codigo": "Dragonfly-ywYQzDpD5Z75",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:07:39Z",
-   "url": "https://andradepsa.github.io/fly/articles/copper-wire-conductivity-ductility-equal-resistance-mass-joint-audit-chemistry/"
-  },
-  {
-   "titulo": "After the Oven Swap: Normalising a Bakery Electricity Bill by Days, Loaves and Gas",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-C2zXP6HYXaTN",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-27T02:02:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/bakery-oven-swap-bill-days-per-loaf-energy-normalisation-audit-mathematics/"
-  },
-  {
-   "titulo": "Too heavy to lift, strong enough to try: degree constructions, excess and sufficiency in English",
+   "titulo": "Lexical bundles in staff room briefings: Evidence from Production and Reception",
    "disciplina": "English",
-   "codigo": "Dragonfly-Aromqbxo726t",
+   "codigo": "Dragonfly-qljNEAVn6P3I",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T23:17:26Z",
-   "url": "https://andradepsa.github.io/fly/articles/degree-constructions-too-enough-excess-sufficiency-english/"
+   "publicado_em": "2026-12-22T01:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lexical-bundles-in-staff-room-briefings/"
   },
   {
-   "titulo": "You did what? Echo questions, incredulity, focus and prosody in English dialogue",
-   "disciplina": "English",
-   "codigo": "Dragonfly-BqvNpNBB9AFr",
+   "titulo": "Dental Treatment Plans in Portuguese: Itemised Costs, Stages and Informed Consent",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-yBPxf9KWPMro",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-26T23:17:26Z",
-   "url": "https://andradepsa.github.io/fly/articles/echo-questions-incredulity-focus-prosody-english-dialogue/"
+   "publicado_em": "2026-12-21T12:05:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/dental-treatment-plan-orcamento-portuguese/"
+  },
+  {
+   "titulo": "Entropy change in bicycle wheel: temporal variability",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-UWUXl8iddNGQ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T01:27:20Z",
+   "url": "https://andradepsa.github.io/fly/articles/entropy-change-bicycle-wheel-temporal-variability/"
+  },
+  {
+   "titulo": "Cordel Chapbooks and Market Poets in Northeast Brazil, 1890-1960",
+   "disciplina": "History",
+   "codigo": "Dragonfly-NirGYQ1ZUj4i",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T00:00:55Z",
+   "url": "https://andradepsa.github.io/fly/articles/cordel-chapbooks-market-poets-northeast-brazil-1890-1960/"
+  },
+  {
+   "titulo": "Carnot efficiency in electric motor: modelling assumptions",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-8orBUpiwzeUk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T01:26:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/carnot-efficiency-electric-motor-modelling-assumptions/"
+  },
+  {
+   "titulo": "Dating profile self presentation in fieldwork diary entries: Curriculum Sequencing and Progression",
+   "disciplina": "English",
+   "codigo": "Dragonfly-pKbpCOneenUr",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T01:28:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/dating-profile-self-presentation-in-fieldwork-diary-entries/"
+  },
+  {
+   "titulo": "Buoyancy in nuclear reactor core: spatial heterogeneity",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-sRxfDbh6pz7c",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T01:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/buoyancy-nuclear-reactor-core-spatial-heterogeneity/"
+  },
+  {
+   "titulo": "Portfolio reflection prompts in travel blog posts: Form Function and Teaching Implications",
+   "disciplina": "English",
+   "codigo": "Dragonfly-nCPejO3BFv8d",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T01:25:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/portfolio-reflection-prompts-in-travel-blog-posts/"
+  },
+  {
+   "titulo": "Pauses That Tell a Story: Speech Timing in Portuguese Dementia Narratives",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-Kw69meKR8grq",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:16:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/dementia-pause-narratives-portuguese-picture-description/"
+  },
+  {
+   "titulo": "Delivery Tracking Updates in Portuguese: Stages, Delays and the Doorbell Moment",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-yDHAz4iWxqH2",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:01:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/delivery-tracking-status-updates-portuguese/"
   }
  ],
  "ok": false
