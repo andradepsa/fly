@@ -80,7 +80,7 @@ def main():
     out={"generated_at":datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
          "totals":totals,"disciplines":rows,"alerts":alerts,"latest":latest,
          "ok":len(alerts)==0}
-    open("diagnostico.json","w",encoding="utf-8").write(json.dumps(out,ensure_ascii=False,indent=1)+"\n")
+    open("diagnostico.json","w",encoding="utf-8").write(json.dumps(out,ensure_ascii=False,separators=(',',':'))+"\n")
     print(json.dumps({"totals":totals,"alerts":alerts},ensure_ascii=False))
 # INDICE-MARCA fly/.github/scripts/diagnostico.py#P03-main
 if __name__=="__main__": main()
