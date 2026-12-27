@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:02:23Z",
+ "generated_at": "2026-12-27T20:14:45Z",
  "disciplines": {
   "Mathematics": {
    "chegou": 1216,
@@ -8,8 +8,8 @@
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1755,
-   "fila": 0,
+   "chegou": 1756,
+   "fila": 1,
    "publicado": 1755,
    "erro": ""
   },
@@ -26,8 +26,8 @@
    "erro": ""
   },
   "Physics": {
-   "chegou": 1776,
-   "fila": 0,
+   "chegou": 1779,
+   "fila": 3,
    "publicado": 1776,
    "erro": ""
   },
@@ -56,26 +56,26 @@
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1370,
-   "fila": 0,
+   "chegou": 1371,
+   "fila": 1,
    "publicado": 1370,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1518,
-   "fila": 0,
+   "chegou": 1520,
+   "fila": 2,
    "publicado": 1518,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1377,
-   "fila": 0,
+   "chegou": 1378,
+   "fila": 1,
    "publicado": 1377,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1474,
-   "fila": 0,
+   "chegou": 1475,
+   "fila": 1,
    "publicado": 1474,
    "erro": ""
   },
@@ -87,8 +87,8 @@
   }
  },
  "totals": {
-  "chegou": 24152,
-  "fila": 0,
+  "chegou": 24161,
+  "fila": 9,
   "publicado": 24152
  }
 }
