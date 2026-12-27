@@ -1,140 +1,152 @@
 {
- "generated_at": "2026-12-27T19:37:30Z",
+ "generated_at": "2026-12-27T19:55:47Z",
  "totals": {
-  "chegou": 24279,
-  "fila": 128,
-  "publicado": 24151,
-  "aprovado_ultima": 0,
-  "reprovado_ultima": 46
+  "chegou": 24174,
+  "fila": 22,
+  "publicado": 24152,
+  "aprovado_ultima": 1,
+  "reprovado_ultima": 49
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1221,
-   "fila": 5,
+   "chegou": 1216,
+   "fila": 0,
    "publicado": 1216,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 11,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1761,
-   "fila": 6,
+   "chegou": 1755,
+   "fila": 0,
    "publicado": 1755,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "English": {
-   "chegou": 1595,
-   "fila": 13,
+   "chegou": 1584,
+   "fila": 2,
    "publicado": 1582,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 10,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1411,
-   "fila": 12,
+   "chegou": 1402,
+   "fila": 3,
    "publicado": 1399,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1782,
-   "fila": 6,
+   "chegou": 1778,
+   "fila": 2,
    "publicado": 1776,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": ""
   },
   "History": {
-   "chegou": 2169,
-   "fila": 3,
+   "chegou": 2166,
+   "fila": 0,
    "publicado": 2166,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
-   "erro": ""
-  },
-  "Geography": {
-   "chegou": 1284,
-   "fila": 8,
-   "publicado": 1276,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": ""
-  },
-  "Biology": {
-   "chegou": 3413,
-   "fila": 8,
-   "publicado": 3405,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
    "erro": ""
   },
-  "Philosophy": {
-   "chegou": 2265,
-   "fila": 1,
-   "publicado": 2264,
+  "Geography": {
+   "chegou": 1279,
+   "fila": 3,
+   "publicado": 1276,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": ""
+  },
+  "Biology": {
+   "chegou": 3405,
+   "fila": 0,
+   "publicado": 3405,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
-  "Sociology": {
-   "chegou": 1389,
-   "fila": 19,
-   "publicado": 1370,
+  "Philosophy": {
+   "chegou": 2267,
+   "fila": 3,
+   "publicado": 2264,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   },
-  "Literature": {
-   "chegou": 1528,
-   "fila": 11,
-   "publicado": 1517,
+  "Sociology": {
+   "chegou": 1370,
+   "fila": 0,
+   "publicado": 1370,
    "aprovado_ultima": 0,
    "reprovado_ultima": 1,
    "erro": ""
   },
+  "Literature": {
+   "chegou": 1521,
+   "fila": 3,
+   "publicado": 1518,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": ""
+  },
   "General Knowledge": {
-   "chegou": 1396,
-   "fila": 19,
+   "chegou": 1380,
+   "fila": 3,
    "publicado": 1377,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1480,
-   "fila": 6,
+   "chegou": 1477,
+   "fila": 3,
    "publicado": 1474,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "reprovado_ultima": 6,
    "erro": ""
   },
   "Game": {
-   "chegou": 1585,
-   "fila": 11,
+   "chegou": 1574,
+   "fila": 0,
    "publicado": 1574,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 8 reprovado(s) na ultima rodada",
-  "Portuguese: 4 reprovado(s) na ultima rodada",
-  "English: 7 reprovado(s) na ultima rodada",
-  "Chemistry: 5 reprovado(s) na ultima rodada",
-  "History: 4 reprovado(s) na ultima rodada",
-  "Geography: 2 reprovado(s) na ultima rodada",
-  "Biology: 6 reprovado(s) na ultima rodada",
-  "Philosophy: 2 reprovado(s) na ultima rodada",
-  "Sociology: 3 reprovado(s) na ultima rodada",
-  "Literature: 1 reprovado(s) na ultima rodada",
-  "Computer Science: 4 reprovado(s) na ultima rodada"
+  "Mathematics: 11 reprovado(s) na ultima rodada",
+  "Portuguese: 2 reprovado(s) na ultima rodada",
+  "English: 10 reprovado(s) na ultima rodada",
+  "History: 6 reprovado(s) na ultima rodada",
+  "Biology: 2 reprovado(s) na ultima rodada",
+  "Sociology: 1 reprovado(s) na ultima rodada",
+  "Literature: 8 reprovado(s) na ultima rodada",
+  "General Knowledge: 1 reprovado(s) na ultima rodada",
+  "Computer Science: 6 reprovado(s) na ultima rodada",
+  "Game: 2 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Hernani by Victor Hugo: The 1830 Battle That Broke French Classical Tragedy",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-TEmuxO4z7Y0v",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/hugo-hernani-romantic-drama-battle-1830/"
+  },
   {
    "titulo": "Grade the Journey: Draft Histories as Evidence in Writing Assessment",
    "disciplina": "Portuguese",
@@ -277,19 +289,6 @@
    ],
    "publicado_em": "2026-12-23T18:37:00Z",
    "url": "https://andradepsa.github.io/fly/articles/nationalism-sauna-societies-in-finland-in-therapeutic-settings/"
-  },
-  {
-   "titulo": "Invasive Pine Spread Across Patagonian Steppe",
-   "disciplina": "Geography",
-   "codigo": "Dragonfly-cz8NK1HQTK5i",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/invasive-pine-spread-across-patagonian-steppe/"
   }
  ],
  "ok": false
