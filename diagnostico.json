@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T19:55:47Z",
+ "generated_at": "2026-12-27T20:09:22Z",
  "totals": {
-  "chegou": 24174,
-  "fila": 22,
+  "chegou": 24161,
+  "fila": 9,
   "publicado": 24152,
-  "aprovado_ultima": 1,
-  "reprovado_ultima": 49
+  "aprovado_ultima": 0,
+  "reprovado_ultima": 33
  },
  "disciplines": {
   "Mathematics": {
@@ -13,39 +13,39 @@
    "fila": 0,
    "publicado": 1216,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 11,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1755,
-   "fila": 0,
+   "chegou": 1756,
+   "fila": 1,
    "publicado": 1755,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": ""
+  },
+  "English": {
+   "chegou": 1582,
+   "fila": 0,
+   "publicado": 1582,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": ""
+  },
+  "Chemistry": {
+   "chegou": 1399,
+   "fila": 0,
+   "publicado": 1399,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
-  "English": {
-   "chegou": 1584,
-   "fila": 2,
-   "publicado": 1582,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 10,
-   "erro": ""
-  },
-  "Chemistry": {
-   "chegou": 1402,
-   "fila": 3,
-   "publicado": 1399,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": ""
-  },
   "Physics": {
-   "chegou": 1778,
-   "fila": 2,
+   "chegou": 1779,
+   "fila": 3,
    "publicado": 1776,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "History": {
@@ -53,15 +53,15 @@
    "fila": 0,
    "publicado": 2166,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1279,
-   "fila": 3,
+   "chegou": 1276,
+   "fila": 0,
    "publicado": 1276,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Biology": {
@@ -69,47 +69,47 @@
    "fila": 0,
    "publicado": 3405,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 3,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2267,
-   "fila": 3,
+   "chegou": 2264,
+   "fila": 0,
    "publicado": 2264,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1370,
-   "fila": 0,
+   "chegou": 1371,
+   "fila": 1,
    "publicado": 1370,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1521,
-   "fila": 3,
+   "chegou": 1520,
+   "fila": 2,
    "publicado": 1518,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 8,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1380,
-   "fila": 3,
+   "chegou": 1378,
+   "fila": 1,
    "publicado": 1377,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1477,
-   "fila": 3,
+   "chegou": 1475,
+   "fila": 1,
    "publicado": 1474,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 2,
    "erro": ""
   },
   "Game": {
@@ -117,21 +117,25 @@
    "fila": 0,
    "publicado": 1574,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 3,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 11 reprovado(s) na ultima rodada",
-  "Portuguese: 2 reprovado(s) na ultima rodada",
-  "English: 10 reprovado(s) na ultima rodada",
-  "History: 6 reprovado(s) na ultima rodada",
-  "Biology: 2 reprovado(s) na ultima rodada",
-  "Sociology: 1 reprovado(s) na ultima rodada",
-  "Literature: 8 reprovado(s) na ultima rodada",
-  "General Knowledge: 1 reprovado(s) na ultima rodada",
-  "Computer Science: 6 reprovado(s) na ultima rodada",
-  "Game: 2 reprovado(s) na ultima rodada"
+  "Mathematics: 3 reprovado(s) na ultima rodada",
+  "Portuguese: 3 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
+  "Chemistry: 2 reprovado(s) na ultima rodada",
+  "Physics: 2 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 2 reprovado(s) na ultima rodada",
+  "Sociology: 2 reprovado(s) na ultima rodada",
+  "Literature: 2 reprovado(s) na ultima rodada",
+  "General Knowledge: 2 reprovado(s) na ultima rodada",
+  "Computer Science: 2 reprovado(s) na ultima rodada",
+  "Game: 3 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
