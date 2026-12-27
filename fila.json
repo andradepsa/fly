@@ -1,75 +1,75 @@
 {
- "generated_at": "2026-12-27T22:21:23Z",
+ "generated_at": "2026-12-27T22:33:58Z",
  "disciplines": {
   "Mathematics": {
-   "chegou": 1225,
-   "fila": 7,
+   "chegou": 1218,
+   "fila": 0,
    "publicado": 1218,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1766,
-   "fila": 3,
+   "chegou": 1763,
+   "fila": 0,
    "publicado": 1763,
    "erro": ""
   },
   "English": {
-   "chegou": 1594,
-   "fila": 2,
-   "publicado": 1592,
+   "chegou": 1593,
+   "fila": 0,
+   "publicado": 1593,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1410,
-   "fila": 3,
+   "chegou": 1407,
+   "fila": 0,
    "publicado": 1407,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1782,
-   "fila": 2,
+   "chegou": 1780,
+   "fila": 0,
    "publicado": 1780,
    "erro": ""
   },
   "History": {
-   "chegou": 2174,
-   "fila": 2,
+   "chegou": 2172,
+   "fila": 0,
    "publicado": 2172,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1285,
-   "fila": 3,
+   "chegou": 1282,
+   "fila": 0,
    "publicado": 1282,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3420,
-   "fila": 3,
+   "chegou": 3417,
+   "fila": 0,
    "publicado": 3417,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2273,
-   "fila": 3,
+   "chegou": 2270,
+   "fila": 0,
    "publicado": 2270,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1381,
-   "fila": 3,
+   "chegou": 1378,
+   "fila": 0,
    "publicado": 1378,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1524,
-   "fila": 3,
+   "chegou": 1521,
+   "fila": 0,
    "publicado": 1521,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1387,
-   "fila": 3,
+   "chegou": 1384,
+   "fila": 0,
    "publicado": 1384,
    "erro": ""
   },
@@ -80,15 +80,15 @@
    "erro": ""
   },
   "Game": {
-   "chegou": 1586,
-   "fila": 3,
-   "publicado": 1583,
+   "chegou": 1584,
+   "fila": 0,
+   "publicado": 1584,
    "erro": ""
   }
  },
  "totals": {
-  "chegou": 24291,
-  "fila": 40,
-  "publicado": 24251
+  "chegou": 24253,
+  "fila": 0,
+  "publicado": 24253
  }
 }
