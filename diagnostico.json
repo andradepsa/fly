@@ -1,143 +1,159 @@
 {
- "generated_at": "2026-12-27T20:09:22Z",
+ "generated_at": "2026-12-27T20:20:40Z",
  "totals": {
-  "chegou": 24161,
-  "fila": 9,
-  "publicado": 24152,
-  "aprovado_ultima": 0,
-  "reprovado_ultima": 33
+  "chegou": 24197,
+  "fila": 43,
+  "publicado": 24154,
+  "aprovado_ultima": 2,
+  "reprovado_ultima": 6
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1216,
-   "fila": 0,
+   "chegou": 1220,
+   "fila": 4,
    "publicado": 1216,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1756,
-   "fila": 1,
-   "publicado": 1755,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "chegou": 1759,
+   "fila": 3,
+   "publicado": 1756,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "English": {
-   "chegou": 1582,
-   "fila": 0,
+   "chegou": 1584,
+   "fila": 2,
    "publicado": 1582,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1399,
-   "fila": 0,
+   "chegou": 1402,
+   "fila": 3,
    "publicado": 1399,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Physics": {
-   "chegou": 1779,
-   "fila": 3,
+   "chegou": 1781,
+   "fila": 5,
    "publicado": 1776,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
   "History": {
-   "chegou": 2166,
-   "fila": 0,
+   "chegou": 2168,
+   "fila": 2,
    "publicado": 2166,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1276,
-   "fila": 0,
+   "chegou": 1279,
+   "fila": 3,
    "publicado": 1276,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3405,
-   "fila": 0,
+   "chegou": 3408,
+   "fila": 3,
    "publicado": 3405,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2264,
-   "fila": 0,
+   "chegou": 2267,
+   "fila": 3,
    "publicado": 2264,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1371,
-   "fila": 1,
+   "chegou": 1373,
+   "fila": 3,
    "publicado": 1370,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1520,
-   "fila": 2,
+   "chegou": 1521,
+   "fila": 3,
    "publicado": 1518,
    "aprovado_ultima": 0,
    "reprovado_ultima": 2,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1378,
-   "fila": 1,
+   "chegou": 1380,
+   "fila": 3,
    "publicado": 1377,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 1,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1475,
-   "fila": 1,
-   "publicado": 1474,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "chegou": 1478,
+   "fila": 3,
+   "publicado": 1475,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": ""
   },
   "Game": {
-   "chegou": 1574,
-   "fila": 0,
+   "chegou": 1577,
+   "fila": 3,
    "publicado": 1574,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 0,
    "erro": ""
   }
  },
  "alerts": [
-  "Mathematics: 3 reprovado(s) na ultima rodada",
-  "Portuguese: 3 reprovado(s) na ultima rodada",
-  "English: 3 reprovado(s) na ultima rodada",
-  "Chemistry: 2 reprovado(s) na ultima rodada",
   "Physics: 2 reprovado(s) na ultima rodada",
-  "History: 2 reprovado(s) na ultima rodada",
-  "Geography: 2 reprovado(s) na ultima rodada",
-  "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 2 reprovado(s) na ultima rodada",
-  "Sociology: 2 reprovado(s) na ultima rodada",
+  "Sociology: 1 reprovado(s) na ultima rodada",
   "Literature: 2 reprovado(s) na ultima rodada",
-  "General Knowledge: 2 reprovado(s) na ultima rodada",
-  "Computer Science: 2 reprovado(s) na ultima rodada",
-  "Game: 3 reprovado(s) na ultima rodada"
+  "General Knowledge: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Dynamic Assessment: Graduated Prompts and Reading Potential",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-4RywBybcRfQy",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/dynamic-assessment-graduated-prompts-reading/"
+  },
+  {
+   "titulo": "Transformer Attention Mechanisms and Their Scaling Behaviour",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-TaY4ZVpUc5uF",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/transformer-attention-mechanisms-scaling/"
+  },
   {
    "titulo": "Hernani by Victor Hugo: The 1830 Battle That Broke French Classical Tragedy",
    "disciplina": "Literature",
@@ -267,32 +283,6 @@
    ],
    "publicado_em": "2026-12-21T10:36:00Z",
    "url": "https://andradepsa.github.io/fly/articles/domain-adaptation-medical-mt-portuguese/"
-  },
-  {
-   "titulo": "Interpreting in Domestic Violence Shelters: Safety Planning Across Portuguese and Other Languages",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-iz2MDM43A4kT",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T10:12:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/domestic-violence-shelter-interpreting-portuguese/"
-  },
-  {
-   "titulo": "Nationalism among Sauna Societies in Finland In Therapeutic Settings: Origins, Dynamics and Future Directions",
-   "disciplina": "Sociology",
-   "codigo": "Dragonfly-XsKYWx62akNY",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T18:37:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/nationalism-sauna-societies-in-finland-in-therapeutic-settings/"
   }
  ],
  "ok": false
