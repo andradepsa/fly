@@ -21,9 +21,8 @@ function show(m){
   document.getElementById("updated").textContent="Updated "+dataRelogio().toLocaleTimeString("en-GB")+" · "+today+" UTC";
 }
 function load(){
-  fetch("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json?t="+agoraRelogio(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(show)
-  .catch(function(){fetch("https://d-fly.pages.dev/articles-index.json?t="+agoraRelogio(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(show)
-  .catch(function(){document.getElementById("updated").textContent="Could not load the numbers now."})});
+  fetch("https://raw.githubusercontent.com/andradepsa/dragonfly/main/volumes.json?t="+agoraRelogio(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){var c=j.central||j;var vols=(c.volumes||["dragonfly"]).slice();return Promise.all(vols.map(function(v){return fetch("https://raw.githubusercontent.com/andradepsa/"+v+"/main/articles-index.json?t="+agoraRelogio(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}));}).then(function(all){var best=null;all.forEach(function(m){if(m&&(!best||Number(m.total||0)>Number(best.total||0)))best=m});if(!best)throw 0;show(best)})
+  .catch(function(){document.getElementById("updated").textContent="Could not load the numbers now."});
 }
 document.getElementById("refresh").onclick=load;
 __relPronto.then(load); setInterval(load,60000);
