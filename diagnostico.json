@@ -1,1 +1,363 @@
-{"generated_at":"2026-12-28T11:23:50Z","totals":{"chegou":24506,"fila":57,"publicado":24449,"aprovado_ultima":2,"reprovado_ultima":35},"disciplines":{"Mathematics":{"chegou":1243,"fila":8,"publicado":1235,"aprovado_ultima":1,"reprovado_ultima":2,"erro":""},"Portuguese":{"chegou":1786,"fila":6,"publicado":1780,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"English":{"chegou":1616,"fila":0,"publicado":1616,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Chemistry":{"chegou":1418,"fila":5,"publicado":1413,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Physics":{"chegou":1788,"fila":1,"publicado":1787,"aprovado_ultima":0,"reprovado_ultima":1,"erro":""},"History":{"chegou":2187,"fila":8,"publicado":2179,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Geography":{"chegou":1299,"fila":0,"publicado":1299,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Biology":{"chegou":3447,"fila":6,"publicado":3441,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Philosophy":{"chegou":2300,"fila":6,"publicado":2294,"aprovado_ultima":1,"reprovado_ultima":2,"erro":""},"Sociology":{"chegou":1393,"fila":6,"publicado":1387,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Literature":{"chegou":1540,"fila":6,"publicado":1534,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"General Knowledge":{"chegou":1394,"fila":0,"publicado":1394,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Computer Science":{"chegou":1500,"fila":5,"publicado":1495,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Game":{"chegou":1595,"fila":0,"publicado":1595,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""}},"alerts":["Mathematics: 2 reprovado(s) na ultima rodada","Portuguese: 3 reprovado(s) na ultima rodada","English: 3 reprovado(s) na ultima rodada","Chemistry: 3 reprovado(s) na ultima rodada","Physics: 1 reprovado(s) na ultima rodada","History: 2 reprovado(s) na ultima rodada","Geography: 2 reprovado(s) na ultima rodada","Biology: 3 reprovado(s) na ultima rodada","Philosophy: 2 reprovado(s) na ultima rodada","Sociology: 2 reprovado(s) na ultima rodada","Literature: 3 reprovado(s) na ultima rodada","General Knowledge: 4 reprovado(s) na ultima rodada","Computer Science: 2 reprovado(s) na ultima rodada","Game: 3 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Narrator and Canon in Public Libraries: Observation And Reflection","disciplina":"Literature","codigo":"Dragonfly-9lKE9HrBJY3v","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/literature-narrator-canon-public-libraries-observation-and-reflection-493/"},{"titulo":"Wolffia globosa: A rootless flowering plant at millimetre scale","disciplina":"Biology","codigo":"Dragonfly-2Ppf1dSYBWyZ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T22:42:07Z","url":"https://andradepsa.github.io/fly/articles/wolffia-globosa-clonal-budding/"},{"titulo":"Wolbachia pipientis manipulates insect reproduction and blocks dengue viruses","disciplina":"Biology","codigo":"Dragonfly-SvwgFea1yp3K","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T18:54:00Z","url":"https://andradepsa.github.io/fly/articles/wolbachia-pipientis-insect-symbiont-dengue-control/"},{"titulo":"Inside Out and Back Again: Verse, Papaya and a Refugee Childhood","disciplina":"Literature","codigo":"Dragonfly-4S1D0kew4o8j","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:00:00Z","url":"https://andradepsa.github.io/fly/articles/inside-out-back-again-lai-refugee-verse/"},{"titulo":"Playa Crack Networks and Talus Slope Sorting in the Yellow River Loess","disciplina":"Geography","codigo":"Dragonfly-zoUB6lbKtQlI","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess/"},{"titulo":"Feature Toggle Lifecycle Governance for Campsite Reservation Engines","disciplina":"Computer Science","codigo":"Dragonfly-A51PwuIboDOg","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/feature-toggle-lifecycle-governance-for-campsite-reservation-engines/"},{"titulo":"Partial Differential Equations for Optical fibre networks under Computational complexity tradeoffs","disciplina":"Mathematics","codigo":"Dragonfly-HDXnmnfFRAwJ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T13:15:00Z","url":"https://andradepsa.github.io/fly/articles/partial-differential-equations-for-optical-fibre-networks-under-computational-complexity-tradeoffs/"},{"titulo":"The Card That Talks Back: Inscryption and the Horror of the Game Within","disciplina":"Literature","codigo":"Dragonfly-fhvUnbIiwfzR","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:24:00Z","url":"https://andradepsa.github.io/fly/articles/inscryption-card-game-cabin-metafiction-game/"},{"titulo":"Inocencia Mata and Polifonias Insulares: Criticism from Sao Tome and Principe","disciplina":"Literature","codigo":"Dragonfly-iswKL76JTIRV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:00:00Z","url":"https://andradepsa.github.io/fly/articles/inocencia-mata-polifonias-insulares-criticism/"},{"titulo":"Challenge and Crafting in Secondary Schools: Theory And Application","disciplina":"Game","codigo":"Dragonfly-iWlI93xCT1Z7","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/game-challenge-crafting-secondary-schools-theory-and-application-351/"},{"titulo":"Story Meets Fact: Hybrid Informational Picture Books for Children","disciplina":"Literature","codigo":"Dragonfly-pT2rukTBcL5Z","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:30:00Z","url":"https://andradepsa.github.io/fly/articles/informational-picture-books-hybrid-nonfiction-children/"},{"titulo":"Letter salutation variants in trade fair demonstrations: Curriculum Sequencing and Progression","disciplina":"English","codigo":"Dragonfly-WUSUKZ9hskM7","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T05:28:30Z","url":"https://andradepsa.github.io/fly/articles/letter-salutation-variants-in-trade-fair-demonstrations/"}],"ok":false}
+{
+ "generated_at": "2026-12-28T11:16:17Z",
+ "totals": {
+  "chegou": 24490,
+  "fila": 41,
+  "publicado": 24449,
+  "aprovado_ultima": 2,
+  "reprovado_ultima": 35
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1237,
+   "fila": 2,
+   "publicado": 1235,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2
+   }
+  },
+  "Portuguese": {
+   "chegou": 1786,
+   "fila": 6,
+   "publicado": 1780,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 5
+   }
+  },
+  "English": {
+   "chegou": 1617,
+   "fila": 1,
+   "publicado": 1616,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 4
+   }
+  },
+  "Chemistry": {
+   "chegou": 1415,
+   "fila": 2,
+   "publicado": 1413,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 96/100 barred (minimum 85 and every criterio": 3,
+    "tema similar/repetido": 4
+   }
+  },
+  "Physics": {
+   "chegou": 1795,
+   "fila": 8,
+   "publicado": 1787,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 1
+   }
+  },
+  "History": {
+   "chegou": 2184,
+   "fila": 5,
+   "publicado": 2179,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 2
+   }
+  },
+  "Geography": {
+   "chegou": 1301,
+   "fila": 2,
+   "publicado": 1299,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 1
+   }
+  },
+  "Biology": {
+   "chegou": 3446,
+   "fila": 5,
+   "publicado": 3441,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2296,
+   "fila": 2,
+   "publicado": 2294,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1388,
+   "fila": 1,
+   "publicado": 1387,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 1
+   }
+  },
+  "Literature": {
+   "chegou": 1536,
+   "fila": 2,
+   "publicado": 1534,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "ja publicado duplicado": 1,
+    "PDF must be 10-15 pages": 2,
+    "PDF missing title": 1,
+    "page/JSON missing reference [7]": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1396,
+   "fila": 2,
+   "publicado": 1394,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4
+   }
+  },
+  "Computer Science": {
+   "chegou": 1496,
+   "fila": 1,
+   "publicado": 1495,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 96/100 barred (minimum 85 and every criterio": 2
+   }
+  },
+  "Game": {
+   "chegou": 1597,
+   "fila": 2,
+   "publicado": 1595,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 2 reprovado(s) na ultima rodada",
+  "Portuguese: 3 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
+  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "Physics: 1 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 2 reprovado(s) na ultima rodada",
+  "Sociology: 2 reprovado(s) na ultima rodada",
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 4 reprovado(s) na ultima rodada",
+  "Computer Science: 2 reprovado(s) na ultima rodada",
+  "Game: 3 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Narrator and Canon in Public Libraries: Observation And Reflection",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-9lKE9HrBJY3v",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/literature-narrator-canon-public-libraries-observation-and-reflection-493/"
+  },
+  {
+   "titulo": "Wolffia globosa: A rootless flowering plant at millimetre scale",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-2Ppf1dSYBWyZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T22:42:07Z",
+   "url": "https://andradepsa.github.io/fly/articles/wolffia-globosa-clonal-budding/"
+  },
+  {
+   "titulo": "Wolbachia pipientis manipulates insect reproduction and blocks dengue viruses",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-SvwgFea1yp3K",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T18:54:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/wolbachia-pipientis-insect-symbiont-dengue-control/"
+  },
+  {
+   "titulo": "Inside Out and Back Again: Verse, Papaya and a Refugee Childhood",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-4S1D0kew4o8j",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/inside-out-back-again-lai-refugee-verse/"
+  },
+  {
+   "titulo": "Playa Crack Networks and Talus Slope Sorting in the Yellow River Loess",
+   "disciplina": "Geography",
+   "codigo": "Dragonfly-zoUB6lbKtQlI",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/playa-crack-networks-and-talus-slope-sorting-in-the-yellow-river-loess/"
+  },
+  {
+   "titulo": "Feature Toggle Lifecycle Governance for Campsite Reservation Engines",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-A51PwuIboDOg",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/feature-toggle-lifecycle-governance-for-campsite-reservation-engines/"
+  },
+  {
+   "titulo": "Partial Differential Equations for Optical fibre networks under Computational complexity tradeoffs",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-HDXnmnfFRAwJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T13:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/partial-differential-equations-for-optical-fibre-networks-under-computational-complexity-tradeoffs/"
+  },
+  {
+   "titulo": "The Card That Talks Back: Inscryption and the Horror of the Game Within",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-fhvUnbIiwfzR",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:24:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/inscryption-card-game-cabin-metafiction-game/"
+  },
+  {
+   "titulo": "Inocencia Mata and Polifonias Insulares: Criticism from Sao Tome and Principe",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-iswKL76JTIRV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/inocencia-mata-polifonias-insulares-criticism/"
+  },
+  {
+   "titulo": "Challenge and Crafting in Secondary Schools: Theory And Application",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-iWlI93xCT1Z7",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/game-challenge-crafting-secondary-schools-theory-and-application-351/"
+  },
+  {
+   "titulo": "Story Meets Fact: Hybrid Informational Picture Books for Children",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-pT2rukTBcL5Z",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/informational-picture-books-hybrid-nonfiction-children/"
+  },
+  {
+   "titulo": "Letter salutation variants in trade fair demonstrations: Curriculum Sequencing and Progression",
+   "disciplina": "English",
+   "codigo": "Dragonfly-WUSUKZ9hskM7",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T05:28:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/letter-salutation-variants-in-trade-fair-demonstrations/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 21,
+  "tema similar/repetido": 28,
+  "content quality 96/100 barred (minimum 85 and every criterio": 5,
+  "ja publicado duplicado": 1,
+  "PDF must be 10-15 pages": 2,
+  "PDF missing title": 1,
+  "page/JSON missing reference [7]": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
