@@ -1,1 +1,355 @@
-{"generated_at":"2026-12-28T11:54:38Z","totals":{"chegou":24541,"fila":83,"publicado":24458,"aprovado_ultima":3,"reprovado_ultima":32},"disciplines":{"Mathematics":{"chegou":1246,"fila":10,"publicado":1236,"aprovado_ultima":0,"reprovado_ultima":1,"erro":""},"Portuguese":{"chegou":1781,"fila":0,"publicado":1781,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"English":{"chegou":1621,"fila":5,"publicado":1616,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Chemistry":{"chegou":1421,"fila":8,"publicado":1413,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Physics":{"chegou":1788,"fila":0,"publicado":1788,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"History":{"chegou":2186,"fila":7,"publicado":2179,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Geography":{"chegou":1307,"fila":8,"publicado":1299,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Biology":{"chegou":3443,"fila":0,"publicado":3443,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Philosophy":{"chegou":2325,"fila":30,"publicado":2295,"aprovado_ultima":1,"reprovado_ultima":2,"erro":""},"Sociology":{"chegou":1389,"fila":0,"publicado":1389,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Literature":{"chegou":1536,"fila":2,"publicado":1534,"aprovado_ultima":0,"reprovado_ultima":1,"erro":""},"General Knowledge":{"chegou":1397,"fila":3,"publicado":1394,"aprovado_ultima":0,"reprovado_ultima":1,"erro":""},"Computer Science":{"chegou":1503,"fila":8,"publicado":1495,"aprovado_ultima":1,"reprovado_ultima":1,"erro":""},"Game":{"chegou":1598,"fila":2,"publicado":1596,"aprovado_ultima":1,"reprovado_ultima":3,"erro":""}},"alerts":["Mathematics: 1 reprovado(s) na ultima rodada","Portuguese: 3 reprovado(s) na ultima rodada","English: 3 reprovado(s) na ultima rodada","Chemistry: 3 reprovado(s) na ultima rodada","Physics: 2 reprovado(s) na ultima rodada","Geography: 5 reprovado(s) na ultima rodada","Biology: 4 reprovado(s) na ultima rodada","Philosophy: 2 reprovado(s) na ultima rodada","Sociology: 3 reprovado(s) na ultima rodada","Literature: 1 reprovado(s) na ultima rodada","General Knowledge: 1 reprovado(s) na ultima rodada","Computer Science: 1 reprovado(s) na ultima rodada","Game: 3 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Quantum and Scalars in Family Learning: Future Directions","disciplina":"Physics","codigo":"Dragonfly-EPfrKYRiqIoc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/physics-quantum-scalars-family-learning-future-directions-507/"},{"titulo":"Migrant Care Workers Live In Arrangements and Privacy","disciplina":"Sociology","codigo":"Dragonfly-QSa0oshpeKn1","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/migrant-care-workers-live-in-arrangements-and-privacy/"},{"titulo":"Wrangel Island Arctic tundra: snow goose colonies, musk ox grazing and permafrost thaw","disciplina":"Biology","codigo":"Dragonfly-roCI8AD7yK1K","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T18:06:45Z","url":"https://andradepsa.github.io/fly/articles/wrangel-island-arctic-tundra-snow-geese-musk-ox-permafrost/"},{"titulo":"Wyoming toad: captive breeding, wetland reintroduction and chytrid management","disciplina":"Biology","codigo":"Dragonfly-xVdyoRPFAfSt","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T17:30:00Z","url":"https://andradepsa.github.io/fly/articles/wyoming-toad-captive-breeding-chytrid-management/"},{"titulo":"Simulation and Crafting in University Classrooms: Challenges And Responses","disciplina":"Game","codigo":"Dragonfly-UVjQwv2cymd0","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/game-simulation-crafting-university-classrooms-challenges-and-responses-364/"},{"titulo":"Meatpacking Line Speed and Worker Turnover in Rural Plants","disciplina":"Sociology","codigo":"Dragonfly-ZrwVeTqvPxrc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/meatpacking-line-speed-and-worker-turnover-in-rural-plants/"},{"titulo":"Beauvoir on Epistemic Injustice In Post-conflict Settings: Readings, Contexts and Critique","disciplina":"Philosophy","codigo":"Dragonfly-69brgkEK8e7B","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T07:34:00Z","url":"https://andradepsa.github.io/fly/articles/beauvoir-epistemic-injustice-in-post-conflict-settings/"},{"titulo":"Boundary Value Problems in Sensor network coverage: Parallel decomposition and communication costs","disciplina":"Mathematics","codigo":"Dragonfly-IXzobmaWFbr0","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T00:30:00Z","url":"https://andradepsa.github.io/fly/articles/boundary-value-problems-in-sensor-network-coverage-parallel-decomposition-and-communication-costs/"},{"titulo":"Drawing, Scribble or Writing: Emergent Writing Assessment in Portuguese Preschool","disciplina":"Portuguese","codigo":"Dragonfly-xmenkyxvPvTV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:00:00Z","url":"https://andradepsa.github.io/fly/articles/emergent-writing-drawing-letters-preschool-portuguese/"},{"titulo":"Narrator and Canon in Public Libraries: Observation And Reflection","disciplina":"Literature","codigo":"Dragonfly-9lKE9HrBJY3v","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/literature-narrator-canon-public-libraries-observation-and-reflection-493/"},{"titulo":"Wolffia globosa: A rootless flowering plant at millimetre scale","disciplina":"Biology","codigo":"Dragonfly-2Ppf1dSYBWyZ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T22:42:07Z","url":"https://andradepsa.github.io/fly/articles/wolffia-globosa-clonal-budding/"},{"titulo":"Wolbachia pipientis manipulates insect reproduction and blocks dengue viruses","disciplina":"Biology","codigo":"Dragonfly-SvwgFea1yp3K","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T18:54:00Z","url":"https://andradepsa.github.io/fly/articles/wolbachia-pipientis-insect-symbiont-dengue-control/"}],"ok":false}
+{
+ "generated_at": "2026-12-28T11:55:57Z",
+ "totals": {
+  "chegou": 24547,
+  "fila": 89,
+  "publicado": 24458,
+  "aprovado_ultima": 3,
+  "reprovado_ultima": 32
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1247,
+   "fila": 11,
+   "publicado": 1236,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 1782,
+   "fila": 1,
+   "publicado": 1781,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3,
+    "referencias fora do tema": 1
+   }
+  },
+  "English": {
+   "chegou": 1621,
+   "fila": 5,
+   "publicado": 1616,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 4,
+    "referencias fora do tema": 1
+   }
+  },
+  "Chemistry": {
+   "chegou": 1421,
+   "fila": 8,
+   "publicado": 1413,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 4
+   }
+  },
+  "Physics": {
+   "chegou": 1788,
+   "fila": 0,
+   "publicado": 1788,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 5
+   }
+  },
+  "History": {
+   "chegou": 2186,
+   "fila": 7,
+   "publicado": 2179,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Geography": {
+   "chegou": 1308,
+   "fila": 9,
+   "publicado": 1299,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 5
+   }
+  },
+  "Biology": {
+   "chegou": 3444,
+   "fila": 1,
+   "publicado": 3443,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3,
+    "content quality 100/100 barred (minimum 85 and every criteri": 1
+   }
+  },
+  "Philosophy": {
+   "chegou": 2325,
+   "fila": 30,
+   "publicado": 2295,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1389,
+   "fila": 0,
+   "publicado": 1389,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3
+   }
+  },
+  "Literature": {
+   "chegou": 1537,
+   "fila": 3,
+   "publicado": 1534,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1397,
+   "fila": 3,
+   "publicado": 1394,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 1
+   }
+  },
+  "Computer Science": {
+   "chegou": 1503,
+   "fila": 8,
+   "publicado": 1495,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 98/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "Game": {
+   "chegou": 1599,
+   "fila": 3,
+   "publicado": 1596,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 1 reprovado(s) na ultima rodada",
+  "Portuguese: 3 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
+  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "Physics: 2 reprovado(s) na ultima rodada",
+  "Geography: 5 reprovado(s) na ultima rodada",
+  "Biology: 4 reprovado(s) na ultima rodada",
+  "Philosophy: 2 reprovado(s) na ultima rodada",
+  "Sociology: 3 reprovado(s) na ultima rodada",
+  "Literature: 1 reprovado(s) na ultima rodada",
+  "General Knowledge: 1 reprovado(s) na ultima rodada",
+  "Computer Science: 1 reprovado(s) na ultima rodada",
+  "Game: 3 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Quantum and Scalars in Family Learning: Future Directions",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-EPfrKYRiqIoc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/physics-quantum-scalars-family-learning-future-directions-507/"
+  },
+  {
+   "titulo": "Migrant Care Workers Live In Arrangements and Privacy",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-QSa0oshpeKn1",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/migrant-care-workers-live-in-arrangements-and-privacy/"
+  },
+  {
+   "titulo": "Wrangel Island Arctic tundra: snow goose colonies, musk ox grazing and permafrost thaw",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-roCI8AD7yK1K",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T18:06:45Z",
+   "url": "https://andradepsa.github.io/fly/articles/wrangel-island-arctic-tundra-snow-geese-musk-ox-permafrost/"
+  },
+  {
+   "titulo": "Wyoming toad: captive breeding, wetland reintroduction and chytrid management",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-xVdyoRPFAfSt",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T17:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/wyoming-toad-captive-breeding-chytrid-management/"
+  },
+  {
+   "titulo": "Simulation and Crafting in University Classrooms: Challenges And Responses",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-UVjQwv2cymd0",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/game-simulation-crafting-university-classrooms-challenges-and-responses-364/"
+  },
+  {
+   "titulo": "Meatpacking Line Speed and Worker Turnover in Rural Plants",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-ZrwVeTqvPxrc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/meatpacking-line-speed-and-worker-turnover-in-rural-plants/"
+  },
+  {
+   "titulo": "Beauvoir on Epistemic Injustice In Post-conflict Settings: Readings, Contexts and Critique",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-69brgkEK8e7B",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T07:34:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/beauvoir-epistemic-injustice-in-post-conflict-settings/"
+  },
+  {
+   "titulo": "Boundary Value Problems in Sensor network coverage: Parallel decomposition and communication costs",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-IXzobmaWFbr0",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T00:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/boundary-value-problems-in-sensor-network-coverage-parallel-decomposition-and-communication-costs/"
+  },
+  {
+   "titulo": "Drawing, Scribble or Writing: Emergent Writing Assessment in Portuguese Preschool",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-xmenkyxvPvTV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/emergent-writing-drawing-letters-preschool-portuguese/"
+  },
+  {
+   "titulo": "Narrator and Canon in Public Libraries: Observation And Reflection",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-9lKE9HrBJY3v",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/literature-narrator-canon-public-libraries-observation-and-reflection-493/"
+  },
+  {
+   "titulo": "Wolffia globosa: A rootless flowering plant at millimetre scale",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-2Ppf1dSYBWyZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T22:42:07Z",
+   "url": "https://andradepsa.github.io/fly/articles/wolffia-globosa-clonal-budding/"
+  },
+  {
+   "titulo": "Wolbachia pipientis manipulates insect reproduction and blocks dengue viruses",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-SvwgFea1yp3K",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T18:54:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/wolbachia-pipientis-insect-symbiont-dengue-control/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 18,
+  "tema similar/repetido": 33,
+  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
