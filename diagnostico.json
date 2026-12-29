@@ -1,159 +1,64 @@
 {
- "generated_at": "2026-12-29T22:16:24Z",
+ "generated_at": "2026-12-29T22:27:09Z",
  "totals": {
-  "chegou": 26356,
-  "fila": 169,
-  "publicado": 26187,
-  "aprovado_ultima": 18,
-  "reprovado_ultima": 75
+  "chegou": 26320,
+  "fila": 127,
+  "publicado": 26193,
+  "aprovado_ultima": 21,
+  "reprovado_ultima": 126
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1349,
-   "fila": 5,
+   "chegou": 1366,
+   "fila": 22,
    "publicado": 1344,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 7,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
    "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 5,
-    "tema similar/repetido": 4,
-    "page/JSON missing reference [3]": 1,
-    "page/JSON missing reference [4]": 1
-   }
+   "motivos_reprovacao": {}
   },
   "Portuguese": {
-   "chegou": 1925,
-   "fila": 5,
-   "publicado": 1920,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 4,
-    "tema similar/repetido": 8
-   }
-  },
-  "English": {
-   "chegou": 1761,
-   "fila": 3,
-   "publicado": 1758,
+   "chegou": 1939,
+   "fila": 18,
+   "publicado": 1921,
    "aprovado_ultima": 1,
    "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "ja publicado duplicado": 1,
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 9
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 7
+   }
+  },
+  "English": {
+   "chegou": 1762,
+   "fila": 3,
+   "publicado": 1759,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3,
+    "referencias fora do tema": 1
    }
   },
   "Chemistry": {
-   "chegou": 1507,
-   "fila": 4,
+   "chegou": 1516,
+   "fila": 13,
    "publicado": 1503,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
    "erro": "",
    "motivos_reprovacao": {
     "tema similar/repetido": 9,
-    "referencias fora do tema": 2
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "referencias fora do tema": 1
    }
   },
   "Physics": {
-   "chegou": 1867,
-   "fila": 20,
+   "chegou": 1852,
+   "fila": 5,
    "publicado": 1847,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
-   "erro": "",
-   "motivos_reprovacao": {
-    "generation/LaTeX compilation failed (RuntimeError)": 1,
-    "tema similar/repetido": 6,
-    "content quality 100/100 barred (minimum 85 and every criteri": 2
-   }
-  },
-  "History": {
-   "chegou": 2294,
-   "fila": 12,
-   "publicado": 2282,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 14,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 10,
-    "tema similar/repetido": 14,
-    "ja publicado duplicado": 3
-   }
-  },
-  "Geography": {
-   "chegou": 1379,
-   "fila": 3,
-   "publicado": 1376,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 6,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 5,
-    "tema similar/repetido": 3,
-    "generation/LaTeX compilation failed (RuntimeError)": 1
-   }
-  },
-  "Biology": {
-   "chegou": 3740,
-   "fila": 6,
-   "publicado": 3734,
-   "aprovado_ultima": 5,
-   "reprovado_ultima": 6,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "generation/LaTeX compilation failed (RuntimeError)": 1,
-    "page/JSON missing reference [5]": 1,
-    "tema similar/repetido": 2,
-    "page/JSON missing reference [7]": 1,
-    "page/JSON missing reference [8]": 1
-   }
-  },
-  "Philosophy": {
-   "chegou": 2582,
-   "fila": 32,
-   "publicado": 2550,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 1,
-    "tema similar/repetido": 3
-   }
-  },
-  "Sociology": {
-   "chegou": 1475,
-   "fila": 14,
-   "publicado": 1461,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 3
-   }
-  },
-  "Literature": {
-   "chegou": 1629,
-   "fila": 17,
-   "publicado": 1612,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 13,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 8,
-    "tema similar/repetido": 7,
-    "content quality 100/100 barred (minimum 85 and every criteri": 2
-   }
-  },
-  "General Knowledge": {
-   "chegou": 1496,
-   "fila": 28,
-   "publicado": 1468,
    "aprovado_ultima": 0,
    "reprovado_ultima": 1,
    "erro": "",
@@ -161,44 +66,209 @@
     "referencias fora do tema": 1
    }
   },
-  "Computer Science": {
-   "chegou": 1648,
-   "fila": 6,
-   "publicado": 1642,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 2,
+  "History": {
+   "chegou": 2283,
+   "fila": 1,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 1
+    "ja publicado duplicado": 1,
+    "referencias fora do tema": 2
+   }
+  },
+  "Geography": {
+   "chegou": 1380,
+   "fila": 4,
+   "publicado": 1376,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 12,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6,
+    "referencias fora do tema": 11
+   }
+  },
+  "Biology": {
+   "chegou": 3742,
+   "fila": 6,
+   "publicado": 3736,
+   "aprovado_ultima": 5,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7,
+    "tema similar/repetido": 6
+   }
+  },
+  "Philosophy": {
+   "chegou": 2556,
+   "fila": 4,
+   "publicado": 2552,
+   "aprovado_ultima": 6,
+   "reprovado_ultima": 45,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 44,
+    "tema similar/repetido": 12
+   }
+  },
+  "Sociology": {
+   "chegou": 1491,
+   "fila": 30,
+   "publicado": 1461,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1
+   }
+  },
+  "Literature": {
+   "chegou": 1617,
+   "fila": 5,
+   "publicado": 1612,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 12,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 14,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1473,
+   "fila": 5,
+   "publicado": 1468,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 2
+   }
+  },
+  "Computer Science": {
+   "chegou": 1647,
+   "fila": 5,
+   "publicado": 1642,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 13,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 11,
+    "tema similar/repetido": 12,
+    "page/JSON missing reference [7]": 1
    }
   },
   "Game": {
-   "chegou": 1704,
-   "fila": 14,
+   "chegou": 1696,
+   "fila": 6,
    "publicado": 1690,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
+   "reprovado_ultima": 14,
    "erro": "",
-   "motivos_reprovacao": {}
+   "motivos_reprovacao": {
+    "tema similar/repetido": 16
+   }
   }
  },
  "alerts": [
-  "Mathematics: 7 reprovado(s) na ultima rodada",
-  "Portuguese: 4 reprovado(s) na ultima rodada",
-  "English: 5 reprovado(s) na ultima rodada",
+  "Portuguese: 5 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
   "Chemistry: 6 reprovado(s) na ultima rodada",
-  "Physics: 5 reprovado(s) na ultima rodada",
-  "History: 14 reprovado(s) na ultima rodada",
-  "Geography: 6 reprovado(s) na ultima rodada",
-  "Biology: 6 reprovado(s) na ultima rodada",
-  "Philosophy: 3 reprovado(s) na ultima rodada",
-  "Sociology: 3 reprovado(s) na ultima rodada",
-  "Literature: 13 reprovado(s) na ultima rodada",
-  "General Knowledge: 1 reprovado(s) na ultima rodada",
-  "Computer Science: 2 reprovado(s) na ultima rodada"
+  "Physics: 1 reprovado(s) na ultima rodada",
+  "History: 3 reprovado(s) na ultima rodada",
+  "Geography: 12 reprovado(s) na ultima rodada",
+  "Biology: 7 reprovado(s) na ultima rodada",
+  "Philosophy: 45 reprovado(s) na ultima rodada",
+  "Sociology: 1 reprovado(s) na ultima rodada",
+  "Literature: 12 reprovado(s) na ultima rodada",
+  "General Knowledge: 4 reprovado(s) na ultima rodada",
+  "Computer Science: 13 reprovado(s) na ultima rodada",
+  "Game: 14 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Seed Patenting and Farmers: Genetic Resources, Ownership and Food Justice",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-ZOcsoixLQxR0",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:37:13Z",
+   "url": "https://andradepsa.github.io/fly/articles/seed-patenting-farmers-genetic-resources-justice/"
+  },
+  {
+   "titulo": "Ruth Schwartz Cowan and the Consumption Junction: Housework and Technology",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-ucieKbl5oLjI",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T13:51:19Z",
+   "url": "https://andradepsa.github.io/fly/articles/ruth-schwartz-cowan-consumption-junction-housework/"
+  },
+  {
+   "titulo": "Histamine wakefulness circuits of the tuberomammillary nucleus: arousal, antihistamine sedation",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-iK1SnsPcwoAz",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T11:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/histamine-wakefulness-tuberomammillary-nucleus/"
+  },
+  {
+   "titulo": "Keratinocyte cornified envelope formation: transglutaminase crosslinking and the epidermal skin barrier",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-7twUGFMQoBmu",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T10:06:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/keratinocyte-cornified-envelope-skin-barrier/"
+  },
+  {
+   "titulo": "Voice assistant confirmation phrasing in planning inquiry hearings: Register Awareness and Genre Expectations",
+   "disciplina": "English",
+   "codigo": "Dragonfly-HrO4I76L4NrC",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T14:42:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/voice-assistant-confirmation-phrasing-in-planning-inquiry-hearings/"
+  },
+  {
+   "titulo": "Harmonics-to-Noise Ratio in Portuguese Vowels and Perceived Breathiness",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-08B68KlbA6iC",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/harmonics-noise-ratio-portuguese-vowel-breathiness/"
+  },
   {
    "titulo": "Harps arranged around spring mazurkas in crimson opera colonnade usher rostrums",
    "disciplina": "English",
@@ -276,99 +346,18 @@
    ],
    "publicado_em": "2026-12-23T12:50:00Z",
    "url": "https://andradepsa.github.io/fly/articles/hemlock-woolly-adelgid-eastern-hemlock-decline/"
-  },
-  {
-   "titulo": "Hepatocyte bile canalicular secretion: ABC transporters, bile salt export and cholestasis mechanisms",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-JavyDEn3fISH",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T10:46:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/hepatocyte-bile-canaliculus-secretion-transporters/"
-  },
-  {
-   "titulo": "Hepatic stellate cells: vitamin A storage, myofibroblast activation and liver fibrosis progression",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-t7F4YMSKujVc",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T10:18:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/hepatic-stellate-cell-vitamin-a-storage-fibrosis/"
-  },
-  {
-   "titulo": "The Dry Sand at the Shoreline: Landfall Thermal Bottleneck and Ampacity Audit of an Island Submarine Cable",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-n3LADpRdkWxI",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-29T17:59:41Z",
-   "url": "https://andradepsa.github.io/fly/articles/submarine-cable-landfall-dry-sand-thermal-bottleneck-ampacity-audit-physics/"
-  },
-  {
-   "titulo": "Water Before Noon in a Seedling Greenhouse: Pre-Noon Irrigation, Soil Heat Sink and Degree-Hours Above the Overheating Threshold",
-   "disciplina": "Physics",
-   "codigo": "Dragonfly-WLQ1k6i4tONC",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-29T17:52:15Z",
-   "url": "https://andradepsa.github.io/fly/articles/seedling-greenhouse-pre-noon-irrigation-soil-heat-sink-degree-hours-audit-physics/"
-  },
-  {
-   "titulo": "Luminous, Slow, Brave: Evaluative Adjectives, Scene Evidence and the Verdict Return in a Film Review",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-bH68bBpyAjE5",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-29T17:40:22Z",
-   "url": "https://andradepsa.github.io/fly/articles/film-review-adjective-evidence-scene-anchor-verdict-return-audit-portuguese/"
-  },
-  {
-   "titulo": "Local Democracy Reporting Service Journalists Negotiating Minority Administration Coalition Terms inside MP Surgery Waiting Rooms",
-   "disciplina": "Sociology",
-   "codigo": "Dragonfly-7uFhakNKB8Kt",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-26T19:20:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/local-democracy-reporting-service-journalists-negotiating-minority-administration-coalition-terms-in/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "referencias fora do tema": 46,
-  "tema similar/repetido": 66,
-  "page/JSON missing reference [3]": 1,
-  "page/JSON missing reference [4]": 1,
-  "ja publicado duplicado": 4,
-  "generation/LaTeX compilation failed (RuntimeError)": 3,
-  "content quality 100/100 barred (minimum 85 and every criteri": 4,
-  "page/JSON missing reference [5]": 1,
-  "page/JSON missing reference [7]": 1,
-  "page/JSON missing reference [8]": 1
+  "content quality 98/100 barred (minimum 85 and every criterio": 1,
+  "referencias fora do tema": 95,
+  "tema similar/repetido": 87,
+  "content quality 96/100 barred (minimum 85 and every criterio": 2,
+  "ja publicado duplicado": 1,
+  "generation/LaTeX compilation failed (RuntimeError)": 1,
+  "page/JSON missing reference [7]": 1
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
