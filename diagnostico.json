@@ -1,1 +1,365 @@
-{"generated_at":"2026-12-29T21:43:33Z","totals":{"chegou":26281,"fila":142,"publicado":26139,"aprovado_ultima":26,"reprovado_ultima":86},"disciplines":{"Mathematics":{"chegou":1356,"fila":15,"publicado":1341,"aprovado_ultima":3,"reprovado_ultima":8,"erro":""},"Portuguese":{"chegou":1928,"fila":13,"publicado":1915,"aprovado_ultima":6,"reprovado_ultima":6,"erro":""},"English":{"chegou":1765,"fila":10,"publicado":1755,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"Chemistry":{"chegou":1514,"fila":12,"publicado":1502,"aprovado_ultima":1,"reprovado_ultima":8,"erro":""},"Physics":{"chegou":1856,"fila":11,"publicado":1845,"aprovado_ultima":1,"reprovado_ultima":10,"erro":""},"History":{"chegou":2288,"fila":8,"publicado":2280,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Geography":{"chegou":1373,"fila":0,"publicado":1373,"aprovado_ultima":2,"reprovado_ultima":4,"erro":""},"Biology":{"chegou":3740,"fila":18,"publicado":3722,"aprovado_ultima":5,"reprovado_ultima":10,"erro":""},"Philosophy":{"chegou":2564,"fila":16,"publicado":2548,"aprovado_ultima":2,"reprovado_ultima":13,"erro":""},"Sociology":{"chegou":1467,"fila":10,"publicado":1457,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Literature":{"chegou":1615,"fila":6,"publicado":1609,"aprovado_ultima":1,"reprovado_ultima":2,"erro":""},"General Knowledge":{"chegou":1472,"fila":6,"publicado":1466,"aprovado_ultima":1,"reprovado_ultima":1,"erro":""},"Computer Science":{"chegou":1650,"fila":14,"publicado":1636,"aprovado_ultima":3,"reprovado_ultima":6,"erro":""},"Game":{"chegou":1693,"fila":3,"publicado":1690,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""}},"alerts":["Mathematics: 8 reprovado(s) na ultima rodada","Portuguese: 6 reprovado(s) na ultima rodada","English: 7 reprovado(s) na ultima rodada","Chemistry: 8 reprovado(s) na ultima rodada","Physics: 10 reprovado(s) na ultima rodada","History: 4 reprovado(s) na ultima rodada","Geography: 4 reprovado(s) na ultima rodada","Biology: 10 reprovado(s) na ultima rodada","Philosophy: 13 reprovado(s) na ultima rodada","Sociology: 4 reprovado(s) na ultima rodada","Literature: 2 reprovado(s) na ultima rodada","General Knowledge: 1 reprovado(s) na ultima rodada","Computer Science: 6 reprovado(s) na ultima rodada","Game: 3 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Opioid Tapering and Chronic Pain: Safety without Patient Abandonment","disciplina":"Philosophy","codigo":"Dragonfly-R3D2puWKROWV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T14:37:13Z","url":"https://andradepsa.github.io/fly/articles/opioid-tapering-chronic-pain-patient-abandonment/"},{"titulo":"Eccrine sweat duct sodium reabsorption by ENaC: salt conservation, cystic fibrosis sweat testing","disciplina":"Biology","codigo":"Dragonfly-uh78CJMyXwB9","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T10:52:00Z","url":"https://andradepsa.github.io/fly/articles/eccrine-sweat-duct-sodium-reabsorption-enac/"},{"titulo":"Leandro Gomes de Barros: The Cordel Poet Who Built a Market","disciplina":"Literature","codigo":"Dragonfly-sWOuVmmBosIQ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:42:00Z","url":"https://andradepsa.github.io/fly/articles/leandro-gomes-barros-cordel-founder/"},{"titulo":"All the Heroes Are Footnotes: The League of Extraordinary Gentlemen and Victorian Literature as Team Comic","disciplina":"Literature","codigo":"Dragonfly-cJPdjejzNaCk","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:43:00Z","url":"https://andradepsa.github.io/fly/articles/league-extraordinary-gentlemen-moore-literary-heroes-comic/"},{"titulo":"Gym Class Schedules in Portuguese: Levels, Booking and the Beginner at the Door","disciplina":"Portuguese","codigo":"Dragonfly-m3wRlmPjtkb0","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:31:00Z","url":"https://andradepsa.github.io/fly/articles/gym-class-schedule-grade-aulas-portuguese/"},{"titulo":"Video Recording Speaking Tasks in Self Assessment Portfolio Projects","disciplina":"English","codigo":"Dragonfly-l2Hufy8YScev","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/video-recording-speaking-tasks-in-self-assessment-portfolio-projects/"},{"titulo":"Bootloader Verified Boot Chains for Sewage Treatment Clarifier Sensor Polling Nodes","disciplina":"Computer Science","codigo":"Dragonfly-mcvSwpj6Q2zV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/bootloader-verified-boot-chains-for-sewage-treatment-clarifier-sensor-polling-nodes/"},{"titulo":"Learning Hunger: Masters and Service in Lazarillo de Tormes","disciplina":"Literature","codigo":"Dragonfly-s7GBOKK7reD6","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:00:00Z","url":"https://andradepsa.github.io/fly/articles/lazarillo-picaresque-hunger-masters-service/"},{"titulo":"Expander Graph Constructions and Verification protocols and reproducibility standards within Computer vision benchmarks","disciplina":"Mathematics","codigo":"Dragonfly-ZHy3fXIOmkkO","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T09:00:00Z","url":"https://andradepsa.github.io/fly/articles/expander-graph-constructions-and-verification-protocols-and-reproducibility-standards/"},{"titulo":"Heavy: Kiese Laymon Writes to His Mother from Mississippi","disciplina":"Literature","codigo":"Dragonfly-OWbnzEn5RJiK","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:25:04Z","url":"https://andradepsa.github.io/fly/articles/laymon-heavy-mississippi-mother/"},{"titulo":"Kriol in Guinea-Bissau: Creole Lingua Franca, Portuguese Schooling and Multilingual Nationhood","disciplina":"Portuguese","codigo":"Dragonfly-suMYOEKGwyXj","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:01:00Z","url":"https://andradepsa.github.io/fly/articles/guinea-bissau-kriol-portuguese-multilingual-nation/"},{"titulo":"Asymmetric Multiprocessing Core Assignment for Tidal Turbine Nacelle Controller Gateway Computers","disciplina":"Computer Science","codigo":"Dragonfly-pWL2e2GTVmNf","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/asymmetric-multiprocessing-core-assignment-for-tidal-turbine-nacelle-controller-gateway-computers/"}],"ok":false}
+{
+ "generated_at": "2026-12-29T21:41:30Z",
+ "totals": {
+  "chegou": 26366,
+  "fila": 227,
+  "publicado": 26139,
+  "aprovado_ultima": 19,
+  "reprovado_ultima": 70
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1366,
+   "fila": 25,
+   "publicado": 1341,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 5
+   }
+  },
+  "Portuguese": {
+   "chegou": 1939,
+   "fila": 24,
+   "publicado": 1915,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 97/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 7,
+    "referencias fora do tema": 6
+   }
+  },
+  "English": {
+   "chegou": 1772,
+   "fila": 17,
+   "publicado": 1755,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 1
+   }
+  },
+  "Chemistry": {
+   "chegou": 1522,
+   "fila": 20,
+   "publicado": 1502,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 18
+   }
+  },
+  "Physics": {
+   "chegou": 1866,
+   "fila": 21,
+   "publicado": 1845,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 14,
+    "referencias fora do tema": 3,
+    "content quality 100/100 barred (minimum 85 and every criteri": 1
+   }
+  },
+  "History": {
+   "chegou": 2292,
+   "fila": 12,
+   "publicado": 2280,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 3,
+    "content quality 100/100 barred (minimum 85 and every criteri": 1
+   }
+  },
+  "Geography": {
+   "chegou": 1378,
+   "fila": 5,
+   "publicado": 1373,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 7
+   }
+  },
+  "Biology": {
+   "chegou": 3753,
+   "fila": 31,
+   "publicado": 3722,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 7,
+    "generation/LaTeX compilation failed (RuntimeError)": 2
+   }
+  },
+  "Philosophy": {
+   "chegou": 2578,
+   "fila": 30,
+   "publicado": 2548,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 12,
+    "ja publicado duplicado": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1465,
+   "fila": 8,
+   "publicado": 1457,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 6
+   }
+  },
+  "Literature": {
+   "chegou": 1613,
+   "fila": 4,
+   "publicado": 1609,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 2
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1471,
+   "fila": 5,
+   "publicado": 1466,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3
+   }
+  },
+  "Computer Science": {
+   "chegou": 1657,
+   "fila": 21,
+   "publicado": 1636,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Game": {
+   "chegou": 1694,
+   "fila": 4,
+   "publicado": 1690,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 5
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 8 reprovado(s) na ultima rodada",
+  "Portuguese: 7 reprovado(s) na ultima rodada",
+  "English: 1 reprovado(s) na ultima rodada",
+  "Chemistry: 9 reprovado(s) na ultima rodada",
+  "Physics: 8 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Geography: 6 reprovado(s) na ultima rodada",
+  "Biology: 9 reprovado(s) na ultima rodada",
+  "Philosophy: 9 reprovado(s) na ultima rodada",
+  "Sociology: 4 reprovado(s) na ultima rodada",
+  "Literature: 2 reprovado(s) na ultima rodada",
+  "General Knowledge: 1 reprovado(s) na ultima rodada",
+  "Game: 4 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Opioid Tapering and Chronic Pain: Safety without Patient Abandonment",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-R3D2puWKROWV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:37:13Z",
+   "url": "https://andradepsa.github.io/fly/articles/opioid-tapering-chronic-pain-patient-abandonment/"
+  },
+  {
+   "titulo": "Eccrine sweat duct sodium reabsorption by ENaC: salt conservation, cystic fibrosis sweat testing",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-uh78CJMyXwB9",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T10:52:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/eccrine-sweat-duct-sodium-reabsorption-enac/"
+  },
+  {
+   "titulo": "Leandro Gomes de Barros: The Cordel Poet Who Built a Market",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-sWOuVmmBosIQ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:42:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/leandro-gomes-barros-cordel-founder/"
+  },
+  {
+   "titulo": "All the Heroes Are Footnotes: The League of Extraordinary Gentlemen and Victorian Literature as Team Comic",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-cJPdjejzNaCk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:43:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/league-extraordinary-gentlemen-moore-literary-heroes-comic/"
+  },
+  {
+   "titulo": "Gym Class Schedules in Portuguese: Levels, Booking and the Beginner at the Door",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-m3wRlmPjtkb0",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:31:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/gym-class-schedule-grade-aulas-portuguese/"
+  },
+  {
+   "titulo": "Video Recording Speaking Tasks in Self Assessment Portfolio Projects",
+   "disciplina": "English",
+   "codigo": "Dragonfly-l2Hufy8YScev",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/video-recording-speaking-tasks-in-self-assessment-portfolio-projects/"
+  },
+  {
+   "titulo": "Bootloader Verified Boot Chains for Sewage Treatment Clarifier Sensor Polling Nodes",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-mcvSwpj6Q2zV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/bootloader-verified-boot-chains-for-sewage-treatment-clarifier-sensor-polling-nodes/"
+  },
+  {
+   "titulo": "Learning Hunger: Masters and Service in Lazarillo de Tormes",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-s7GBOKK7reD6",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lazarillo-picaresque-hunger-masters-service/"
+  },
+  {
+   "titulo": "Expander Graph Constructions and Verification protocols and reproducibility standards within Computer vision benchmarks",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-ZHy3fXIOmkkO",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T09:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/expander-graph-constructions-and-verification-protocols-and-reproducibility-standards/"
+  },
+  {
+   "titulo": "Heavy: Kiese Laymon Writes to His Mother from Mississippi",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-OWbnzEn5RJiK",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:25:04Z",
+   "url": "https://andradepsa.github.io/fly/articles/laymon-heavy-mississippi-mother/"
+  },
+  {
+   "titulo": "Kriol in Guinea-Bissau: Creole Lingua Franca, Portuguese Schooling and Multilingual Nationhood",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-suMYOEKGwyXj",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:01:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/guinea-bissau-kriol-portuguese-multilingual-nation/"
+  },
+  {
+   "titulo": "Asymmetric Multiprocessing Core Assignment for Tidal Turbine Nacelle Controller Gateway Computers",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-pWL2e2GTVmNf",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/asymmetric-multiprocessing-core-assignment-for-tidal-turbine-nacelle-controller-gateway-computers/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 40,
+  "tema similar/repetido": 90,
+  "content quality 97/100 barred (minimum 85 and every criterio": 1,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "content quality 100/100 barred (minimum 85 and every criteri": 2,
+  "generation/LaTeX compilation failed (RuntimeError)": 2,
+  "ja publicado duplicado": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
