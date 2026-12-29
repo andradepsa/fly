@@ -1,1 +1,367 @@
-{"generated_at":"2026-12-29T17:28:44Z","totals":{"chegou":25623,"fila":43,"publicado":25580,"aprovado_ultima":13,"reprovado_ultima":60},"disciplines":{"Mathematics":{"chegou":1310,"fila":3,"publicado":1307,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Portuguese":{"chegou":1871,"fila":7,"publicado":1864,"aprovado_ultima":5,"reprovado_ultima":6,"erro":""},"English":{"chegou":1729,"fila":1,"publicado":1728,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Chemistry":{"chegou":1476,"fila":4,"publicado":1472,"aprovado_ultima":2,"reprovado_ultima":7,"erro":""},"Physics":{"chegou":1825,"fila":2,"publicado":1823,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"History":{"chegou":2251,"fila":1,"publicado":2250,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Geography":{"chegou":1348,"fila":1,"publicado":1347,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Biology":{"chegou":3648,"fila":6,"publicado":3642,"aprovado_ultima":3,"reprovado_ultima":6,"erro":""},"Philosophy":{"chegou":2468,"fila":5,"publicado":2463,"aprovado_ultima":3,"reprovado_ultima":7,"erro":""},"Sociology":{"chegou":1433,"fila":2,"publicado":1431,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Literature":{"chegou":1587,"fila":3,"publicado":1584,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"General Knowledge":{"chegou":1439,"fila":3,"publicado":1436,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Computer Science":{"chegou":1579,"fila":2,"publicado":1577,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Game":{"chegou":1659,"fila":3,"publicado":1656,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""}},"alerts":["Mathematics: 5 reprovado(s) na ultima rodada","Portuguese: 6 reprovado(s) na ultima rodada","English: 2 reprovado(s) na ultima rodada","Chemistry: 7 reprovado(s) na ultima rodada","Physics: 3 reprovado(s) na ultima rodada","History: 4 reprovado(s) na ultima rodada","Geography: 3 reprovado(s) na ultima rodada","Biology: 6 reprovado(s) na ultima rodada","Philosophy: 7 reprovado(s) na ultima rodada","Sociology: 3 reprovado(s) na ultima rodada","Literature: 5 reprovado(s) na ultima rodada","General Knowledge: 3 reprovado(s) na ultima rodada","Computer Science: 3 reprovado(s) na ultima rodada","Game: 3 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Eight Clicks in Ten Seconds: A Geiger Counter Background Window, Poisson Clustering and False-Alarm Audit","disciplina":"Physics","codigo":"Dragonfly-fnGoy69aSWqY","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T12:22:13Z","url":"https://andradepsa.github.io/fly/articles/geiger-counter-ten-second-background-window-poisson-false-alarm-audit-physics/"},{"titulo":"Forty-Four Hours in Clean Water: A Fast-and-Slow Compartment Audit of Microplastic Depuration in Oysters","disciplina":"Chemistry","codigo":"Dragonfly-vzuOcHt3lZEh","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T11:52:56Z","url":"https://andradepsa.github.io/fly/articles/oyster-depuration-forty-four-hour-microplastic-fast-slow-compartment-audit-chemistry/"},{"titulo":"Seventy-Five Percent of Twelve: A Twenty-Eight-Patient Remedy, a Surrogate Marker, and a Two-Week Definitive Headline","disciplina":"General Knowledge","codigo":"Dragonfly-7GPseFZYAPEv","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T11:52:45Z","url":"https://andradepsa.github.io/fly/articles/twenty-eight-patient-remedy-surrogate-marker-two-week-headline-audit/"},{"titulo":"Renaming a Class Wiki Page: Auditing Redirect Chains, Broken Internal Links and Reference Rot","disciplina":"Computer Science","codigo":"Dragonfly-BcoLABTb0GUd","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T11:52:10Z","url":"https://andradepsa.github.io/fly/articles/class-wiki-page-rename-redirect-chain-broken-internal-link-audit-computer-science/"},{"titulo":"Five or Eight from the Same Sediment: An Aluminium Normalisation and Background Choice Audit for River Heavy Metal Enrichment","disciplina":"Chemistry","codigo":"Dragonfly-zN4vYfn0WKsJ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T11:16:02Z","url":"https://andradepsa.github.io/fly/articles/river-sediment-heavy-metal-enrichment-aluminium-normalisation-background-choice-audit-chemistry/"},{"titulo":"The Lamp Went Dark, the Trail Stayed: Auditing Cached Location Residue after Permission Revocation","disciplina":"Computer Science","codigo":"Dragonfly-KxNjmBF6rAZh","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T10:33:20Z","url":"https://andradepsa.github.io/fly/articles/flashlight-cached-location-revocation-stale-fix-audit-computer-science/"},{"titulo":"Full Nets, Emptying Sea: Catch-per-Unit-Effort Hyperstability, Biomass Overestimation and Quota Error in a Schooling Fish Stock","disciplina":"Biology","codigo":"Dragonfly-yQj6qEOfXtYc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T10:31:12Z","url":"https://andradepsa.github.io/fly/articles/schooling-fish-cpue-hyperstability-biomass-overestimate-quota-audit/"},{"titulo":"Egg Cartons on a Bedroom Door: Perimeter Gap Area Budget and the Sealing First Isolation Audit","disciplina":"Physics","codigo":"Dragonfly-CJHUdKTXFs3U","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T10:30:00Z","url":"https://andradepsa.github.io/fly/articles/egg-carton-door-perimeter-gap-area-budget-sealing-first-audit-physics/"},{"titulo":"Court Line Paint Coverage Audited by Film Thickness, Volume Solids and Porous Concrete Absorption","disciplina":"Mathematics","codigo":"Dragonfly-Oaop41Y1E8EH","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T10:28:36Z","url":"https://andradepsa.github.io/fly/articles/court-line-paint-film-thickness-volume-solids-porous-concrete-coverage-audit-mathematics/"},{"titulo":"Equal Time, Unequal Hearing: A Persuasion-Token Threshold and Speaking-Order Audit of a Food-Truck Square Hearing Game","disciplina":"Game","codigo":"Dragonfly-TPX40xSaePl9","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T10:20:00Z","url":"https://andradepsa.github.io/fly/articles/food-truck-square-hearing-persuasion-token-threshold-order-audit-game/"},{"titulo":"The Zero Floor Forgives Early Penalties: A Path-Dependence Audit of the Score Variable in Games","disciplina":"Game","codigo":"Dragonfly-crHdGxjFT5pn","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T10:15:00Z","url":"https://andradepsa.github.io/fly/articles/score-variable-zero-floor-penalty-order-path-dependence-audit-game/"},{"titulo":"Beep at Every Threshold: Barcode Scan Refrains in an Ant Courier Fable","disciplina":"Literature","codigo":"Dragonfly-C0vVI7C27oRB","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-29T09:27:53Z","url":"https://andradepsa.github.io/fly/articles/ant-courier-fable-barcode-scan-beep-threshold-refrain-audit-literature/"}],"ok":false}
+{
+ "generated_at": "2026-12-29T17:27:22Z",
+ "totals": {
+  "chegou": 25640,
+  "fila": 60,
+  "publicado": 25580,
+  "aprovado_ultima": 19,
+  "reprovado_ultima": 55
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1313,
+   "fila": 6,
+   "publicado": 1307,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 10,
+    "referencias fora do tema": 3
+   }
+  },
+  "Portuguese": {
+   "chegou": 1868,
+   "fila": 4,
+   "publicado": 1864,
+   "aprovado_ultima": 5,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "PDF must be 10-15 pages": 2,
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 3
+   }
+  },
+  "English": {
+   "chegou": 1730,
+   "fila": 2,
+   "publicado": 1728,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 1
+   }
+  },
+  "Chemistry": {
+   "chegou": 1475,
+   "fila": 3,
+   "publicado": 1472,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 14,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "referencias fora do tema": 1
+   }
+  },
+  "Physics": {
+   "chegou": 1826,
+   "fila": 3,
+   "publicado": 1823,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 2
+   }
+  },
+  "History": {
+   "chegou": 2254,
+   "fila": 4,
+   "publicado": 2250,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "ja publicado duplicado": 2,
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 1
+   }
+  },
+  "Geography": {
+   "chegou": 1350,
+   "fila": 3,
+   "publicado": 1347,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3,
+    "referencias fora do tema": 1
+   }
+  },
+  "Biology": {
+   "chegou": 3653,
+   "fila": 11,
+   "publicado": 3642,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 1
+   }
+  },
+  "Philosophy": {
+   "chegou": 2476,
+   "fila": 13,
+   "publicado": 2463,
+   "aprovado_ultima": 5,
+   "reprovado_ultima": 11,
+   "erro": "",
+   "motivos_reprovacao": {
+    "page/JSON missing reference [6]": 1,
+    "referencias fora do tema": 10,
+    "tema similar/repetido": 6
+   }
+  },
+  "Sociology": {
+   "chegou": 1434,
+   "fila": 3,
+   "publicado": 1431,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3
+   }
+  },
+  "Literature": {
+   "chegou": 1585,
+   "fila": 1,
+   "publicado": 1584,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1437,
+   "fila": 1,
+   "publicado": 1436,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 4
+   }
+  },
+  "Computer Science": {
+   "chegou": 1580,
+   "fila": 3,
+   "publicado": 1577,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1
+   }
+  },
+  "Game": {
+   "chegou": 1659,
+   "fila": 3,
+   "publicado": 1656,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 4 reprovado(s) na ultima rodada",
+  "Portuguese: 6 reprovado(s) na ultima rodada",
+  "English: 1 reprovado(s) na ultima rodada",
+  "Chemistry: 7 reprovado(s) na ultima rodada",
+  "Physics: 2 reprovado(s) na ultima rodada",
+  "History: 3 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
+  "Biology: 4 reprovado(s) na ultima rodada",
+  "Philosophy: 11 reprovado(s) na ultima rodada",
+  "Sociology: 3 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
+  "General Knowledge: 3 reprovado(s) na ultima rodada",
+  "Computer Science: 1 reprovado(s) na ultima rodada",
+  "Game: 3 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Eight Clicks in Ten Seconds: A Geiger Counter Background Window, Poisson Clustering and False-Alarm Audit",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-fnGoy69aSWqY",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T12:22:13Z",
+   "url": "https://andradepsa.github.io/fly/articles/geiger-counter-ten-second-background-window-poisson-false-alarm-audit-physics/"
+  },
+  {
+   "titulo": "Forty-Four Hours in Clean Water: A Fast-and-Slow Compartment Audit of Microplastic Depuration in Oysters",
+   "disciplina": "Chemistry",
+   "codigo": "Dragonfly-vzuOcHt3lZEh",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T11:52:56Z",
+   "url": "https://andradepsa.github.io/fly/articles/oyster-depuration-forty-four-hour-microplastic-fast-slow-compartment-audit-chemistry/"
+  },
+  {
+   "titulo": "Seventy-Five Percent of Twelve: A Twenty-Eight-Patient Remedy, a Surrogate Marker, and a Two-Week Definitive Headline",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-7GPseFZYAPEv",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T11:52:45Z",
+   "url": "https://andradepsa.github.io/fly/articles/twenty-eight-patient-remedy-surrogate-marker-two-week-headline-audit/"
+  },
+  {
+   "titulo": "Renaming a Class Wiki Page: Auditing Redirect Chains, Broken Internal Links and Reference Rot",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-BcoLABTb0GUd",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T11:52:10Z",
+   "url": "https://andradepsa.github.io/fly/articles/class-wiki-page-rename-redirect-chain-broken-internal-link-audit-computer-science/"
+  },
+  {
+   "titulo": "Five or Eight from the Same Sediment: An Aluminium Normalisation and Background Choice Audit for River Heavy Metal Enrichment",
+   "disciplina": "Chemistry",
+   "codigo": "Dragonfly-zN4vYfn0WKsJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T11:16:02Z",
+   "url": "https://andradepsa.github.io/fly/articles/river-sediment-heavy-metal-enrichment-aluminium-normalisation-background-choice-audit-chemistry/"
+  },
+  {
+   "titulo": "The Lamp Went Dark, the Trail Stayed: Auditing Cached Location Residue after Permission Revocation",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-KxNjmBF6rAZh",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T10:33:20Z",
+   "url": "https://andradepsa.github.io/fly/articles/flashlight-cached-location-revocation-stale-fix-audit-computer-science/"
+  },
+  {
+   "titulo": "Full Nets, Emptying Sea: Catch-per-Unit-Effort Hyperstability, Biomass Overestimation and Quota Error in a Schooling Fish Stock",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-yQj6qEOfXtYc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T10:31:12Z",
+   "url": "https://andradepsa.github.io/fly/articles/schooling-fish-cpue-hyperstability-biomass-overestimate-quota-audit/"
+  },
+  {
+   "titulo": "Egg Cartons on a Bedroom Door: Perimeter Gap Area Budget and the Sealing First Isolation Audit",
+   "disciplina": "Physics",
+   "codigo": "Dragonfly-CJHUdKTXFs3U",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T10:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/egg-carton-door-perimeter-gap-area-budget-sealing-first-audit-physics/"
+  },
+  {
+   "titulo": "Court Line Paint Coverage Audited by Film Thickness, Volume Solids and Porous Concrete Absorption",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-Oaop41Y1E8EH",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T10:28:36Z",
+   "url": "https://andradepsa.github.io/fly/articles/court-line-paint-film-thickness-volume-solids-porous-concrete-coverage-audit-mathematics/"
+  },
+  {
+   "titulo": "Equal Time, Unequal Hearing: A Persuasion-Token Threshold and Speaking-Order Audit of a Food-Truck Square Hearing Game",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-TPX40xSaePl9",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T10:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/food-truck-square-hearing-persuasion-token-threshold-order-audit-game/"
+  },
+  {
+   "titulo": "The Zero Floor Forgives Early Penalties: A Path-Dependence Audit of the Score Variable in Games",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-crHdGxjFT5pn",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T10:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/score-variable-zero-floor-penalty-order-path-dependence-audit-game/"
+  },
+  {
+   "titulo": "Beep at Every Threshold: Barcode Scan Refrains in an Ant Courier Fable",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-C0vVI7C27oRB",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-29T09:27:53Z",
+   "url": "https://andradepsa.github.io/fly/articles/ant-courier-fable-barcode-scan-beep-threshold-refrain-audit-literature/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "tema similar/repetido": 54,
+  "referencias fora do tema": 34,
+  "PDF must be 10-15 pages": 2,
+  "content quality 96/100 barred (minimum 85 and every criterio": 1,
+  "generation/LaTeX compilation failed (RuntimeError)": 1,
+  "ja publicado duplicado": 2,
+  "page/JSON missing reference [6]": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
