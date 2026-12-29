@@ -44,7 +44,13 @@ def get(url):
 # INDICE-MARCA fly/.github/scripts/diagnostico.py#P02-main
 def main():
     try:
-        index=get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json")
+        # Virada 1GB (correcao 2026-12-29 andradepsageral2): ler o indice de
+        # todas as pastas centrais de volumes.json e usar o maior total,
+        # igual as estatisticas. Antes lia so a antiga dragonfly fixa e o
+        # publicado ficava parado em 24.534.
+        _vol=get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/volumes.json")
+        _pastas=(_vol.get("central") or {}).get("volumes") or ["dragonfly"]
+        index=max((get(f"https://raw.githubusercontent.com/andradepsa/{_p}/main/articles-index.json") for _p in _pastas),key=lambda _i:_i.get("total",0))
     except Exception as e:
         index={"by_discipline":{},"latest":[],"index_error":str(e)[:120]}
     by=index.get("by_discipline") or {}
