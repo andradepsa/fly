@@ -52,7 +52,9 @@ def main():
         _pastas=(_vol.get("central") or {}).get("volumes") or ["dragonfly"]
         _indices=[]
         for _p in _pastas:
-            try: _indices.append(get(f"https://raw.githubusercontent.com/andradepsa/{_p}/main/articles-index.json"))
+            try:
+                _i=get(f"https://raw.githubusercontent.com/andradepsa/{_p}/main/articles-index.json")
+                if isinstance(_i,dict) and _i.get("total"): _indices.append(_i)
             except Exception: pass  # pasta futura ainda sem indice, ignora
         index=max(_indices,key=lambda _i:_i.get("total",0))
     except Exception as e:
