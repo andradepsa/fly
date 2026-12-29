@@ -1,1 +1,372 @@
-{"generated_at":"2026-12-29T23:39:20Z","totals":{"chegou":26438,"fila":187,"publicado":26251,"aprovado_ultima":13,"reprovado_ultima":142},"disciplines":{"Mathematics":{"chegou":1355,"fila":11,"publicado":1344,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Portuguese":{"chegou":1944,"fila":14,"publicado":1930,"aprovado_ultima":0,"reprovado_ultima":1,"erro":""},"English":{"chegou":1798,"fila":36,"publicado":1762,"aprovado_ultima":7,"reprovado_ultima":35,"erro":""},"Chemistry":{"chegou":1543,"fila":40,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":14,"erro":""},"Physics":{"chegou":1855,"fila":8,"publicado":1847,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"History":{"chegou":2290,"fila":8,"publicado":2282,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Geography":{"chegou":1389,"fila":11,"publicado":1378,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Biology":{"chegou":3770,"fila":9,"publicado":3761,"aprovado_ultima":3,"reprovado_ultima":16,"erro":""},"Philosophy":{"chegou":2571,"fila":10,"publicado":2561,"aprovado_ultima":0,"reprovado_ultima":13,"erro":""},"Sociology":{"chegou":1469,"fila":7,"publicado":1462,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Literature":{"chegou":1634,"fila":15,"publicado":1619,"aprovado_ultima":1,"reprovado_ultima":10,"erro":""},"General Knowledge":{"chegou":1474,"fila":6,"publicado":1468,"aprovado_ultima":1,"reprovado_ultima":9,"erro":""},"Computer Science":{"chegou":1648,"fila":5,"publicado":1643,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Game":{"chegou":1698,"fila":7,"publicado":1691,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""}},"alerts":["Mathematics: 5 reprovado(s) na ultima rodada","Portuguese: 1 reprovado(s) na ultima rodada","English: 35 reprovado(s) na ultima rodada","Chemistry: 14 reprovado(s) na ultima rodada","Physics: 7 reprovado(s) na ultima rodada","History: 7 reprovado(s) na ultima rodada","Geography: 7 reprovado(s) na ultima rodada","Biology: 16 reprovado(s) na ultima rodada","Philosophy: 13 reprovado(s) na ultima rodada","Sociology: 6 reprovado(s) na ultima rodada","Literature: 10 reprovado(s) na ultima rodada","General Knowledge: 9 reprovado(s) na ultima rodada","Computer Science: 5 reprovado(s) na ultima rodada","Game: 7 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Water Privatisation and the Human Right to Water: Markets at the Tap","disciplina":"Philosophy","codigo":"Dragonfly-4P6nr5iih212","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T14:37:13Z","url":"https://andradepsa.github.io/fly/articles/water-privatisation-human-right-access/"},{"titulo":"Whale Watching and Disturbance: Marine Tourism at a Respectful Distance","disciplina":"Philosophy","codigo":"Dragonfly-WxVpk0NvNMUY","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T14:37:13Z","url":"https://andradepsa.github.io/fly/articles/whale-watching-disturbance-marine-tourism-ethics/"},{"titulo":"Vitamin K gamma-carboxylation of clotting factors: Gla proteins, warfarin action and bone osteocalcin","disciplina":"Biology","codigo":"Dragonfly-tudHXXsvakIu","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T11:16:00Z","url":"https://andradepsa.github.io/fly/articles/vitamin-k-gamma-carboxylation-clotting-factors/"},{"titulo":"Mayaca fluviatilis, the stream bogmoss: mat formation in slow streams","disciplina":"Biology","codigo":"Dragonfly-zp3CHT5jA13T","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T14:23:50Z","url":"https://andradepsa.github.io/fly/articles/mayaca-fluviatilis-stream-bogmoss-mat-formation-in/"},{"titulo":"Bubblegum corals build tree-like thickets in cold deep water","disciplina":"Biology","codigo":"Dragonfly-kKLBC1pZrzlx","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T13:49:22Z","url":"https://andradepsa.github.io/fly/articles/paragorgia-arborea-bubblegum-coral-deep-reefs/"},{"titulo":"Sevan trout decline as lake levels fall","disciplina":"Biology","codigo":"Dragonfly-oK560oSZdQe5","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T13:36:00Z","url":"https://andradepsa.github.io/fly/articles/lake-sevan-trout-endemic-fishery-water-level/"},{"titulo":"Oligodendrocyte precursor NG2 glia and neuron-glia synapses: remyelination reserve in adult brain","disciplina":"Biology","codigo":"Dragonfly-4lMVW9cIDKA8","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T11:30:00Z","url":"https://andradepsa.github.io/fly/articles/oligodendrocyte-precursor-ng2-glia-synapses/"},{"titulo":"Nerve growth factor TrkA signalling and sympathetic neuron survival: neurotrophin dependence","disciplina":"Biology","codigo":"Dragonfly-hUbCr88XdxSc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T11:26:00Z","url":"https://andradepsa.github.io/fly/articles/nerve-growth-factor-trka-sympathetic-survival/"},{"titulo":"Pantothenate and coenzyme A synthesis: acyl carrier function in fatty acid and energy metabolism","disciplina":"Biology","codigo":"Dragonfly-ohX8WliXRiQ7","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T11:14:00Z","url":"https://andradepsa.github.io/fly/articles/pantothenate-coenzyme-a-acyl-carrier-synthesis/"},{"titulo":"Molybdenum cofactor and sulfite oxidase: sulfur amino acid catabolism and neurological disease","disciplina":"Biology","codigo":"Dragonfly-RbN7OaYzxMXE","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T11:10:00Z","url":"https://andradepsa.github.io/fly/articles/molybdenum-cofactor-sulfite-oxidase-deficiency/"},{"titulo":"Pancreatic acinar zymogen granule secretion: enzyme packaging, calcium signalling and pancreatitis risk","disciplina":"Biology","codigo":"Dragonfly-X0Yt2dYqbLon","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T10:48:00Z","url":"https://andradepsa.github.io/fly/articles/pancreatic-acinar-zymogen-granule-secretion/"},{"titulo":"NEAT1 long noncoding RNA and paraspeckle assembly: nuclear bodies for RNA retention and stress response","disciplina":"Biology","codigo":"Dragonfly-uASxU81m4h4s","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T10:26:00Z","url":"https://andradepsa.github.io/fly/articles/long-noncoding-rna-neat1-paraspeckle-assembly/"}],"ok":false}
+{
+ "generated_at": "2026-12-29T23:37:10Z",
+ "totals": {
+  "chegou": 26541,
+  "fila": 290,
+  "publicado": 26251,
+  "aprovado_ultima": 8,
+  "reprovado_ultima": 154
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1355,
+   "fila": 11,
+   "publicado": 1344,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 4
+   }
+  },
+  "Portuguese": {
+   "chegou": 1944,
+   "fila": 14,
+   "publicado": 1930,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 1
+   }
+  },
+  "English": {
+   "chegou": 1840,
+   "fila": 78,
+   "publicado": 1762,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 100/100 barred (minimum 85 and every criteri": 1,
+    "ja publicado duplicado": 1,
+    "tema similar/repetido": 13
+   }
+  },
+  "Chemistry": {
+   "chegou": 1543,
+   "fila": 40,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 14,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 26
+   }
+  },
+  "Physics": {
+   "chegou": 1855,
+   "fila": 8,
+   "publicado": 1847,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 6
+   }
+  },
+  "History": {
+   "chegou": 2297,
+   "fila": 15,
+   "publicado": 2282,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "ja publicado duplicado": 2,
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 2
+   }
+  },
+  "Geography": {
+   "chegou": 1389,
+   "fila": 11,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 8,
+    "referencias fora do tema": 3
+   }
+  },
+  "Biology": {
+   "chegou": 3789,
+   "fila": 28,
+   "publicado": 3761,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 19,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 14,
+    "tema similar/repetido": 9,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Philosophy": {
+   "chegou": 2584,
+   "fila": 23,
+   "publicado": 2561,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 16,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 16,
+    "tema similar/repetido": 13,
+    "reference [3] year 1890 out of range": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1469,
+   "fila": 7,
+   "publicado": 1462,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 6
+   }
+  },
+  "Literature": {
+   "chegou": 1634,
+   "fila": 15,
+   "publicado": 1619,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3,
+    "referencias fora do tema": 6,
+    "PDF must be 10-15 pages": 1,
+    "PDF missing title": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1484,
+   "fila": 16,
+   "publicado": 1468,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 42,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 38,
+    "tema similar/repetido": 39
+   }
+  },
+  "Computer Science": {
+   "chegou": 1653,
+   "fila": 10,
+   "publicado": 1643,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 17,
+    "referencias fora do tema": 4
+   }
+  },
+  "Game": {
+   "chegou": 1705,
+   "fila": 14,
+   "publicado": 1691,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 11
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 5 reprovado(s) na ultima rodada",
+  "Portuguese: 1 reprovado(s) na ultima rodada",
+  "English: 7 reprovado(s) na ultima rodada",
+  "Chemistry: 14 reprovado(s) na ultima rodada",
+  "Physics: 7 reprovado(s) na ultima rodada",
+  "History: 6 reprovado(s) na ultima rodada",
+  "Geography: 7 reprovado(s) na ultima rodada",
+  "Biology: 19 reprovado(s) na ultima rodada",
+  "Philosophy: 16 reprovado(s) na ultima rodada",
+  "Sociology: 6 reprovado(s) na ultima rodada",
+  "Literature: 10 reprovado(s) na ultima rodada",
+  "General Knowledge: 42 reprovado(s) na ultima rodada",
+  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Game: 6 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Water Privatisation and the Human Right to Water: Markets at the Tap",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-4P6nr5iih212",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:37:13Z",
+   "url": "https://andradepsa.github.io/fly/articles/water-privatisation-human-right-access/"
+  },
+  {
+   "titulo": "Whale Watching and Disturbance: Marine Tourism at a Respectful Distance",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-WxVpk0NvNMUY",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:37:13Z",
+   "url": "https://andradepsa.github.io/fly/articles/whale-watching-disturbance-marine-tourism-ethics/"
+  },
+  {
+   "titulo": "Vitamin K gamma-carboxylation of clotting factors: Gla proteins, warfarin action and bone osteocalcin",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-tudHXXsvakIu",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T11:16:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/vitamin-k-gamma-carboxylation-clotting-factors/"
+  },
+  {
+   "titulo": "Mayaca fluviatilis, the stream bogmoss: mat formation in slow streams",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-zp3CHT5jA13T",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:23:50Z",
+   "url": "https://andradepsa.github.io/fly/articles/mayaca-fluviatilis-stream-bogmoss-mat-formation-in/"
+  },
+  {
+   "titulo": "Bubblegum corals build tree-like thickets in cold deep water",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-kKLBC1pZrzlx",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T13:49:22Z",
+   "url": "https://andradepsa.github.io/fly/articles/paragorgia-arborea-bubblegum-coral-deep-reefs/"
+  },
+  {
+   "titulo": "Sevan trout decline as lake levels fall",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-oK560oSZdQe5",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T13:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lake-sevan-trout-endemic-fishery-water-level/"
+  },
+  {
+   "titulo": "Oligodendrocyte precursor NG2 glia and neuron-glia synapses: remyelination reserve in adult brain",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-4lMVW9cIDKA8",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T11:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/oligodendrocyte-precursor-ng2-glia-synapses/"
+  },
+  {
+   "titulo": "Nerve growth factor TrkA signalling and sympathetic neuron survival: neurotrophin dependence",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-hUbCr88XdxSc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T11:26:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/nerve-growth-factor-trka-sympathetic-survival/"
+  },
+  {
+   "titulo": "Pantothenate and coenzyme A synthesis: acyl carrier function in fatty acid and energy metabolism",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-ohX8WliXRiQ7",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T11:14:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/pantothenate-coenzyme-a-acyl-carrier-synthesis/"
+  },
+  {
+   "titulo": "Molybdenum cofactor and sulfite oxidase: sulfur amino acid catabolism and neurological disease",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-RbN7OaYzxMXE",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T11:10:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/molybdenum-cofactor-sulfite-oxidase-deficiency/"
+  },
+  {
+   "titulo": "Pancreatic acinar zymogen granule secretion: enzyme packaging, calcium signalling and pancreatitis risk",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-X0Yt2dYqbLon",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T10:48:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/pancreatic-acinar-zymogen-granule-secretion/"
+  },
+  {
+   "titulo": "NEAT1 long noncoding RNA and paraspeckle assembly: nuclear bodies for RNA retention and stress response",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-uASxU81m4h4s",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T10:26:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/long-noncoding-rna-neat1-paraspeckle-assembly/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 103,
+  "tema similar/repetido": 158,
+  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "ja publicado duplicado": 3,
+  "generation/LaTeX compilation failed (RuntimeError)": 2,
+  "reference [3] year 1890 out of range": 1,
+  "PDF must be 10-15 pages": 1,
+  "PDF missing title": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
