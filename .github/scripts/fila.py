@@ -70,7 +70,9 @@ def main():
         _vol = get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/volumes.json")
         _indices = []
         for _p in (_vol.get("central") or {}).get("volumes") or ["dragonfly"]:
-            try: _indices.append(get(f"https://raw.githubusercontent.com/andradepsa/{_p}/main/articles-index.json"))
+            try:
+                _i = get(f"https://raw.githubusercontent.com/andradepsa/{_p}/main/articles-index.json")
+                if isinstance(_i, dict) and _i.get("total"): _indices.append(_i)
             except Exception: pass
         index = max(_indices, key=lambda _i: _i.get("total", 0))
     except Exception as e:
