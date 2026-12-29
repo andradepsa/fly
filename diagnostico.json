@@ -1,204 +1,309 @@
 {
- "generated_at": "2026-12-29T23:37:10Z",
+ "generated_at": "2026-12-29T23:48:21Z",
  "totals": {
-  "chegou": 26541,
-  "fila": 290,
-  "publicado": 26251,
-  "aprovado_ultima": 8,
-  "reprovado_ultima": 154
+  "chegou": 26472,
+  "fila": 213,
+  "publicado": 26259,
+  "aprovado_ultima": 10,
+  "reprovado_ultima": 143
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1355,
-   "fila": 11,
+   "chegou": 1357,
+   "fila": 13,
    "publicado": 1344,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 10,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 5,
-    "tema similar/repetido": 4
+    "tema similar/repetido": 7,
+    "referencias fora do tema": 7
    }
   },
   "Portuguese": {
-   "chegou": 1944,
-   "fila": 14,
+   "chegou": 1942,
+   "fila": 12,
    "publicado": 1930,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 1
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 17,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
    }
   },
   "English": {
-   "chegou": 1840,
-   "fila": 78,
-   "publicado": 1762,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "chegou": 1777,
+   "fila": 9,
+   "publicado": 1768,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 33,
    "erro": "",
    "motivos_reprovacao": {
-    "content quality 100/100 barred (minimum 85 and every criteri": 1,
-    "ja publicado duplicado": 1,
-    "tema similar/repetido": 13
+    "tema similar/repetido": 49,
+    "content quality 98/100 barred (minimum 85 and every criterio": 3,
+    "referencias fora do tema": 11
    }
   },
   "Chemistry": {
-   "chegou": 1543,
-   "fila": 40,
+   "chegou": 1565,
+   "fila": 62,
    "publicado": 1503,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 14,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 6,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 6,
-    "tema similar/repetido": 26
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 13
    }
   },
   "Physics": {
    "chegou": 1855,
    "fila": 8,
    "publicado": 1847,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 7,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 6
-   }
-  },
-  "History": {
-   "chegou": 2297,
-   "fila": 15,
-   "publicado": 2282,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 6,
-   "erro": "",
-   "motivos_reprovacao": {
-    "ja publicado duplicado": 2,
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 2
-   }
-  },
-  "Geography": {
-   "chegou": 1389,
-   "fila": 11,
-   "publicado": 1378,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 8,
-    "referencias fora do tema": 3
-   }
-  },
-  "Biology": {
-   "chegou": 3789,
-   "fila": 28,
-   "publicado": 3761,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 19,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 14,
-    "tema similar/repetido": 9,
-    "generation/LaTeX compilation failed (RuntimeError)": 1
-   }
-  },
-  "Philosophy": {
-   "chegou": 2584,
-   "fila": 23,
-   "publicado": 2561,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 16,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 16,
-    "tema similar/repetido": 13,
-    "reference [3] year 1890 out of range": 1
-   }
-  },
-  "Sociology": {
-   "chegou": 1469,
-   "fila": 7,
-   "publicado": 1462,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
-   "erro": "",
-   "motivos_reprovacao": {
-    "generation/LaTeX compilation failed (RuntimeError)": 1,
-    "referencias fora do tema": 5,
-    "tema similar/repetido": 6
-   }
-  },
-  "Literature": {
-   "chegou": 1634,
-   "fila": 15,
-   "publicado": 1619,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 10,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 3,
-    "referencias fora do tema": 6,
-    "PDF must be 10-15 pages": 1,
-    "PDF missing title": 1
-   }
-  },
-  "General Knowledge": {
-   "chegou": 1484,
-   "fila": 16,
-   "publicado": 1468,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 42,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 38,
-    "tema similar/repetido": 39
-   }
-  },
-  "Computer Science": {
-   "chegou": 1653,
-   "fila": 10,
-   "publicado": 1643,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 17,
+    "tema similar/repetido": 11,
+    "referencias fora do tema": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "History": {
+   "chegou": 2290,
+   "fila": 8,
+   "publicado": 2282,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7,
     "referencias fora do tema": 4
    }
   },
-  "Game": {
-   "chegou": 1705,
-   "fila": 14,
-   "publicado": 1691,
+  "Geography": {
+   "chegou": 1384,
+   "fila": 6,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 11,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 18
+   }
+  },
+  "Biology": {
+   "chegou": 3767,
+   "fila": 4,
+   "publicado": 3763,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 12,
+   "erro": "",
+   "motivos_reprovacao": {
+    "page/JSON missing reference [10]": 1,
+    "tema similar/repetido": 14,
+    "referencias fora do tema": 7
+   }
+  },
+  "Philosophy": {
+   "chegou": 2569,
+   "fila": 8,
+   "publicado": 2561,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 13
+   }
+  },
+  "Sociology": {
+   "chegou": 1470,
+   "fila": 8,
+   "publicado": 1462,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 8,
+    "Theoretical Background must cite at least 2 distinct recogni": 1
+   }
+  },
+  "Literature": {
+   "chegou": 1629,
+   "fila": 10,
+   "publicado": 1619,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 15,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 9,
+    "PDF missing title": 2,
+    "PDF must be 10-15 pages": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1475,
+   "fila": 7,
+   "publicado": 1468,
    "aprovado_ultima": 0,
    "reprovado_ultima": 6,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 11
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 4
+   }
+  },
+  "Computer Science": {
+   "chegou": 1693,
+   "fila": 50,
+   "publicado": 1643,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 6
+   }
+  },
+  "Game": {
+   "chegou": 1699,
+   "fila": 8,
+   "publicado": 1691,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 10
    }
   }
  },
  "alerts": [
-  "Mathematics: 5 reprovado(s) na ultima rodada",
-  "Portuguese: 1 reprovado(s) na ultima rodada",
-  "English: 7 reprovado(s) na ultima rodada",
-  "Chemistry: 14 reprovado(s) na ultima rodada",
-  "Physics: 7 reprovado(s) na ultima rodada",
-  "History: 6 reprovado(s) na ultima rodada",
-  "Geography: 7 reprovado(s) na ultima rodada",
-  "Biology: 19 reprovado(s) na ultima rodada",
-  "Philosophy: 16 reprovado(s) na ultima rodada",
+  "Mathematics: 10 reprovado(s) na ultima rodada",
+  "Portuguese: 9 reprovado(s) na ultima rodada",
+  "English: 33 reprovado(s) na ultima rodada",
+  "Chemistry: 6 reprovado(s) na ultima rodada",
+  "Physics: 8 reprovado(s) na ultima rodada",
+  "History: 7 reprovado(s) na ultima rodada",
+  "Geography: 11 reprovado(s) na ultima rodada",
+  "Biology: 12 reprovado(s) na ultima rodada",
+  "Philosophy: 10 reprovado(s) na ultima rodada",
   "Sociology: 6 reprovado(s) na ultima rodada",
-  "Literature: 10 reprovado(s) na ultima rodada",
-  "General Knowledge: 42 reprovado(s) na ultima rodada",
-  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Literature: 15 reprovado(s) na ultima rodada",
+  "General Knowledge: 6 reprovado(s) na ultima rodada",
+  "Computer Science: 4 reprovado(s) na ultima rodada",
   "Game: 6 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Reported and Grammar in Extension Programmes: Ethics And Responsibility",
+   "disciplina": "English",
+   "codigo": "Dragonfly-aLMCUnf0mEvq",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-reported-grammar-extension-programmes-ethics-and-responsibility-152542/"
+  },
+  {
+   "titulo": "Biography Writing Profiles in Magazine Feature Article Introductions",
+   "disciplina": "English",
+   "codigo": "Dragonfly-31HqHRXiukfS",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/biography-writing-profiles-in-magazine-feature-article-introductions/"
+  },
+  {
+   "titulo": "English Business Meetings Multinational in Remote Team Video Calls",
+   "disciplina": "English",
+   "codigo": "Dragonfly-lLbruhEQAeJA",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-business-meetings-multinational-in-remote-team-video-calls/"
+  },
+  {
+   "titulo": "English Food Culture Restaurants in Global City Dining Scenes",
+   "disciplina": "English",
+   "codigo": "Dragonfly-LbeBJRZ4Pngk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-food-culture-restaurants-in-global-city-dining-scenes/"
+  },
+  {
+   "titulo": "Reading Aloud Pairs in Fluency Building Classroom Routines",
+   "disciplina": "English",
+   "codigo": "Dragonfly-E2sTd8zF8Jxg",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/reading-aloud-pairs-in-fluency-building-classroom-routines/"
+  },
+  {
+   "titulo": "Travel Vocabulary Itinerary Delay Cancellation in Airline App Notifications",
+   "disciplina": "English",
+   "codigo": "Dragonfly-LXsGtPjPFQ7Y",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/travel-vocabulary-itinerary-delay-cancellation-in-airline-app-notifications/"
+  },
+  {
+   "titulo": "Xyris difformis, the bog yellow-eyed grass: brief daily flowering in bogs",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-O4eIfxnulcF8",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:29:50Z",
+   "url": "https://andradepsa.github.io/fly/articles/xyris-difformis-bog-yellow-eyed-grass-brief-daily-flowering/"
+  },
+  {
+   "titulo": "Zinc finger transcription factors: modular DNA recognition, KRAB repression and genome engineering",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-VmbRkzTPVqdt",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T10:32:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/zinc-finger-transcription-factor-dna-binding/"
+  },
   {
    "titulo": "Water Privatisation and the Human Right to Water: Markets at the Tap",
    "disciplina": "Philosophy",
@@ -250,123 +355,20 @@
    ],
    "publicado_em": "2026-12-23T14:23:50Z",
    "url": "https://andradepsa.github.io/fly/articles/mayaca-fluviatilis-stream-bogmoss-mat-formation-in/"
-  },
-  {
-   "titulo": "Bubblegum corals build tree-like thickets in cold deep water",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-kKLBC1pZrzlx",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T13:49:22Z",
-   "url": "https://andradepsa.github.io/fly/articles/paragorgia-arborea-bubblegum-coral-deep-reefs/"
-  },
-  {
-   "titulo": "Sevan trout decline as lake levels fall",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-oK560oSZdQe5",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T13:36:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/lake-sevan-trout-endemic-fishery-water-level/"
-  },
-  {
-   "titulo": "Oligodendrocyte precursor NG2 glia and neuron-glia synapses: remyelination reserve in adult brain",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-4lMVW9cIDKA8",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T11:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/oligodendrocyte-precursor-ng2-glia-synapses/"
-  },
-  {
-   "titulo": "Nerve growth factor TrkA signalling and sympathetic neuron survival: neurotrophin dependence",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-hUbCr88XdxSc",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T11:26:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/nerve-growth-factor-trka-sympathetic-survival/"
-  },
-  {
-   "titulo": "Pantothenate and coenzyme A synthesis: acyl carrier function in fatty acid and energy metabolism",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-ohX8WliXRiQ7",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T11:14:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/pantothenate-coenzyme-a-acyl-carrier-synthesis/"
-  },
-  {
-   "titulo": "Molybdenum cofactor and sulfite oxidase: sulfur amino acid catabolism and neurological disease",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-RbN7OaYzxMXE",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T11:10:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/molybdenum-cofactor-sulfite-oxidase-deficiency/"
-  },
-  {
-   "titulo": "Pancreatic acinar zymogen granule secretion: enzyme packaging, calcium signalling and pancreatitis risk",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-X0Yt2dYqbLon",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T10:48:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/pancreatic-acinar-zymogen-granule-secretion/"
-  },
-  {
-   "titulo": "NEAT1 long noncoding RNA and paraspeckle assembly: nuclear bodies for RNA retention and stress response",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-uASxU81m4h4s",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T10:26:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/long-noncoding-rna-neat1-paraspeckle-assembly/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "referencias fora do tema": 103,
-  "tema similar/repetido": 158,
-  "content quality 100/100 barred (minimum 85 and every criteri": 1,
-  "ja publicado duplicado": 3,
-  "generation/LaTeX compilation failed (RuntimeError)": 2,
-  "reference [3] year 1890 out of range": 1,
-  "PDF must be 10-15 pages": 1,
-  "PDF missing title": 1
+  "tema similar/repetido": 186,
+  "referencias fora do tema": 71,
+  "generation/LaTeX compilation failed (RuntimeError)": 1,
+  "content quality 98/100 barred (minimum 85 and every criterio": 3,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "page/JSON missing reference [10]": 1,
+  "Theoretical Background must cite at least 2 distinct recogni": 1,
+  "PDF missing title": 2,
+  "PDF must be 10-15 pages": 1
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }

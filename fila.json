@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-29T23:37:10Z",
+ "generated_at": "2026-12-29T23:48:21Z",
  "disciplines": {
   "Mathematics": {
-   "chegou": 1355,
-   "fila": 11,
+   "chegou": 1357,
+   "fila": 13,
    "publicado": 1344,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1944,
-   "fila": 14,
+   "chegou": 1942,
+   "fila": 12,
    "publicado": 1930,
    "erro": ""
   },
   "English": {
-   "chegou": 1840,
-   "fila": 78,
-   "publicado": 1762,
+   "chegou": 1777,
+   "fila": 9,
+   "publicado": 1768,
    "erro": ""
   },
   "Chemistry": {
-   "chegou": 1543,
-   "fila": 40,
+   "chegou": 1565,
+   "fila": 62,
    "publicado": 1503,
    "erro": ""
   },
@@ -32,63 +32,63 @@
    "erro": ""
   },
   "History": {
-   "chegou": 2297,
-   "fila": 15,
+   "chegou": 2290,
+   "fila": 8,
    "publicado": 2282,
    "erro": ""
   },
   "Geography": {
-   "chegou": 1389,
-   "fila": 11,
+   "chegou": 1384,
+   "fila": 6,
    "publicado": 1378,
    "erro": ""
   },
   "Biology": {
-   "chegou": 3789,
-   "fila": 28,
-   "publicado": 3761,
+   "chegou": 3767,
+   "fila": 4,
+   "publicado": 3763,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2584,
-   "fila": 23,
+   "chegou": 2569,
+   "fila": 8,
    "publicado": 2561,
    "erro": ""
   },
   "Sociology": {
-   "chegou": 1469,
-   "fila": 7,
+   "chegou": 1470,
+   "fila": 8,
    "publicado": 1462,
    "erro": ""
   },
   "Literature": {
-   "chegou": 1634,
-   "fila": 15,
+   "chegou": 1629,
+   "fila": 10,
    "publicado": 1619,
    "erro": ""
   },
   "General Knowledge": {
-   "chegou": 1484,
-   "fila": 16,
+   "chegou": 1475,
+   "fila": 7,
    "publicado": 1468,
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1653,
-   "fila": 10,
+   "chegou": 1693,
+   "fila": 50,
    "publicado": 1643,
    "erro": ""
   },
   "Game": {
-   "chegou": 1705,
-   "fila": 14,
+   "chegou": 1699,
+   "fila": 8,
    "publicado": 1691,
    "erro": ""
   }
  },
  "totals": {
-  "chegou": 26541,
-  "fila": 290,
-  "publicado": 26251
+  "chegou": 26472,
+  "fila": 213,
+  "publicado": 26259
  }
 }
