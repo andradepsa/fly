@@ -65,7 +65,14 @@ def get(url):
 # INDICE-MARCA fly/.github/scripts/fila.py#P02-main
 def main():
     try:
-        index = get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/articles-index.json")
+        # Virada 1GB (correcao 2026-12-29 andradepsageral2): maior total
+        # entre as pastas centrais de volumes.json, nao so a antiga fixa.
+        _vol = get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/volumes.json")
+        _indices = []
+        for _p in (_vol.get("central") or {}).get("volumes") or ["dragonfly"]:
+            try: _indices.append(get(f"https://raw.githubusercontent.com/andradepsa/{_p}/main/articles-index.json"))
+            except Exception: pass
+        index = max(_indices, key=lambda _i: _i.get("total", 0))
     except Exception as e:
         index = {"by_discipline": {}, "index_error": str(e)[:120]}
     by = index.get("by_discipline") or {}
