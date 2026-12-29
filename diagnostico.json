@@ -1,1 +1,350 @@
-{"generated_at":"2026-12-28T23:55:52Z","totals":{"chegou":24632,"fila":98,"publicado":24534,"aprovado_ultima":3,"reprovado_ultima":60},"disciplines":{"Mathematics":{"chegou":1252,"fila":13,"publicado":1239,"aprovado_ultima":0,"reprovado_ultima":12,"erro":""},"Portuguese":{"chegou":1802,"fila":7,"publicado":1795,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"English":{"chegou":1626,"fila":6,"publicado":1620,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Chemistry":{"chegou":1420,"fila":7,"publicado":1413,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Physics":{"chegou":1790,"fila":2,"publicado":1788,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"History":{"chegou":2187,"fila":4,"publicado":2183,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Geography":{"chegou":1306,"fila":6,"publicado":1300,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Biology":{"chegou":3462,"fila":7,"publicado":3455,"aprovado_ultima":2,"reprovado_ultima":8,"erro":""},"Philosophy":{"chegou":2312,"fila":7,"publicado":2305,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Sociology":{"chegou":1396,"fila":6,"publicado":1390,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Literature":{"chegou":1547,"fila":7,"publicado":1540,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"General Knowledge":{"chegou":1404,"fila":10,"publicado":1394,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Computer Science":{"chegou":1519,"fila":9,"publicado":1510,"aprovado_ultima":1,"reprovado_ultima":8,"erro":""},"Game":{"chegou":1609,"fila":7,"publicado":1602,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""}},"alerts":["Mathematics: 12 reprovado(s) na ultima rodada","Physics: 2 reprovado(s) na ultima rodada","History: 6 reprovado(s) na ultima rodada","Geography: 2 reprovado(s) na ultima rodada","Biology: 8 reprovado(s) na ultima rodada","Philosophy: 2 reprovado(s) na ultima rodada","Literature: 9 reprovado(s) na ultima rodada","General Knowledge: 2 reprovado(s) na ultima rodada","Computer Science: 8 reprovado(s) na ultima rodada","Game: 9 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Puzzle and Platforming in Teacher Training: Technology And Mediation","disciplina":"Game","codigo":"Dragonfly-pOBqUl0g6nf6","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/game-puzzle-platforming-teacher-training-technology-and-mediation-455/"},{"titulo":"ZIP8 manganese import and glycosylation enzyme metal supply","disciplina":"Biology","codigo":"Dragonfly-xOHI3DwT5XqS","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T23:30:01Z","url":"https://andradepsa.github.io/fly/articles/zip8-slc39a8-manganese-import-glycosylation-metal-supply/"},{"titulo":"ZIP4 zinc absorption in enterocytes and acrodermatitis enteropathica","disciplina":"Biology","codigo":"Dragonfly-t0vN2A9ILMSJ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T20:30:00Z","url":"https://andradepsa.github.io/fly/articles/zip4-zinc-absorption-enterocytes/"},{"titulo":"Voting at Sixteen: Maturity, Representation and Political Habit","disciplina":"Philosophy","codigo":"Dragonfly-HAzf7ZuCVwL9","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T17:57:03Z","url":"https://andradepsa.github.io/fly/articles/youth-voting-age-sixteen-representation/"},{"titulo":"Change Feed Consumer Checkpointing for Rail Yard Wagon Movement Histories","disciplina":"Computer Science","codigo":"Dragonfly-fLamj7uBZYqi","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/change-feed-consumer-checkpointing-for-rail-yard-wagon-movement-histories/"},{"titulo":"Zebra danio ecology, active shoaling near the water surface and conservation in fresh waters of South Asia","disciplina":"Biology","codigo":"Dragonfly-3ocuV9oaCzRp","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T20:49:53Z","url":"https://andradepsa.github.io/fly/articles/zebra-danio-active-shoaling-near-the-water-surface-slow-streams-rice-fields-and-floodplain-pool/"},{"titulo":"Zebra shark: juvenile striping, egg-case nurseries and reef-flat foraging","disciplina":"Biology","codigo":"Dragonfly-wgsuNO9B5a6w","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T17:30:00Z","url":"https://andradepsa.github.io/fly/articles/zebra-shark-juvenile-striping-reef-flat-foraging/"},{"titulo":"Vocabulary and Modality in Extension Programmes: Technology And Mediation","disciplina":"Portuguese","codigo":"Dragonfly-R57LSx5Dj9V9","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715/"},{"titulo":"Feedback and Puzzle in Urban Neighbourhoods: Ethics And Responsibility","disciplina":"Game","codigo":"Dragonfly-VQK2t9MZIiuf","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/game-feedback-puzzle-urban-neighbourhoods-ethics-and-responsibility-442/"},{"titulo":"Metaphysics and Justice in University Classrooms: Curriculum And Progression","disciplina":"Philosophy","codigo":"Dragonfly-7TqMcmovN1qX","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730/"},{"titulo":"Jingle and Sung Advertising: Moves and Reader Expectations","disciplina":"Portuguese","codigo":"Dragonfly-cZv3jaXTTzFf","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/jingle-and-sung-advertising-moves-and-reader-expectations/"},{"titulo":"Meaning Networks around Manga da Camisa and Manga da Fruteira","disciplina":"Portuguese","codigo":"Dragonfly-NsZoOsAGbzwt","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/meaning-networks-around-manga-da-camisa-and-manga-da-fruteira/"}],"ok":false}
+{
+ "generated_at": "2026-12-28T23:56:55Z",
+ "totals": {
+  "chegou": 24654,
+  "fila": 120,
+  "publicado": 24534,
+  "aprovado_ultima": 3,
+  "reprovado_ultima": 64
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1255,
+   "fila": 16,
+   "publicado": 1239,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 12,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 11,
+    "tema similar/repetido": 17
+   }
+  },
+  "Portuguese": {
+   "chegou": 1801,
+   "fila": 6,
+   "publicado": 1795,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "English": {
+   "chegou": 1628,
+   "fila": 8,
+   "publicado": 1620,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Chemistry": {
+   "chegou": 1422,
+   "fila": 9,
+   "publicado": 1413,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Physics": {
+   "chegou": 1792,
+   "fila": 4,
+   "publicado": 1788,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3
+   }
+  },
+  "History": {
+   "chegou": 2189,
+   "fila": 6,
+   "publicado": 2183,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 5,
+    "ja publicado duplicado": 3,
+    "content quality 100/100 barred (minimum 85 and every criteri": 1,
+    "referencias fora do tema": 1
+   }
+  },
+  "Geography": {
+   "chegou": 1308,
+   "fila": 8,
+   "publicado": 1300,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 2
+   }
+  },
+  "Biology": {
+   "chegou": 3464,
+   "fila": 9,
+   "publicado": 3455,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 16,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "Philosophy": {
+   "chegou": 2314,
+   "fila": 9,
+   "publicado": 2305,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 3
+   }
+  },
+  "Sociology": {
+   "chegou": 1399,
+   "fila": 9,
+   "publicado": 1390,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Literature": {
+   "chegou": 1549,
+   "fila": 9,
+   "publicado": 1540,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 3
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1400,
+   "fila": 6,
+   "publicado": 1394,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 6
+   }
+  },
+  "Computer Science": {
+   "chegou": 1522,
+   "fila": 12,
+   "publicado": 1510,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 12,
+    "referencias fora do tema": 6,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "Game": {
+   "chegou": 1611,
+   "fila": 9,
+   "publicado": 1602,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 12
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 12 reprovado(s) na ultima rodada",
+  "Physics: 2 reprovado(s) na ultima rodada",
+  "History: 6 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
+  "Biology: 8 reprovado(s) na ultima rodada",
+  "Philosophy: 2 reprovado(s) na ultima rodada",
+  "Literature: 9 reprovado(s) na ultima rodada",
+  "General Knowledge: 6 reprovado(s) na ultima rodada",
+  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Game: 9 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Puzzle and Platforming in Teacher Training: Technology And Mediation",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-pOBqUl0g6nf6",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/game-puzzle-platforming-teacher-training-technology-and-mediation-455/"
+  },
+  {
+   "titulo": "ZIP8 manganese import and glycosylation enzyme metal supply",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-xOHI3DwT5XqS",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T23:30:01Z",
+   "url": "https://andradepsa.github.io/fly/articles/zip8-slc39a8-manganese-import-glycosylation-metal-supply/"
+  },
+  {
+   "titulo": "ZIP4 zinc absorption in enterocytes and acrodermatitis enteropathica",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-t0vN2A9ILMSJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T20:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/zip4-zinc-absorption-enterocytes/"
+  },
+  {
+   "titulo": "Voting at Sixteen: Maturity, Representation and Political Habit",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-HAzf7ZuCVwL9",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T17:57:03Z",
+   "url": "https://andradepsa.github.io/fly/articles/youth-voting-age-sixteen-representation/"
+  },
+  {
+   "titulo": "Change Feed Consumer Checkpointing for Rail Yard Wagon Movement Histories",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-fLamj7uBZYqi",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/change-feed-consumer-checkpointing-for-rail-yard-wagon-movement-histories/"
+  },
+  {
+   "titulo": "Zebra danio ecology, active shoaling near the water surface and conservation in fresh waters of South Asia",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-3ocuV9oaCzRp",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T20:49:53Z",
+   "url": "https://andradepsa.github.io/fly/articles/zebra-danio-active-shoaling-near-the-water-surface-slow-streams-rice-fields-and-floodplain-pool/"
+  },
+  {
+   "titulo": "Zebra shark: juvenile striping, egg-case nurseries and reef-flat foraging",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-wgsuNO9B5a6w",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T17:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/zebra-shark-juvenile-striping-reef-flat-foraging/"
+  },
+  {
+   "titulo": "Vocabulary and Modality in Extension Programmes: Technology And Mediation",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-R57LSx5Dj9V9",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/portuguese-vocabulary-modality-extension-programmes-technology-and-mediation-715/"
+  },
+  {
+   "titulo": "Feedback and Puzzle in Urban Neighbourhoods: Ethics And Responsibility",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-VQK2t9MZIiuf",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/game-feedback-puzzle-urban-neighbourhoods-ethics-and-responsibility-442/"
+  },
+  {
+   "titulo": "Metaphysics and Justice in University Classrooms: Curriculum And Progression",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-7TqMcmovN1qX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/philosophy-metaphysics-justice-university-classrooms-curriculum-and-progression-730/"
+  },
+  {
+   "titulo": "Jingle and Sung Advertising: Moves and Reader Expectations",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-cZv3jaXTTzFf",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/jingle-and-sung-advertising-moves-and-reader-expectations/"
+  },
+  {
+   "titulo": "Meaning Networks around Manga da Camisa and Manga da Fruteira",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-NsZoOsAGbzwt",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/meaning-networks-around-manga-da-camisa-and-manga-da-fruteira/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 41,
+  "tema similar/repetido": 79,
+  "ja publicado duplicado": 3,
+  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "content quality 98/100 barred (minimum 85 and every criterio": 2
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
