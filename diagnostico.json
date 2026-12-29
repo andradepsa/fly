@@ -1,1 +1,368 @@
-{"generated_at":"2026-12-29T23:16:25Z","totals":{"chegou":26536,"fila":301,"publicado":26235,"aprovado_ultima":5,"reprovado_ultima":88},"disciplines":{"Mathematics":{"chegou":1359,"fila":15,"publicado":1344,"aprovado_ultima":1,"reprovado_ultima":10,"erro":""},"Portuguese":{"chegou":1939,"fila":10,"publicado":1929,"aprovado_ultima":1,"reprovado_ultima":5,"erro":""},"English":{"chegou":1769,"fila":7,"publicado":1762,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Chemistry":{"chegou":1526,"fila":23,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Physics":{"chegou":1862,"fila":15,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"History":{"chegou":2296,"fila":14,"publicado":2282,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Geography":{"chegou":1396,"fila":18,"publicado":1378,"aprovado_ultima":1,"reprovado_ultima":6,"erro":""},"Biology":{"chegou":3820,"fila":71,"publicado":3749,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Philosophy":{"chegou":2587,"fila":28,"publicado":2559,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Sociology":{"chegou":1467,"fila":5,"publicado":1462,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Literature":{"chegou":1637,"fila":19,"publicado":1618,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"General Knowledge":{"chegou":1510,"fila":42,"publicado":1468,"aprovado_ultima":1,"reprovado_ultima":8,"erro":""},"Computer Science":{"chegou":1661,"fila":18,"publicado":1643,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Game":{"chegou":1707,"fila":16,"publicado":1691,"aprovado_ultima":1,"reprovado_ultima":5,"erro":""}},"alerts":["Mathematics: 10 reprovado(s) na ultima rodada","Portuguese: 5 reprovado(s) na ultima rodada","English: 4 reprovado(s) na ultima rodada","Chemistry: 6 reprovado(s) na ultima rodada","Physics: 8 reprovado(s) na ultima rodada","History: 7 reprovado(s) na ultima rodada","Geography: 6 reprovado(s) na ultima rodada","Biology: 5 reprovado(s) na ultima rodada","Philosophy: 7 reprovado(s) na ultima rodada","Sociology: 4 reprovado(s) na ultima rodada","Literature: 5 reprovado(s) na ultima rodada","General Knowledge: 8 reprovado(s) na ultima rodada","Computer Science: 8 reprovado(s) na ultima rodada","Game: 5 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Population and Inequality in Secondary Schools: Collaboration And Dialogue","disciplina":"Geography","codigo":"Dragonfly-X2HDjLsYNxYo","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/geography-population-inequality-secondary-schools-collaboration-and-dialogue-8906465/"},{"titulo":"Design and Feedback in Online Courses: Future Directions","disciplina":"Game","codigo":"Dragonfly-jKtceukYKAeZ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/game-design-feedback-online-courses-future-directions-74354528/"},{"titulo":"Heavy Noun Phrase Shift in Portuguese: Postposing Long Objects for Balance","disciplina":"Portuguese","codigo":"Dragonfly-M2c8v2SXe4og","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T17:08:00Z","url":"https://andradepsa.github.io/fly/articles/heavy-noun-phrase-shift-portuguese-object-postposing/"},{"titulo":"Four Hours on the Machine: The Haemodialysis Session Record","disciplina":"Portuguese","codigo":"Dragonfly-siZ0JPX33177","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/hemodialysis-session-ficha-hemodialise-portuguese/"},{"titulo":"Heritage Voices: Portuguese Pronunciation in the United States","disciplina":"Portuguese","codigo":"Dragonfly-R6Ymhc9YEvY7","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/heritage-portuguese-pronunciation-united-states/"},{"titulo":"Probably, Possibly, Clearly: Calibrating Hedging in Academic Prose","disciplina":"Portuguese","codigo":"Dragonfly-dMTedgRLPL7S","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T10:24:00Z","url":"https://andradepsa.github.io/fly/articles/hedging-calibration-academic-verbs-portuguese/"},{"titulo":"Ruminococcus bacteria unlock resistant starch for gut communities","disciplina":"Biology","codigo":"Dragonfly-40DNdHeGugfp","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T14:27:22Z","url":"https://andradepsa.github.io/fly/articles/ruminococcus-bromii-resistant-starch-keystone-gut/"},{"titulo":"Postsynaptic density PSD-95 scaffolding: glutamate receptor anchoring and synaptic plasticity slots","disciplina":"Biology","codigo":"Dragonfly-Fb4qKEVSV7Z8","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T11:38:00Z","url":"https://andradepsa.github.io/fly/articles/postsynaptic-density-psd95-receptor-anchoring/"},{"titulo":"Presynaptic active zone scaffolding by RIM and Rab3: vesicle priming and release site organisation","disciplina":"Biology","codigo":"Dragonfly-CP84tW2dfU3J","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T11:34:00Z","url":"https://andradepsa.github.io/fly/articles/presynaptic-active-zone-rab3-rim-scaffolding/"},{"titulo":"Salivary amylase and the oral phase of starch digestion: copy number variation and glycaemic responses","disciplina":"Biology","codigo":"Dragonfly-7ee0r0aDoUYh","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T10:50:00Z","url":"https://andradepsa.github.io/fly/articles/salivary-amylase-starch-digestion-oral-phase/"},{"titulo":"Renal acid excretion and ammonium buffering: proximal tubule glutamine metabolism in acid-base balance","disciplina":"Biology","codigo":"Dragonfly-HguLtATddkxo","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T10:44:00Z","url":"https://andradepsa.github.io/fly/articles/renal-acid-excretion-ammonium-buffering/"},{"titulo":"Ribosomal RNA processing and nucleolar stress: ribosome biogenesis surveillance by p53","disciplina":"Biology","codigo":"Dragonfly-QDiR6BAf5Jok","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T10:28:00Z","url":"https://andradepsa.github.io/fly/articles/ribosomal-rna-processing-nucleolar-stress/"}],"ok":false}
+{
+ "generated_at": "2026-12-29T23:14:09Z",
+ "totals": {
+  "chegou": 26437,
+  "fila": 208,
+  "publicado": 26229,
+  "aprovado_ultima": 5,
+  "reprovado_ultima": 88
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1353,
+   "fila": 9,
+   "publicado": 1344,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6,
+    "referencias fora do tema": 8,
+    "page/JSON missing reference [9]": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 1928,
+   "fila": 3,
+   "publicado": 1925,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6,
+    "referencias fora do tema": 1
+   }
+  },
+  "English": {
+   "chegou": 1764,
+   "fila": 2,
+   "publicado": 1762,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6
+   }
+  },
+  "Chemistry": {
+   "chegou": 1517,
+   "fila": 14,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 13,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2
+   }
+  },
+  "Physics": {
+   "chegou": 1856,
+   "fila": 9,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 17
+   }
+  },
+  "History": {
+   "chegou": 2292,
+   "fila": 10,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 8,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Geography": {
+   "chegou": 1391,
+   "fila": 14,
+   "publicado": 1377,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 3
+   }
+  },
+  "Biology": {
+   "chegou": 3805,
+   "fila": 56,
+   "publicado": 3749,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 5,
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2571,
+   "fila": 12,
+   "publicado": 2559,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 12
+   }
+  },
+  "Sociology": {
+   "chegou": 1466,
+   "fila": 4,
+   "publicado": 1462,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "Theoretical Background must cite at least 2 distinct recogni": 2,
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 4
+   }
+  },
+  "Literature": {
+   "chegou": 1631,
+   "fila": 13,
+   "publicado": 1618,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 3
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1504,
+   "fila": 36,
+   "publicado": 1468,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7,
+    "referencias fora do tema": 7
+   }
+  },
+  "Computer Science": {
+   "chegou": 1657,
+   "fila": 14,
+   "publicado": 1643,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 10
+   }
+  },
+  "Game": {
+   "chegou": 1702,
+   "fila": 12,
+   "publicado": 1690,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 10 reprovado(s) na ultima rodada",
+  "Portuguese: 5 reprovado(s) na ultima rodada",
+  "English: 4 reprovado(s) na ultima rodada",
+  "Chemistry: 6 reprovado(s) na ultima rodada",
+  "Physics: 8 reprovado(s) na ultima rodada",
+  "History: 7 reprovado(s) na ultima rodada",
+  "Geography: 6 reprovado(s) na ultima rodada",
+  "Biology: 5 reprovado(s) na ultima rodada",
+  "Philosophy: 7 reprovado(s) na ultima rodada",
+  "Sociology: 4 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
+  "General Knowledge: 8 reprovado(s) na ultima rodada",
+  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Game: 5 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Ruminococcus bacteria unlock resistant starch for gut communities",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-40DNdHeGugfp",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:27:22Z",
+   "url": "https://andradepsa.github.io/fly/articles/ruminococcus-bromii-resistant-starch-keystone-gut/"
+  },
+  {
+   "titulo": "Postsynaptic density PSD-95 scaffolding: glutamate receptor anchoring and synaptic plasticity slots",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-Fb4qKEVSV7Z8",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T11:38:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/postsynaptic-density-psd95-receptor-anchoring/"
+  },
+  {
+   "titulo": "Presynaptic active zone scaffolding by RIM and Rab3: vesicle priming and release site organisation",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-CP84tW2dfU3J",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T11:34:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/presynaptic-active-zone-rab3-rim-scaffolding/"
+  },
+  {
+   "titulo": "Salivary amylase and the oral phase of starch digestion: copy number variation and glycaemic responses",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-7ee0r0aDoUYh",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T10:50:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/salivary-amylase-starch-digestion-oral-phase/"
+  },
+  {
+   "titulo": "Renal acid excretion and ammonium buffering: proximal tubule glutamine metabolism in acid-base balance",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-HguLtATddkxo",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T10:44:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/renal-acid-excretion-ammonium-buffering/"
+  },
+  {
+   "titulo": "Ribosomal RNA processing and nucleolar stress: ribosome biogenesis surveillance by p53",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-QDiR6BAf5Jok",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T10:28:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/ribosomal-rna-processing-nucleolar-stress/"
+  },
+  {
+   "titulo": "Sebaceous gland sebum secretion: holocrine lipid release, androgen control and acne pathogenesis",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-r00r66FCndaM",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T10:12:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/sebaceous-gland-sebum-lipid-secretion-acne/"
+  },
+  {
+   "titulo": "Modal verbs of obligation in estate agent viewing talk: Processing Load and Comprehension Outcomes",
+   "disciplina": "English",
+   "codigo": "Dragonfly-IRGqowRGxerG",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T14:57:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/modal-verbs-of-obligation-in-estate-agent-viewing-talk/"
+  },
+  {
+   "titulo": "Reported and Repair in Science Fairs: Technology And Mediation",
+   "disciplina": "English",
+   "codigo": "Dragonfly-O5jy2NxvgrvJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-reported-repair-science-fairs-technology-and-mediation-12000766/"
+  },
+  {
+   "titulo": "Sweatshop Labour, Boycotts and Engagement: Helping Workers without Harming Them",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-XchhUqDmtagv",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:37:13Z",
+   "url": "https://andradepsa.github.io/fly/articles/sweatshop-labour-boycotts-engagement-worker-welfare/"
+  },
+  {
+   "titulo": "Who May Sue for the Future? Standing Doctrine in Climate Litigation",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-zrl5WeO66c9y",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:36:09Z",
+   "url": "https://andradepsa.github.io/fly/articles/standing-doctrine-climate-litigation-plaintiffs/"
+  },
+  {
+   "titulo": "Geofence Location Searches: Bystander Data and Particularised Suspicion",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-EkpxKZzWLirg",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T14:36:09Z",
+   "url": "https://andradepsa.github.io/fly/articles/surveillance-warrants-geofence-location-data/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "tema similar/repetido": 107,
+  "referencias fora do tema": 49,
+  "page/JSON missing reference [9]": 1,
+  "content quality 96/100 barred (minimum 85 and every criterio": 2,
+  "generation/LaTeX compilation failed (RuntimeError)": 1,
+  "Theoretical Background must cite at least 2 distinct recogni": 2,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
