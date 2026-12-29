@@ -1,76 +1,74 @@
 {
- "generated_at": "2026-12-29T22:41:28Z",
+ "generated_at": "2026-12-29T22:52:05Z",
  "totals": {
-  "chegou": 26446,
-  "fila": 244,
-  "publicado": 26202,
-  "aprovado_ultima": 13,
-  "reprovado_ultima": 80
+  "chegou": 26450,
+  "fila": 245,
+  "publicado": 26205,
+  "aprovado_ultima": 17,
+  "reprovado_ultima": 143
  },
  "disciplines": {
   "Mathematics": {
    "chegou": 1362,
    "fila": 18,
    "publicado": 1344,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 15,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 14,
-    "referencias fora do tema": 13,
-    "page/JSON missing reference [4]": 1
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 4
    }
   },
   "Portuguese": {
-   "chegou": 1981,
-   "fila": 60,
+   "chegou": 1958,
+   "fila": 37,
    "publicado": 1921,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 14,
+   "aprovado_ultima": 6,
+   "reprovado_ultima": 43,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 10,
-    "tema similar/repetido": 16,
-    "content quality 98/100 barred (minimum 85 and every criterio": 1,
-    "content quality 100/100 barred (minimum 85 and every criteri": 1,
-    "generation/LaTeX compilation failed (RuntimeError)": 1
+    "referencias fora do tema": 26,
+    "tema similar/repetido": 76
    }
   },
   "English": {
-   "chegou": 1768,
-   "fila": 9,
-   "publicado": 1759,
+   "chegou": 1771,
+   "fila": 11,
+   "publicado": 1760,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 3,
-    "referencias fora do tema": 1,
+    "tema similar/repetido": 9,
+    "content quality 100/100 barred (minimum 85 and every criteri": 1,
     "ja publicado duplicado": 1
    }
   },
   "Chemistry": {
-   "chegou": 1512,
-   "fila": 9,
+   "chegou": 1513,
+   "fila": 10,
    "publicado": 1503,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 10,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
     "tema similar/repetido": 18,
-    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
     "referencias fora do tema": 1
    }
   },
   "Physics": {
-   "chegou": 1855,
-   "fila": 8,
+   "chegou": 1850,
+   "fila": 3,
    "publicado": 1847,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 10,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 3
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 12,
+    "content quality 96/100 barred (minimum 85 and every criterio": 4
    }
   },
   "History": {
@@ -78,117 +76,162 @@
    "fila": 9,
    "publicado": 2282,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
-    "ja publicado duplicado": 1
+    "ja publicado duplicado": 1,
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 6
    }
   },
   "Geography": {
-   "chegou": 1384,
-   "fila": 7,
+   "chegou": 1383,
+   "fila": 6,
    "publicado": 1377,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 10,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 2
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 10,
+    "page/JSON missing reference [2]": 1
    }
   },
   "Biology": {
-   "chegou": 3775,
-   "fila": 37,
+   "chegou": 3815,
+   "fila": 77,
    "publicado": 3738,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 15,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 3,
-    "referencias fora do tema": 12,
-    "generation/LaTeX compilation failed (RuntimeError)": 1
+    "referencias fora do tema": 1
    }
   },
   "Philosophy": {
-   "chegou": 2593,
-   "fila": 39,
+   "chegou": 2568,
+   "fila": 14,
    "publicado": 2554,
+   "aprovado_ultima": 5,
+   "reprovado_ultima": 28,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 22,
+    "tema similar/repetido": 16,
+    "Theoretical Background must cite at least 2 distinct recogni": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1479,
+   "fila": 17,
+   "publicado": 1462,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Literature": {
+   "chegou": 1620,
+   "fila": 4,
+   "publicado": 1616,
    "aprovado_ultima": 0,
    "reprovado_ultima": 4,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 5
-   }
-  },
-  "Sociology": {
-   "chegou": 1470,
-   "fila": 9,
-   "publicado": 1461,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 12,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 11,
-    "tema similar/repetido": 5
-   }
-  },
-  "Literature": {
-   "chegou": 1624,
-   "fila": 9,
-   "publicado": 1615,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 2,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 2
+    "tema similar/repetido": 6
    }
   },
   "General Knowledge": {
-   "chegou": 1479,
-   "fila": 11,
+   "chegou": 1482,
+   "fila": 14,
    "publicado": 1468,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "",
-   "motivos_reprovacao": {}
-  },
-  "Computer Science": {
-   "chegou": 1652,
-   "fila": 9,
-   "publicado": 1643,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "",
-   "motivos_reprovacao": {}
-  },
-  "Game": {
-   "chegou": 1700,
-   "fila": 10,
-   "publicado": 1690,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 6,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 1
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 4
+   }
+  },
+  "Computer Science": {
+   "chegou": 1657,
+   "fila": 14,
+   "publicado": 1643,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 9
+   }
+  },
+  "Game": {
+   "chegou": 1701,
+   "fila": 11,
+   "publicado": 1690,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 13
    }
   }
  },
  "alerts": [
-  "Mathematics: 15 reprovado(s) na ultima rodada",
-  "Portuguese: 14 reprovado(s) na ultima rodada",
-  "English: 2 reprovado(s) na ultima rodada",
-  "Chemistry: 10 reprovado(s) na ultima rodada",
-  "Physics: 2 reprovado(s) na ultima rodada",
-  "History: 1 reprovado(s) na ultima rodada",
-  "Geography: 2 reprovado(s) na ultima rodada",
-  "Biology: 15 reprovado(s) na ultima rodada",
-  "Philosophy: 4 reprovado(s) na ultima rodada",
-  "Sociology: 12 reprovado(s) na ultima rodada",
-  "Literature: 2 reprovado(s) na ultima rodada",
-  "Game: 1 reprovado(s) na ultima rodada"
+  "Mathematics: 9 reprovado(s) na ultima rodada",
+  "Portuguese: 43 reprovado(s) na ultima rodada",
+  "English: 5 reprovado(s) na ultima rodada",
+  "Chemistry: 7 reprovado(s) na ultima rodada",
+  "Physics: 10 reprovado(s) na ultima rodada",
+  "History: 7 reprovado(s) na ultima rodada",
+  "Geography: 10 reprovado(s) na ultima rodada",
+  "Biology: 1 reprovado(s) na ultima rodada",
+  "Philosophy: 28 reprovado(s) na ultima rodada",
+  "Literature: 4 reprovado(s) na ultima rodada",
+  "General Knowledge: 6 reprovado(s) na ultima rodada",
+  "Computer Science: 6 reprovado(s) na ultima rodada",
+  "Game: 7 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Class and Globalisation in Examination Preparation: Comparison And Synthesis",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-bvQm7B6mOWGH",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T18:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/sociology-class-globalisation-examination-preparation-comparison-and-synthesis-67000420/"
+  },
+  {
+   "titulo": "Romance and Setting in O Primo Basilio by Eca de Queiros: Language, Translation and Cultural Transfer",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-tCsGeruqtIvJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/romance-and-setting-in-o-primo-basilio-by-eca-de-queiros-language-translation-and-cultur-69700326/"
+  },
+  {
+   "titulo": "Rap rhyme schemes in swimming lesson feedback: Evidence from Production and Reception",
+   "disciplina": "English",
+   "codigo": "Dragonfly-3DoWK61ESwKh",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T14:46:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/rap-rhyme-schemes-in-swimming-lesson-feedback/"
+  },
   {
    "titulo": "Jury Service Employer Pay Loss Self Employed Hardship Exemption in Citizens Panel Jury Research Seminars",
    "disciplina": "Philosophy",
@@ -305,58 +348,18 @@
    ],
    "publicado_em": "2026-12-19T11:37:00Z",
    "url": "https://andradepsa.github.io/fly/articles/leilah-assuncao-fala-baixo-woman/"
-  },
-  {
-   "titulo": "Seed Patenting and Farmers: Genetic Resources, Ownership and Food Justice",
-   "disciplina": "Philosophy",
-   "codigo": "Dragonfly-ZOcsoixLQxR0",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T14:37:13Z",
-   "url": "https://andradepsa.github.io/fly/articles/seed-patenting-farmers-genetic-resources-justice/"
-  },
-  {
-   "titulo": "Ruth Schwartz Cowan and the Consumption Junction: Housework and Technology",
-   "disciplina": "Philosophy",
-   "codigo": "Dragonfly-ucieKbl5oLjI",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T13:51:19Z",
-   "url": "https://andradepsa.github.io/fly/articles/ruth-schwartz-cowan-consumption-junction-housework/"
-  },
-  {
-   "titulo": "Histamine wakefulness circuits of the tuberomammillary nucleus: arousal, antihistamine sedation",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-iK1SnsPcwoAz",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-23T11:20:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/histamine-wakefulness-tuberomammillary-nucleus/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "tema similar/repetido": 70,
-  "referencias fora do tema": 55,
-  "page/JSON missing reference [4]": 1,
-  "content quality 98/100 barred (minimum 85 and every criterio": 1,
+  "referencias fora do tema": 76,
+  "tema similar/repetido": 183,
   "content quality 100/100 barred (minimum 85 and every criteri": 1,
-  "generation/LaTeX compilation failed (RuntimeError)": 2,
   "ja publicado duplicado": 2,
-  "content quality 96/100 barred (minimum 85 and every criterio": 1
+  "content quality 96/100 barred (minimum 85 and every criterio": 6,
+  "page/JSON missing reference [2]": 1,
+  "Theoretical Background must cite at least 2 distinct recogni": 1
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
