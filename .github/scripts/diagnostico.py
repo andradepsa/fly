@@ -50,7 +50,11 @@ def main():
         # publicado ficava parado em 24.534.
         _vol=get("https://raw.githubusercontent.com/andradepsa/dragonfly/main/volumes.json")
         _pastas=(_vol.get("central") or {}).get("volumes") or ["dragonfly"]
-        index=max((get(f"https://raw.githubusercontent.com/andradepsa/{_p}/main/articles-index.json") for _p in _pastas),key=lambda _i:_i.get("total",0))
+        _indices=[]
+        for _p in _pastas:
+            try: _indices.append(get(f"https://raw.githubusercontent.com/andradepsa/{_p}/main/articles-index.json"))
+            except Exception: pass  # pasta futura ainda sem indice, ignora
+        index=max(_indices,key=lambda _i:_i.get("total",0))
     except Exception as e:
         index={"by_discipline":{},"latest":[],"index_error":str(e)[:120]}
     by=index.get("by_discipline") or {}
