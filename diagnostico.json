@@ -1,1 +1,369 @@
-{"generated_at":"2026-12-30T00:47:35Z","totals":{"chegou":26513,"fila":214,"publicado":26299,"aprovado_ultima":4,"reprovado_ultima":212},"disciplines":{"Mathematics":{"chegou":1353,"fila":7,"publicado":1346,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Portuguese":{"chegou":1994,"fila":55,"publicado":1939,"aprovado_ultima":1,"reprovado_ultima":110,"erro":""},"English":{"chegou":1791,"fila":18,"publicado":1773,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Chemistry":{"chegou":1508,"fila":5,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Physics":{"chegou":1857,"fila":10,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"History":{"chegou":2290,"fila":8,"publicado":2282,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Geography":{"chegou":1386,"fila":8,"publicado":1378,"aprovado_ultima":1,"reprovado_ultima":9,"erro":""},"Biology":{"chegou":3773,"fila":10,"publicado":3763,"aprovado_ultima":1,"reprovado_ultima":8,"erro":""},"Philosophy":{"chegou":2569,"fila":6,"publicado":2563,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Sociology":{"chegou":1472,"fila":8,"publicado":1464,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Literature":{"chegou":1630,"fila":9,"publicado":1621,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"General Knowledge":{"chegou":1508,"fila":40,"publicado":1468,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"Computer Science":{"chegou":1675,"fila":14,"publicado":1661,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"Game":{"chegou":1707,"fila":16,"publicado":1691,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""}},"alerts":["Mathematics: 9 reprovado(s) na ultima rodada","Portuguese: 110 reprovado(s) na ultima rodada","English: 8 reprovado(s) na ultima rodada","Chemistry: 9 reprovado(s) na ultima rodada","Physics: 8 reprovado(s) na ultima rodada","History: 7 reprovado(s) na ultima rodada","Geography: 9 reprovado(s) na ultima rodada","Biology: 8 reprovado(s) na ultima rodada","Philosophy: 3 reprovado(s) na ultima rodada","Sociology: 8 reprovado(s) na ultima rodada","Literature: 9 reprovado(s) na ultima rodada","General Knowledge: 10 reprovado(s) na ultima rodada","Computer Science: 7 reprovado(s) na ultima rodada","Game: 7 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Canon and Translation in The Golden Notebook by Doris Lessing: Place, Exile and Belonging","disciplina":"Literature","codigo":"Dragonfly-FGlfbrGe1zky","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-26T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/canon-and-translation-in-the-golden-notebook-by-doris-lessing-place-exile-and-belonging-69800076/"},{"titulo":"Phonological Clues in Ascender and Acender in Stairs","disciplina":"Portuguese","codigo":"Dragonfly-Ck0lXn39rfjc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/phonological-clues-in-ascender-and-acender-in-stairs/"},{"titulo":"Convex Optimization Algorithms in Reliability engineering tests: Benchmark design and adversarial test cases","disciplina":"Mathematics","codigo":"Dragonfly-SJ0fyGCOLdrZ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-19T16:45:00Z","url":"https://andradepsa.github.io/fly/articles/convex-optimization-algorithms-in-reliability-engineering-tests-benchmark-design-and/"},{"titulo":"Convex Optimization Algorithms and Combinatorial certificates and counting arguments within Recommendation system ranking","disciplina":"Mathematics","codigo":"Dragonfly-0o4WRzuwnrk4","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T19:00:00Z","url":"https://andradepsa.github.io/fly/articles/convex-optimization-algorithms-and-combinatorial-certificates-and-counting-arguments/"},{"titulo":"Advancing Computational Geometry Algorithms in Postal delivery optimization via Interpretability requirements and operator trust","disciplina":"Computer Science","codigo":"Dragonfly-fyuznzBGHTGS","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-19T07:00:00Z","url":"https://andradepsa.github.io/fly/articles/advancing-computational-geometry-algorithms-in-postal-delivery-optimization-via/"},{"titulo":"James on Standpoint Theory In Educational Settings: Theory, Practice and Everyday Life","disciplina":"Philosophy","codigo":"Dragonfly-AW6kqvzMrNLT","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T19:48:00Z","url":"https://andradepsa.github.io/fly/articles/james-standpoint-theory-in-educational-settings/"},{"titulo":"Reading Like a Writer First: Genre Immersion Before Production","disciplina":"Portuguese","codigo":"Dragonfly-Mlxn9Pq1Y9qS","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:24:00Z","url":"https://andradepsa.github.io/fly/articles/genre-immersion-before-writing-model-texts/"},{"titulo":"Writing Genus-and-Differentia Definitions for Portuguese Terminology","disciplina":"Portuguese","codigo":"Dragonfly-MCgrKNwF663t","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:00:00Z","url":"https://andradepsa.github.io/fly/articles/genus-differentia-definition-writing-terminology-portuguese/"},{"titulo":"Men Health Sheds and Conversation about Prostate Screening","disciplina":"Sociology","codigo":"Dragonfly-WJ4zzABGdg6e","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/men-health-sheds-and-conversation-about-prostate-screening/"},{"titulo":"Migrant Nurses Shift Patterns and Remittance Obligations","disciplina":"Sociology","codigo":"Dragonfly-WGVel21V9CGC","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/migrant-nurses-shift-patterns-and-remittance-obligations/"},{"titulo":"Data Vault Satellite Loading for Manuscript Conservation Studio Provenance Audit Trails","disciplina":"Computer Science","codigo":"Dragonfly-z7zVzaZdrtER","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/data-vault-satellite-loading-for-manuscript-conservation-studio-provenance-audit-trails/"},{"titulo":"Energy Aware Governor Tuning for District Heating Pumphouse Alarm Panel Terminals","disciplina":"Computer Science","codigo":"Dragonfly-1KUKyXnzWnQa","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/energy-aware-governor-tuning-for-district-heating-pumphouse-alarm-panel-terminals/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T00:45:03Z",
+ "totals": {
+  "chegou": 26488,
+  "fila": 192,
+  "publicado": 26296,
+  "aprovado_ultima": 6,
+  "reprovado_ultima": 211
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1357,
+   "fila": 12,
+   "publicado": 1345,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7,
+    "tema similar/repetido": 7
+   }
+  },
+  "Portuguese": {
+   "chegou": 1978,
+   "fila": 40,
+   "publicado": 1938,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 110,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 63,
+    "tema similar/repetido": 129,
+    "PDF must be 10-15 pages": 1,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "English": {
+   "chegou": 1784,
+   "fila": 11,
+   "publicado": 1773,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 15
+   }
+  },
+  "Chemistry": {
+   "chegou": 1511,
+   "fila": 8,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Physics": {
+   "chegou": 1859,
+   "fila": 12,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 13,
+    "content quality 96/100 barred (minimum 85 and every criterio": 3
+   }
+  },
+  "History": {
+   "chegou": 2294,
+   "fila": 12,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 11
+   }
+  },
+  "Geography": {
+   "chegou": 1390,
+   "fila": 12,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 16,
+    "referencias fora do tema": 2
+   }
+  },
+  "Biology": {
+   "chegou": 3776,
+   "fila": 13,
+   "publicado": 3763,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "tema similar/repetido": 5,
+    "referencias fora do tema": 4
+   }
+  },
+  "Philosophy": {
+   "chegou": 2568,
+   "fila": 5,
+   "publicado": 2563,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 11,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 10,
+    "tema similar/repetido": 11,
+    "reference [1] year 1872 out of range": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1485,
+   "fila": 21,
+   "publicado": 1464,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "Theoretical Background must cite at least 2 distinct recogni": 1,
+    "tema similar/repetido": 9
+   }
+  },
+  "Literature": {
+   "chegou": 1632,
+   "fila": 12,
+   "publicado": 1620,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7,
+    "PDF must be 10-15 pages": 2,
+    "page/JSON missing reference [12]": 1,
+    "referencias fora do tema": 2
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1481,
+   "fila": 13,
+   "publicado": 1468,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 8
+   }
+  },
+  "Computer Science": {
+   "chegou": 1671,
+   "fila": 10,
+   "publicado": 1661,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 8
+   }
+  },
+  "Game": {
+   "chegou": 1702,
+   "fila": 11,
+   "publicado": 1691,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 14
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 7 reprovado(s) na ultima rodada",
+  "Portuguese: 110 reprovado(s) na ultima rodada",
+  "English: 8 reprovado(s) na ultima rodada",
+  "Physics: 10 reprovado(s) na ultima rodada",
+  "History: 7 reprovado(s) na ultima rodada",
+  "Geography: 8 reprovado(s) na ultima rodada",
+  "Biology: 10 reprovado(s) na ultima rodada",
+  "Philosophy: 11 reprovado(s) na ultima rodada",
+  "Sociology: 8 reprovado(s) na ultima rodada",
+  "Literature: 8 reprovado(s) na ultima rodada",
+  "General Knowledge: 10 reprovado(s) na ultima rodada",
+  "Computer Science: 7 reprovado(s) na ultima rodada",
+  "Game: 7 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Convex Optimization Algorithms and Combinatorial certificates and counting arguments within Recommendation system ranking",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-0o4WRzuwnrk4",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T19:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/convex-optimization-algorithms-and-combinatorial-certificates-and-counting-arguments/"
+  },
+  {
+   "titulo": "Advancing Computational Geometry Algorithms in Postal delivery optimization via Interpretability requirements and operator trust",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-fyuznzBGHTGS",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-19T07:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/advancing-computational-geometry-algorithms-in-postal-delivery-optimization-via/"
+  },
+  {
+   "titulo": "James on Standpoint Theory In Educational Settings: Theory, Practice and Everyday Life",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-AW6kqvzMrNLT",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T19:48:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/james-standpoint-theory-in-educational-settings/"
+  },
+  {
+   "titulo": "Reading Like a Writer First: Genre Immersion Before Production",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-Mlxn9Pq1Y9qS",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:24:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/genre-immersion-before-writing-model-texts/"
+  },
+  {
+   "titulo": "Writing Genus-and-Differentia Definitions for Portuguese Terminology",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-MCgrKNwF663t",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/genus-differentia-definition-writing-terminology-portuguese/"
+  },
+  {
+   "titulo": "Men Health Sheds and Conversation about Prostate Screening",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-WJ4zzABGdg6e",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/men-health-sheds-and-conversation-about-prostate-screening/"
+  },
+  {
+   "titulo": "Migrant Nurses Shift Patterns and Remittance Obligations",
+   "disciplina": "Sociology",
+   "codigo": "Dragonfly-WGVel21V9CGC",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/migrant-nurses-shift-patterns-and-remittance-obligations/"
+  },
+  {
+   "titulo": "Data Vault Satellite Loading for Manuscript Conservation Studio Provenance Audit Trails",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-z7zVzaZdrtER",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/data-vault-satellite-loading-for-manuscript-conservation-studio-provenance-audit-trails/"
+  },
+  {
+   "titulo": "Energy Aware Governor Tuning for District Heating Pumphouse Alarm Panel Terminals",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-1KUKyXnzWnQa",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/energy-aware-governor-tuning-for-district-heating-pumphouse-alarm-panel-terminals/"
+  },
+  {
+   "titulo": "Focus Visible Indicator Design for Museum Hands On Gallery Ticket Kiosk Interfaces",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-vzy784vwAcTp",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/focus-visible-indicator-design-for-museum-hands-on-gallery-ticket-kiosk-interfaces/"
+  },
+  {
+   "titulo": "Hotfix Branch Release Procedures for Optician Retail Chain Staff Rota Software",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-Dlmt3kDsHXUv",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/hotfix-branch-release-procedures-for-optician-retail-chain-staff-rota-software/"
+  },
+  {
+   "titulo": "Infrastructure Drift Detection Rules for Funeral Service Cooperative Staff Rota Software",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-WhX1UuJTK8W7",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/infrastructure-drift-detection-rules-for-funeral-service-cooperative-staff-rota-software/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 106,
+  "tema similar/repetido": 253,
+  "PDF must be 10-15 pages": 3,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "generation/LaTeX compilation failed (RuntimeError)": 1,
+  "reference [1] year 1872 out of range": 1,
+  "Theoretical Background must cite at least 2 distinct recogni": 1,
+  "page/JSON missing reference [12]": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
