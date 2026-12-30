@@ -79,13 +79,18 @@ def main():
         index = {"by_discipline": {}, "index_error": str(e)[:120]}
     by = index.get("by_discipline") or {}
     rows, totals = {}, {"chegou": 0, "fila": 0, "publicado": 0}
+    _disc_vols = (_vol.get("disciplines") or {}) if "_vol" in dir() else {}
     for name, slug in DISC:
-        try:
-            listing = get(f"https://api.github.com/repos/andradepsa/dragonfly-{slug}/contents/article-inbox")
-            fila = sum(1 for f in listing if f.get("type") == "file" and f["name"].lower().endswith(".json"))
-        except Exception as e:  # pasta vazia/ausente conta 0; erro real nao inventa numero
-            fila = 0  # erro numa disciplina nao congela o todo (TOP7)
-            erro_fila = "" if "404" in str(e) else str(e)[:120]
+        # Virada 1GB: fila soma inbox de TODOS os volumes da disciplina
+        # (ex.: biology + biology-2). Correcao 2026-12-30 andradepsageral2.
+        _repos = (_disc_vols.get(name) or {}).get("volumes") or [f"dragonfly-{slug}"]
+        fila = 0; erro_fila = ""
+        for _repo in _repos:
+            try:
+                listing = get(f"https://api.github.com/repos/andradepsa/{_repo}/contents/article-inbox")
+                fila += sum(1 for f in listing if f.get("type") == "file" and f["name"].lower().endswith(".json"))
+            except Exception as e:  # pasta vazia/ausente conta 0
+                if "404" not in str(e): erro_fila = str(e)[:120]
         pub = int(by.get(name) or 0)
         rows[name] = {"chegou": pub + fila, "fila": fila, "publicado": pub, "erro": locals().get("erro_fila","")}
         totals["chegou"] += pub + fila
