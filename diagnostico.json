@@ -1,1 +1,376 @@
-{"generated_at":"2026-12-30T23:43:49Z","totals":{"chegou":27027,"fila":57,"publicado":26970,"aprovado_ultima":17,"reprovado_ultima":99},"disciplines":{"Mathematics":{"chegou":1395,"fila":0,"publicado":1395,"aprovado_ultima":1,"reprovado_ultima":2,"erro":""},"Portuguese":{"chegou":2140,"fila":15,"publicado":2125,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"English":{"chegou":1823,"fila":0,"publicado":1823,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Chemistry":{"chegou":1508,"fila":5,"publicado":1503,"aprovado_ultima":6,"reprovado_ultima":6,"erro":""},"Physics":{"chegou":1856,"fila":9,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"History":{"chegou":2287,"fila":0,"publicado":2287,"aprovado_ultima":2,"reprovado_ultima":10,"erro":""},"Geography":{"chegou":1394,"fila":8,"publicado":1386,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Biology":{"chegou":3778,"fila":0,"publicado":3778,"aprovado_ultima":0,"reprovado_ultima":25,"erro":""},"Philosophy":{"chegou":2576,"fila":6,"publicado":2570,"aprovado_ultima":4,"reprovado_ultima":4,"erro":""},"Sociology":{"chegou":1473,"fila":8,"publicado":1465,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Literature":{"chegou":1735,"fila":0,"publicado":1735,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"General Knowledge":{"chegou":1480,"fila":4,"publicado":1476,"aprovado_ultima":2,"reprovado_ultima":7,"erro":""},"Computer Science":{"chegou":1698,"fila":2,"publicado":1696,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Game":{"chegou":1884,"fila":0,"publicado":1884,"aprovado_ultima":2,"reprovado_ultima":3,"erro":""}},"alerts":["Mathematics: 2 reprovado(s) na ultima rodada","Portuguese: 6 reprovado(s) na ultima rodada","English: 9 reprovado(s) na ultima rodada","Chemistry: 6 reprovado(s) na ultima rodada","Physics: 3 reprovado(s) na ultima rodada","History: 10 reprovado(s) na ultima rodada","Geography: 8 reprovado(s) na ultima rodada","Biology: 25 reprovado(s) na ultima rodada","Philosophy: 4 reprovado(s) na ultima rodada","Sociology: 9 reprovado(s) na ultima rodada","Literature: 3 reprovado(s) na ultima rodada","General Knowledge: 7 reprovado(s) na ultima rodada","Computer Science: 4 reprovado(s) na ultima rodada","Game: 3 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Equations and Logarithms in Online Courses: Curriculum And Progression","disciplina":"Mathematics","codigo":"Dragonfly-DeonBv7XAiyK","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/mathematics-equations-logarithms-online-courses-curriculum-and-progression-356416/"},{"titulo":"Angles and Statistics in Online Courses: Technology And Mediation","disciplina":"Mathematics","codigo":"Dragonfly-90BXlculMlyO","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/mathematics-angles-statistics-online-courses-technology-and-mediation-356395/"},{"titulo":"Romanticism and Modernism in Museums: Data And Interpretation","disciplina":"Literature","codigo":"Dragonfly-4GIKl94NLwPk","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/literature-romanticism-modernism-museums-data-and-interpretation-356873/"},{"titulo":"Evolution and Heredity in Public Libraries: Challenges And Responses","disciplina":"Biology","codigo":"Dragonfly-UKPCRIKkMdyb","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/biology-evolution-heredity-public-libraries-challenges-and-responses-356050/"},{"titulo":"Rethinking Poisson Geometry Structures through Duality pairings and annihilator characterisations in Wind turbine wake modelling","disciplina":"Mathematics","codigo":"Dragonfly-kPnlGpLtU7YR","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T04:15:00Z","url":"https://andradepsa.github.io/fly/articles/rethinking-poisson-geometry-structures-through-duality-pairings-and-annihilator/"},{"titulo":"Octavio de Faria and Mundos Mortos: Bourgeois Tragedy and Dead Worlds","disciplina":"Literature","codigo":"Dragonfly-OpTv1Sq1tnTM","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T14:28:00Z","url":"https://andradepsa.github.io/fly/articles/octavio-faria-mundos-mortos-bourgeois-tragedy/"},{"titulo":"Epistemology and Freedom in Teacher Training: Future Directions","disciplina":"Philosophy","codigo":"Dragonfly-Jm58yXxROYJT","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/philosophy-epistemology-freedom-teacher-training-future-directions-356456/"},{"titulo":"Narrative and Realism in Museums: Challenges And Responses","disciplina":"Literature","codigo":"Dragonfly-f6vlxAjhydzZ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/literature-narrative-realism-museums-challenges-and-responses-356832/"},{"titulo":"Adaptation and Reproduction in Public Libraries: Theory And Application","disciplina":"Biology","codigo":"Dragonfly-xIVYA8StoU62","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/biology-adaptation-reproduction-public-libraries-theory-and-application-356034/"},{"titulo":"Ivory echo chambers in forge gallery mezzanines: When mixed ages obscures group trust","disciplina":"Game","codigo":"Dragonfly-qH38COcutE8L","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T15:39:00Z","url":"https://andradepsa.github.io/fly/articles/ivory-echo-chambers-in-forge-gallery-mezzanines-when-mixed-ages-obscures-group-trust/"},{"titulo":"Sixty Deaths, One Ledger: Return of the Obra Dinn and Deduction as Mourning","disciplina":"Literature","codigo":"Dragonfly-iou6OSyeEJXa","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:37:00Z","url":"https://andradepsa.github.io/fly/articles/obra-dinn-insurance-death-deduction-game/"},{"titulo":"Faded worked examples for learning linear equations: scaffolding, transfer and the expertise reversal boundary","disciplina":"Mathematics","codigo":"Dragonfly-eC1F8TaGOLCP","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-30T22:47:20Z","url":"https://andradepsa.github.io/fly/articles/faded-worked-examples-linear-equations-mathematics-learning/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T23:47:50Z",
+ "totals": {
+  "chegou": 27050,
+  "fila": 77,
+  "publicado": 26973,
+  "aprovado_ultima": 10,
+  "reprovado_ultima": 73
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1399,
+   "fila": 4,
+   "publicado": 1395,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 8
+   }
+  },
+  "Portuguese": {
+   "chegou": 2147,
+   "fila": 22,
+   "publicado": 2125,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 100/100 barred (minimum 85 and every criteri": 1,
+    "tema similar/repetido": 10,
+    "referencias fora do tema": 1
+   }
+  },
+  "English": {
+   "chegou": 1829,
+   "fila": 6,
+   "publicado": 1823,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 29
+   }
+  },
+  "Chemistry": {
+   "chegou": 1510,
+   "fila": 7,
+   "publicado": 1503,
+   "aprovado_ultima": 6,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T06": 3,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 12,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Physics": {
+   "chegou": 1854,
+   "fila": 7,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 10,
+    "published_at '2027-02-09T10": 3,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "referencias fora do tema": 1
+   }
+  },
+  "History": {
+   "chegou": 2290,
+   "fila": 2,
+   "publicado": 2288,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2026-12-31T22": 1,
+    "referencias fora do tema": 1,
+    "ja publicado duplicado": 1
+   }
+  },
+  "Geography": {
+   "chegou": 1393,
+   "fila": 7,
+   "publicado": 1386,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 10
+   }
+  },
+  "Biology": {
+   "chegou": 3779,
+   "fila": 1,
+   "publicado": 3778,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2570,
+   "fila": 0,
+   "publicado": 2570,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 9,
+    "reference [4] year 1872 out of range": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1479,
+   "fila": 14,
+   "publicado": 1465,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "Theoretical Background must cite at least 2 distinct recogni": 1,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 7
+   }
+  },
+  "Literature": {
+   "chegou": 1738,
+   "fila": 3,
+   "publicado": 1735,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 11,
+    "referencias fora do tema": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1477,
+   "fila": 1,
+   "publicado": 1476,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7,
+    "referencias fora do tema": 2
+   }
+  },
+  "Computer Science": {
+   "chegou": 1696,
+   "fila": 0,
+   "publicado": 1696,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 5
+   }
+  },
+  "Game": {
+   "chegou": 1889,
+   "fila": 3,
+   "publicado": 1886,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 5
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 3 reprovado(s) na ultima rodada",
+  "Portuguese: 6 reprovado(s) na ultima rodada",
+  "English: 9 reprovado(s) na ultima rodada",
+  "Chemistry: 6 reprovado(s) na ultima rodada",
+  "Physics: 6 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Geography: 8 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 5 reprovado(s) na ultima rodada",
+  "Sociology: 9 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
+  "General Knowledge: 5 reprovado(s) na ultima rodada",
+  "Computer Science: 3 reprovado(s) na ultima rodada",
+  "Game: 3 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Agriculture and Democracy in Workplace Training: Language And Representation",
+   "disciplina": "History",
+   "codigo": "Dragonfly-nyC0ABA2KK3Q",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/history-agriculture-democracy-workplace-training-language-and-representation-8200801/"
+  },
+  {
+   "titulo": "Vineyard domino cascades in willow community barns: Why strict refereeing discourages newcomer confidence",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-beDetWMV1wKX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T13:47:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/vineyard-domino-cascades-in-willow-community-barns-why-strict-refereeing-discourages-newcomer/"
+  },
+  {
+   "titulo": "Shadow gear trains in lakeside church vestries: How traded favours clarifies calm recovery",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-4IyYF1R2CWj1",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T12:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/shadow-gear-trains-in-lakeside-church-vestries-how-traded-favours-clarifies-calm-recovery/"
+  },
+  {
+   "titulo": "Equations and Logarithms in Online Courses: Curriculum And Progression",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-DeonBv7XAiyK",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mathematics-equations-logarithms-online-courses-curriculum-and-progression-356416/"
+  },
+  {
+   "titulo": "Angles and Statistics in Online Courses: Technology And Mediation",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-90BXlculMlyO",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mathematics-angles-statistics-online-courses-technology-and-mediation-356395/"
+  },
+  {
+   "titulo": "Romanticism and Modernism in Museums: Data And Interpretation",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-4GIKl94NLwPk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/literature-romanticism-modernism-museums-data-and-interpretation-356873/"
+  },
+  {
+   "titulo": "Evolution and Heredity in Public Libraries: Challenges And Responses",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-UKPCRIKkMdyb",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/biology-evolution-heredity-public-libraries-challenges-and-responses-356050/"
+  },
+  {
+   "titulo": "Rethinking Poisson Geometry Structures through Duality pairings and annihilator characterisations in Wind turbine wake modelling",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-kPnlGpLtU7YR",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T04:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/rethinking-poisson-geometry-structures-through-duality-pairings-and-annihilator/"
+  },
+  {
+   "titulo": "Octavio de Faria and Mundos Mortos: Bourgeois Tragedy and Dead Worlds",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-OpTv1Sq1tnTM",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T14:28:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/octavio-faria-mundos-mortos-bourgeois-tragedy/"
+  },
+  {
+   "titulo": "Epistemology and Freedom in Teacher Training: Future Directions",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-Jm58yXxROYJT",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/philosophy-epistemology-freedom-teacher-training-future-directions-356456/"
+  },
+  {
+   "titulo": "Narrative and Realism in Museums: Challenges And Responses",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-f6vlxAjhydzZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/literature-narrative-realism-museums-challenges-and-responses-356832/"
+  },
+  {
+   "titulo": "Adaptation and Reproduction in Public Libraries: Theory And Application",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-xIVYA8StoU62",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/biology-adaptation-reproduction-public-libraries-theory-and-application-356034/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "tema similar/repetido": 123,
+  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "referencias fora do tema": 15,
+  "published_at '2027-02-09T06": 3,
+  "content quality 96/100 barred (minimum 85 and every criterio": 4,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1,
+  "generation/LaTeX compilation failed (RuntimeError)": 2,
+  "published_at '2027-02-09T10": 3,
+  "published_at '2026-12-31T22": 1,
+  "ja publicado duplicado": 1,
+  "reference [4] year 1872 out of range": 1,
+  "Theoretical Background must cite at least 2 distinct recogni": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
