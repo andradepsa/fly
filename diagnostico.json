@@ -1,1 +1,388 @@
-{"generated_at":"2026-12-30T01:45:26Z","totals":{"chegou":26531,"fila":211,"publicado":26320,"aprovado_ultima":12,"reprovado_ultima":79},"disciplines":{"Mathematics":{"chegou":1359,"fila":11,"publicado":1348,"aprovado_ultima":1,"reprovado_ultima":2,"erro":""},"Portuguese":{"chegou":1963,"fila":21,"publicado":1942,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"English":{"chegou":1798,"fila":22,"publicado":1776,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Chemistry":{"chegou":1571,"fila":68,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Physics":{"chegou":1851,"fila":4,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"History":{"chegou":2285,"fila":3,"publicado":2282,"aprovado_ultima":1,"reprovado_ultima":3,"erro":""},"Geography":{"chegou":1378,"fila":0,"publicado":1378,"aprovado_ultima":1,"reprovado_ultima":3,"erro":""},"Biology":{"chegou":3784,"fila":20,"publicado":3764,"aprovado_ultima":2,"reprovado_ultima":10,"erro":""},"Philosophy":{"chegou":2575,"fila":12,"publicado":2563,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Sociology":{"chegou":1473,"fila":9,"publicado":1464,"aprovado_ultima":1,"reprovado_ultima":9,"erro":""},"Literature":{"chegou":1635,"fila":14,"publicado":1621,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"General Knowledge":{"chegou":1476,"fila":8,"publicado":1468,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Computer Science":{"chegou":1682,"fila":19,"publicado":1663,"aprovado_ultima":1,"reprovado_ultima":10,"erro":""},"Game":{"chegou":1701,"fila":0,"publicado":1701,"aprovado_ultima":5,"reprovado_ultima":1,"erro":""}},"alerts":["Mathematics: 2 reprovado(s) na ultima rodada","Portuguese: 10 reprovado(s) na ultima rodada","English: 8 reprovado(s) na ultima rodada","Chemistry: 2 reprovado(s) na ultima rodada","History: 3 reprovado(s) na ultima rodada","Geography: 3 reprovado(s) na ultima rodada","Biology: 10 reprovado(s) na ultima rodada","Philosophy: 9 reprovado(s) na ultima rodada","Sociology: 9 reprovado(s) na ultima rodada","Literature: 10 reprovado(s) na ultima rodada","General Knowledge: 2 reprovado(s) na ultima rodada","Computer Science: 10 reprovado(s) na ultima rodada","Game: 1 reprovado(s) na ultima rodada"],"latest":[{"titulo":"MOBA Lane Objectives: Map Control, Team Fights and Comeback Windows","disciplina":"Game","codigo":"Dragonfly-kUAPgbTMxklV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:15:00Z","url":"https://andradepsa.github.io/fly/articles/moba-lane-objectives-map-control-comeback-windows/"},{"titulo":"Split-Screen Cooperative Play: Shared Cameras, Screen Space and Couch Coordination","disciplina":"Game","codigo":"Dragonfly-USt7sx3PDOsF","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:15:00Z","url":"https://andradepsa.github.io/fly/articles/split-screen-cooperative-play-shared-cameras-couch-coordination/"},{"titulo":"Adaptive Music and Dynamic Soundtracks: Tension and Exploration in Games","disciplina":"Game","codigo":"Dragonfly-Gr70mGaChXVH","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:05:00Z","url":"https://andradepsa.github.io/fly/articles/adaptive-music-dynamic-soundtracks-tension-exploration-games/"},{"titulo":"Mounted Combat Design: Horseback Momentum, Lance Charges and Mount Vulnerability","disciplina":"Game","codigo":"Dragonfly-tQTs5S2wcRDn","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T19:57:00Z","url":"https://andradepsa.github.io/fly/articles/mounted-combat-design-horseback-momentum-lance-charges-mount-vulnerability/"},{"titulo":"Morality Alignment Systems: Karma Scores, Faction Memory and Ending Variation","disciplina":"Game","codigo":"Dragonfly-S5gYofd1QuzD","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T19:54:00Z","url":"https://andradepsa.github.io/fly/articles/morality-alignment-systems-karma-faction-memory-ending-variation/"},{"titulo":"Romance System Design: Affection Meters, Gift Preferences and Narrative Boundaries","disciplina":"Game","codigo":"Dragonfly-YbeRXUcFhDAE","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T19:51:00Z","url":"https://andradepsa.github.io/fly/articles/romance-system-design-affection-gifts-narrative-boundaries/"},{"titulo":"Naval Combat Design: Broadside Positioning, Wind Direction and Hull Damage","disciplina":"Game","codigo":"Dragonfly-JfDUxuz7Bv3i","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T18:45:00Z","url":"https://andradepsa.github.io/fly/articles/naval-combat-design-broadside-positioning-wind-hull-damage/"},{"titulo":"Faction Reputation Design: Standing Thresholds, Hostility and Quest Access","disciplina":"Game","codigo":"Dragonfly-VYSm2P9Ocn81","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T18:39:00Z","url":"https://andradepsa.github.io/fly/articles/faction-reputation-design-standing-thresholds-hostility-quest-access/"},{"titulo":"Lockpicking Minigame Design: Tumblers, Tool Durability and Skill Checks","disciplina":"Game","codigo":"Dragonfly-wZ2FDkzidGEc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T18:36:00Z","url":"https://andradepsa.github.io/fly/articles/lockpicking-minigame-design-tumblers-tool-durability-skill-checks/"},{"titulo":"Cooking System Design: Recipe Discovery, Ingredient Quality and Buff Stacking","disciplina":"Game","codigo":"Dragonfly-uAMnFhmf1ET9","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T18:33:00Z","url":"https://andradepsa.github.io/fly/articles/cooking-system-design-recipe-discovery-ingredient-quality-buff-stacking/"},{"titulo":"Dimensionality effects and curse mitigation Meets Probability Limit Theorems: Evidence from Wireless channel estimation","disciplina":"Mathematics","codigo":"Dragonfly-YOeVFZky6ciJ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-20T23:30:00Z","url":"https://andradepsa.github.io/fly/articles/dimensionality-effects-and-curse-mitigation-meets-probability-limit-theorems-evidence/"},{"titulo":"Wayfinding sign wording in weight loss group sessions: Automated Feedback and Human Judgement","disciplina":"English","codigo":"Dragonfly-NxgYa8nN0mGq","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T13:04:30Z","url":"https://andradepsa.github.io/fly/articles/wayfinding-sign-wording-in-weight-loss-group-sessions/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T01:56:20Z",
+ "totals": {
+  "chegou": 26593,
+  "fila": 263,
+  "publicado": 26330,
+  "aprovado_ultima": 8,
+  "reprovado_ultima": 166
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1362,
+   "fila": 14,
+   "publicado": 1348,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "PDF must be 10-15 pages": 2,
+    "page/JSON missing reference [8]": 1,
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 1984,
+   "fila": 42,
+   "publicado": 1942,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 20,
+   "erro": "",
+   "motivos_reprovacao": {
+    "PDF must be 10-15 pages": 12,
+    "tema similar/repetido": 25,
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "page/JSON missing reference [6]": 1,
+    "referencias fora do tema": 3
+   }
+  },
+  "English": {
+   "chegou": 1904,
+   "fila": 128,
+   "publicado": 1776,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 4
+   }
+  },
+  "Chemistry": {
+   "chegou": 1506,
+   "fila": 3,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 72,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 19,
+    "tema similar/repetido": 122,
+    "content quality 96/100 barred (minimum 85 and every criterio": 3,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "page/JSON missing reference [8]": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 2
+   }
+  },
+  "Physics": {
+   "chegou": 1854,
+   "fila": 7,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 9,
+    "referencias fora do tema": 1
+   }
+  },
+  "History": {
+   "chegou": 2288,
+   "fila": 6,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2
+   }
+  },
+  "Geography": {
+   "chegou": 1383,
+   "fila": 5,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Biology": {
+   "chegou": 3770,
+   "fila": 6,
+   "publicado": 3764,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 18,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 15,
+    "page/JSON missing reference [8]": 1,
+    "page/JSON missing reference [1]": 2,
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2571,
+   "fila": 8,
+   "publicado": 2563,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "page/JSON missing reference [5]": 2,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 10,
+    "page/JSON missing reference [6]": 1,
+    "page/JSON missing reference [7]": 1,
+    "PDF must be 10-15 pages": 2,
+    "Theoretical Background must cite at least 2 distinct recogni": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1469,
+   "fila": 5,
+   "publicado": 1464,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "Theoretical Background must cite at least 2 distinct recogni": 2,
+    "referencias fora do tema": 3,
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "tema similar/repetido": 4,
+    "page/JSON missing reference [7]": 1
+   }
+  },
+  "Literature": {
+   "chegou": 1632,
+   "fila": 8,
+   "publicado": 1624,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 4,
+    "referencias fora do tema": 3,
+    "PDF missing title": 1,
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1477,
+   "fila": 9,
+   "publicado": 1468,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 4
+   }
+  },
+  "Computer Science": {
+   "chegou": 1682,
+   "fila": 19,
+   "publicado": 1663,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 12,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 8,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "PDF must be 10-15 pages": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 2
+   }
+  },
+  "Game": {
+   "chegou": 1711,
+   "fila": 3,
+   "publicado": 1708,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  }
+ },
+ "alerts": [
+  "Mathematics: 4 reprovado(s) na ultima rodada",
+  "Portuguese: 20 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
+  "Chemistry: 72 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Biology: 18 reprovado(s) na ultima rodada",
+  "Philosophy: 10 reprovado(s) na ultima rodada",
+  "Sociology: 8 reprovado(s) na ultima rodada",
+  "Literature: 8 reprovado(s) na ultima rodada",
+  "General Knowledge: 6 reprovado(s) na ultima rodada",
+  "Computer Science: 12 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Sailing Navigation Design: Points of Sail, Reefing and Storm Routing",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-OSGLIvmfCtkP",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:53:46Z",
+   "url": "https://andradepsa.github.io/fly/articles/sailing-navigation-design-points-of-sail-reefing-storm-routing/"
+  },
+  {
+   "titulo": "Pay What You Want: Charity Bundles, Price Sliders and the Indie Game Bundle Economy",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-NlCGmsP58wWT",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:53:41Z",
+   "url": "https://andradepsa.github.io/fly/articles/pay-what-you-want-charity-bundles-indie-games-sliders/"
+  },
+  {
+   "titulo": "Hospital Management Design: Triage, Staffing, Epidemics and Patient Flow",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-laaOznDMpEf1",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:48:43Z",
+   "url": "https://andradepsa.github.io/fly/articles/hospital-management-design-triage-staffing-epidemics-patient-flow/"
+  },
+  {
+   "titulo": "Midnight Queues: Retail Launch Nights, Preorder Rituals and the Theatre of Release Day",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-oVGZWvDlrl9c",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:44:47Z",
+   "url": "https://andradepsa.github.io/fly/articles/midnight-queues-retail-launch-nights-preorder-rituals-release-day/"
+  },
+  {
+   "titulo": "Weapon Attachment Design: Optics, Grips, Suppressors and Handling Tradeoffs",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-ZcrJrJIl1Pkt",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:44:17Z",
+   "url": "https://andradepsa.github.io/fly/articles/weapon-attachment-design-optics-grips-suppressors-handling-tradeoffs/"
+  },
+  {
+   "titulo": "The Decameron and the Plague Frame: Ten Storytellers, Florence, and Survival in Boccaccio",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-F677jlPl4nJU",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:42:10Z",
+   "url": "https://andradepsa.github.io/fly/articles/decameron-plague-storytellers-florence-boccaccio/"
+  },
+  {
+   "titulo": "Medea and the Children She Kills: Jason, Exile, and Revenge in Euripides",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-N2fl2WBqJpfm",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:42:10Z",
+   "url": "https://andradepsa.github.io/fly/articles/medea-jason-children-exile-euripides/"
+  },
+  {
+   "titulo": "Persuasion and the Second Chance: Anne Elliot, Wentworth, and Letters in Austen",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-FTkLkJ8oBjXm",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:42:10Z",
+   "url": "https://andradepsa.github.io/fly/articles/persuasion-anne-elliot-wentworth-letters-austen/"
+  },
+  {
+   "titulo": "Weapon Durability Design: Breakage Warnings, Repair Costs and Improvised Arms",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-1ik5hxK4CtBW",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:35:13Z",
+   "url": "https://andradepsa.github.io/fly/articles/weapon-durability-design-breakage-warnings-repair-costs-improvised-arms/"
+  },
+  {
+   "titulo": "Siege Warfare Design: Breach Points, Supply Lines and Defender Advantage",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-BZ4je4S70MKj",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T19:48:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/siege-warfare-design-breach-points-supply-lines-defender-advantage/"
+  },
+  {
+   "titulo": "MOBA Lane Objectives: Map Control, Team Fights and Comeback Windows",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-kUAPgbTMxklV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/moba-lane-objectives-map-control-comeback-windows/"
+  },
+  {
+   "titulo": "Split-Screen Cooperative Play: Shared Cameras, Screen Space and Couch Coordination",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-USt7sx3PDOsF",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/split-screen-cooperative-play-shared-cameras-couch-coordination/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "PDF must be 10-15 pages": 17,
+  "page/JSON missing reference [8]": 3,
+  "generation/LaTeX compilation failed (UnicodeDecodeError)": 2,
+  "tema similar/repetido": 205,
+  "generation/LaTeX compilation failed (RuntimeError)": 7,
+  "page/JSON missing reference [6]": 2,
+  "referencias fora do tema": 41,
+  "content quality 96/100 barred (minimum 85 and every criterio": 5,
+  "content quality 98/100 barred (minimum 85 and every criterio": 2,
+  "page/JSON missing reference [1]": 2,
+  "page/JSON missing reference [5]": 2,
+  "page/JSON missing reference [7]": 2,
+  "Theoretical Background must cite at least 2 distinct recogni": 3,
+  "PDF missing title": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
