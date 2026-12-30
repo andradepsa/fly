@@ -1,1 +1,377 @@
-{"generated_at":"2026-12-30T01:59:41Z","totals":{"chegou":26499,"fila":169,"publicado":26330,"aprovado_ultima":11,"reprovado_ultima":211},"disciplines":{"Mathematics":{"chegou":1353,"fila":5,"publicado":1348,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Portuguese":{"chegou":1984,"fila":42,"publicado":1942,"aprovado_ultima":0,"reprovado_ultima":20,"erro":""},"English":{"chegou":1851,"fila":75,"publicado":1776,"aprovado_ultima":1,"reprovado_ultima":52,"erro":""},"Chemistry":{"chegou":1506,"fila":3,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":72,"erro":""},"Physics":{"chegou":1854,"fila":7,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"History":{"chegou":2284,"fila":2,"publicado":2282,"aprovado_ultima":1,"reprovado_ultima":3,"erro":""},"Geography":{"chegou":1383,"fila":5,"publicado":1378,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Biology":{"chegou":3770,"fila":6,"publicado":3764,"aprovado_ultima":2,"reprovado_ultima":18,"erro":""},"Philosophy":{"chegou":2567,"fila":4,"publicado":2563,"aprovado_ultima":1,"reprovado_ultima":3,"erro":""},"Sociology":{"chegou":1466,"fila":2,"publicado":1464,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Literature":{"chegou":1632,"fila":8,"publicado":1624,"aprovado_ultima":4,"reprovado_ultima":8,"erro":""},"General Knowledge":{"chegou":1472,"fila":4,"publicado":1468,"aprovado_ultima":1,"reprovado_ultima":4,"erro":""},"Computer Science":{"chegou":1666,"fila":3,"publicado":1663,"aprovado_ultima":0,"reprovado_ultima":16,"erro":""},"Game":{"chegou":1711,"fila":3,"publicado":1708,"aprovado_ultima":1,"reprovado_ultima":0,"erro":""}},"alerts":["Mathematics: 9 reprovado(s) na ultima rodada","Portuguese: 20 reprovado(s) na ultima rodada","English: 52 reprovado(s) na ultima rodada","Chemistry: 72 reprovado(s) na ultima rodada","Physics: 3 reprovado(s) na ultima rodada","History: 3 reprovado(s) na ultima rodada","Biology: 18 reprovado(s) na ultima rodada","Philosophy: 3 reprovado(s) na ultima rodada","Sociology: 3 reprovado(s) na ultima rodada","Literature: 8 reprovado(s) na ultima rodada","General Knowledge: 4 reprovado(s) na ultima rodada","Computer Science: 16 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Sailing Navigation Design: Points of Sail, Reefing and Storm Routing","disciplina":"Game","codigo":"Dragonfly-OSGLIvmfCtkP","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:53:46Z","url":"https://andradepsa.github.io/fly/articles/sailing-navigation-design-points-of-sail-reefing-storm-routing/"},{"titulo":"Pay What You Want: Charity Bundles, Price Sliders and the Indie Game Bundle Economy","disciplina":"Game","codigo":"Dragonfly-NlCGmsP58wWT","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:53:41Z","url":"https://andradepsa.github.io/fly/articles/pay-what-you-want-charity-bundles-indie-games-sliders/"},{"titulo":"Hospital Management Design: Triage, Staffing, Epidemics and Patient Flow","disciplina":"Game","codigo":"Dragonfly-laaOznDMpEf1","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:48:43Z","url":"https://andradepsa.github.io/fly/articles/hospital-management-design-triage-staffing-epidemics-patient-flow/"},{"titulo":"Midnight Queues: Retail Launch Nights, Preorder Rituals and the Theatre of Release Day","disciplina":"Game","codigo":"Dragonfly-oVGZWvDlrl9c","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:44:47Z","url":"https://andradepsa.github.io/fly/articles/midnight-queues-retail-launch-nights-preorder-rituals-release-day/"},{"titulo":"Weapon Attachment Design: Optics, Grips, Suppressors and Handling Tradeoffs","disciplina":"Game","codigo":"Dragonfly-ZcrJrJIl1Pkt","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:44:17Z","url":"https://andradepsa.github.io/fly/articles/weapon-attachment-design-optics-grips-suppressors-handling-tradeoffs/"},{"titulo":"The Decameron and the Plague Frame: Ten Storytellers, Florence, and Survival in Boccaccio","disciplina":"Literature","codigo":"Dragonfly-F677jlPl4nJU","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:42:10Z","url":"https://andradepsa.github.io/fly/articles/decameron-plague-storytellers-florence-boccaccio/"},{"titulo":"Medea and the Children She Kills: Jason, Exile, and Revenge in Euripides","disciplina":"Literature","codigo":"Dragonfly-N2fl2WBqJpfm","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:42:10Z","url":"https://andradepsa.github.io/fly/articles/medea-jason-children-exile-euripides/"},{"titulo":"Persuasion and the Second Chance: Anne Elliot, Wentworth, and Letters in Austen","disciplina":"Literature","codigo":"Dragonfly-FTkLkJ8oBjXm","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:42:10Z","url":"https://andradepsa.github.io/fly/articles/persuasion-anne-elliot-wentworth-letters-austen/"},{"titulo":"Weapon Durability Design: Breakage Warnings, Repair Costs and Improvised Arms","disciplina":"Game","codigo":"Dragonfly-1ik5hxK4CtBW","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:35:13Z","url":"https://andradepsa.github.io/fly/articles/weapon-durability-design-breakage-warnings-repair-costs-improvised-arms/"},{"titulo":"Siege Warfare Design: Breach Points, Supply Lines and Defender Advantage","disciplina":"Game","codigo":"Dragonfly-BZ4je4S70MKj","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T19:48:00Z","url":"https://andradepsa.github.io/fly/articles/siege-warfare-design-breach-points-supply-lines-defender-advantage/"},{"titulo":"MOBA Lane Objectives: Map Control, Team Fights and Comeback Windows","disciplina":"Game","codigo":"Dragonfly-kUAPgbTMxklV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:15:00Z","url":"https://andradepsa.github.io/fly/articles/moba-lane-objectives-map-control-comeback-windows/"},{"titulo":"Split-Screen Cooperative Play: Shared Cameras, Screen Space and Couch Coordination","disciplina":"Game","codigo":"Dragonfly-USt7sx3PDOsF","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:15:00Z","url":"https://andradepsa.github.io/fly/articles/split-screen-cooperative-play-shared-cameras-couch-coordination/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T02:10:57Z",
+ "totals": {
+  "chegou": 26504,
+  "fila": 170,
+  "publicado": 26334,
+  "aprovado_ultima": 8,
+  "reprovado_ultima": 149
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1353,
+   "fila": 5,
+   "publicado": 1348,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3,
+    "page/JSON missing reference [1]": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 1954,
+   "fila": 12,
+   "publicado": 1942,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 38,
+   "erro": "",
+   "motivos_reprovacao": {
+    "page/JSON missing reference [5]": 1,
+    "PDF must be 10-15 pages": 25,
+    "tema similar/repetido": 1,
+    "page/JSON missing reference [7]": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 6,
+    "page/JSON missing reference [3]": 2,
+    "page/JSON missing reference [8]": 1,
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 2,
+    "page/JSON missing reference [2]": 1
+   }
+  },
+  "English": {
+   "chegou": 1851,
+   "fila": 71,
+   "publicado": 1780,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 81,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "tema similar/repetido": 86,
+    "referencias fora do tema": 32,
+    "content quality 98/100 barred (minimum 85 and every criterio": 4
+   }
+  },
+  "Chemistry": {
+   "chegou": 1509,
+   "fila": 6,
+   "publicado": 1503,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 5
+   }
+  },
+  "Physics": {
+   "chegou": 1858,
+   "fila": 11,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 7,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "History": {
+   "chegou": 2286,
+   "fila": 4,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2
+   }
+  },
+  "Geography": {
+   "chegou": 1386,
+   "fila": 8,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2
+   }
+  },
+  "Biology": {
+   "chegou": 3775,
+   "fila": 11,
+   "publicado": 3764,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 2
+   }
+  },
+  "Philosophy": {
+   "chegou": 2567,
+   "fila": 4,
+   "publicado": 2563,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3
+   }
+  },
+  "Sociology": {
+   "chegou": 1469,
+   "fila": 5,
+   "publicado": 1464,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 2
+   }
+  },
+  "Literature": {
+   "chegou": 1634,
+   "fila": 10,
+   "publicado": 1624,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 2,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1476,
+   "fila": 8,
+   "publicado": 1468,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 1
+   }
+  },
+  "Computer Science": {
+   "chegou": 1669,
+   "fila": 6,
+   "publicado": 1663,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 4
+   }
+  },
+  "Game": {
+   "chegou": 1717,
+   "fila": 9,
+   "publicado": 1708,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  }
+ },
+ "alerts": [
+  "Mathematics: 4 reprovado(s) na ultima rodada",
+  "Portuguese: 38 reprovado(s) na ultima rodada",
+  "English: 81 reprovado(s) na ultima rodada",
+  "Chemistry: 2 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "History: 2 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
+  "Biology: 2 reprovado(s) na ultima rodada",
+  "Philosophy: 3 reprovado(s) na ultima rodada",
+  "Sociology: 2 reprovado(s) na ultima rodada",
+  "Literature: 4 reprovado(s) na ultima rodada",
+  "General Knowledge: 3 reprovado(s) na ultima rodada",
+  "Computer Science: 3 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Jargon Acronyms KPI ROI in Startup Investor Pitch Deck Language",
+   "disciplina": "English",
+   "codigo": "Dragonfly-IoKVNnfwQsVX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/jargon-acronyms-kpi-roi-in-startup-investor-pitch-deck-language/"
+  },
+  {
+   "titulo": "Advice Giving Tentativeness in Agony Aunt Column Response Writing",
+   "disciplina": "English",
+   "codigo": "Dragonfly-QIf2gtOXBDPK",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/advice-giving-tentativeness-in-agony-aunt-column-response-writing/"
+  },
+  {
+   "titulo": "Silent H Hour Honest in Job Interview Self Introduction Practice",
+   "disciplina": "English",
+   "codigo": "Dragonfly-3LpJqe7u1NJC",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/silent-h-hour-honest-in-job-interview-self-introduction-practice/"
+  },
+  {
+   "titulo": "Technical Vocabulary Photosynthesis Evaporation in Primary Science Glossary Entries",
+   "disciplina": "English",
+   "codigo": "Dragonfly-ZKnxrS99P8Ij",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/technical-vocabulary-photosynthesis-evaporation-in-primary-science-glossary-entries/"
+  },
+  {
+   "titulo": "Sailing Navigation Design: Points of Sail, Reefing and Storm Routing",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-OSGLIvmfCtkP",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:53:46Z",
+   "url": "https://andradepsa.github.io/fly/articles/sailing-navigation-design-points-of-sail-reefing-storm-routing/"
+  },
+  {
+   "titulo": "Pay What You Want: Charity Bundles, Price Sliders and the Indie Game Bundle Economy",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-NlCGmsP58wWT",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:53:41Z",
+   "url": "https://andradepsa.github.io/fly/articles/pay-what-you-want-charity-bundles-indie-games-sliders/"
+  },
+  {
+   "titulo": "Hospital Management Design: Triage, Staffing, Epidemics and Patient Flow",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-laaOznDMpEf1",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:48:43Z",
+   "url": "https://andradepsa.github.io/fly/articles/hospital-management-design-triage-staffing-epidemics-patient-flow/"
+  },
+  {
+   "titulo": "Midnight Queues: Retail Launch Nights, Preorder Rituals and the Theatre of Release Day",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-oVGZWvDlrl9c",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:44:47Z",
+   "url": "https://andradepsa.github.io/fly/articles/midnight-queues-retail-launch-nights-preorder-rituals-release-day/"
+  },
+  {
+   "titulo": "Weapon Attachment Design: Optics, Grips, Suppressors and Handling Tradeoffs",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-ZcrJrJIl1Pkt",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:44:17Z",
+   "url": "https://andradepsa.github.io/fly/articles/weapon-attachment-design-optics-grips-suppressors-handling-tradeoffs/"
+  },
+  {
+   "titulo": "The Decameron and the Plague Frame: Ten Storytellers, Florence, and Survival in Boccaccio",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-F677jlPl4nJU",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:42:10Z",
+   "url": "https://andradepsa.github.io/fly/articles/decameron-plague-storytellers-florence-boccaccio/"
+  },
+  {
+   "titulo": "Medea and the Children She Kills: Jason, Exile, and Revenge in Euripides",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-N2fl2WBqJpfm",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:42:10Z",
+   "url": "https://andradepsa.github.io/fly/articles/medea-jason-children-exile-euripides/"
+  },
+  {
+   "titulo": "Persuasion and the Second Chance: Anne Elliot, Wentworth, and Letters in Austen",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-FTkLkJ8oBjXm",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:42:10Z",
+   "url": "https://andradepsa.github.io/fly/articles/persuasion-anne-elliot-wentworth-letters-austen/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 54,
+  "tema similar/repetido": 116,
+  "page/JSON missing reference [1]": 1,
+  "page/JSON missing reference [5]": 1,
+  "PDF must be 10-15 pages": 25,
+  "page/JSON missing reference [7]": 1,
+  "generation/LaTeX compilation failed (RuntimeError)": 7,
+  "page/JSON missing reference [3]": 2,
+  "page/JSON missing reference [8]": 1,
+  "generation/LaTeX compilation failed (UnicodeDecodeError)": 2,
+  "page/JSON missing reference [2]": 1,
+  "content quality 98/100 barred (minimum 85 and every criterio": 5,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
