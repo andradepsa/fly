@@ -61,15 +61,22 @@ def main():
         index={"by_discipline":{},"latest":[],"index_error":str(e)[:120]}
     by=index.get("by_discipline") or {}
     rows={}; alerts=[]; totals={"chegou":0,"fila":0,"publicado":0,"aprovado_ultima":0,"reprovado_ultima":0}
+    _disc_vols=(_vol.get("disciplines") or {}) if "_vol" in dir() else {}
     for name,slug in DISC:
-        try:
-            listing=get(f"https://api.github.com/repos/andradepsa/dragonfly-{slug}/contents/article-inbox")
-            fila=sum(1 for f in listing if f.get("type")=="file" and f["name"].lower().endswith(".json"))
-        except Exception as e:
-            fila=0; erro_fila="" if "404" in str(e) else str(e)[:120]
+        # Virada 1GB: fila soma inbox de TODOS os volumes da disciplina
+        # (ex.: biology + biology-2), nao so o primeiro. Correcao 2026-12-30.
+        _repos=(_disc_vols.get(name) or {}).get("volumes") or [f"dragonfly-{slug}"]
+        fila=0; erro_fila=""
+        for _repo in _repos:
+            try:
+                listing=get(f"https://api.github.com/repos/andradepsa/{_repo}/contents/article-inbox")
+                fila+=sum(1 for f in listing if f.get("type")=="file" and f["name"].lower().endswith(".json"))
+            except Exception as e:
+                if "404" not in str(e): erro_fila=str(e)[:120]
         pub=int(by.get(name) or 0); apr=rej=0; erro=locals().get("erro_fila","")
         try:
-            rep=get(f"https://raw.githubusercontent.com/andradepsa/dragonfly-{slug}/main/latest-report.json")
+            _ativo=(_disc_vols.get(name) or {}).get("active") or f"dragonfly-{slug}"
+            rep=get(f"https://raw.githubusercontent.com/andradepsa/{_ativo}/main/latest-report.json")
             apr=len(rep.get("approved") or []); r=rep.get("rejected") or 0
             rej=len(r) if isinstance(r,list) else int(r or 0)
             erro=(rep.get("code_error") or "") or (rep.get("showcase_error") or "")
