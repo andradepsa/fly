@@ -1,1 +1,370 @@
-{"generated_at":"2026-12-30T11:55:00Z","totals":{"chegou":26715,"fila":136,"publicado":26579,"aprovado_ultima":7,"reprovado_ultima":47},"disciplines":{"Mathematics":{"chegou":1371,"fila":5,"publicado":1366,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Portuguese":{"chegou":2052,"fila":11,"publicado":2041,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"English":{"chegou":1808,"fila":3,"publicado":1805,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Chemistry":{"chegou":1506,"fila":3,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Physics":{"chegou":1850,"fila":3,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"History":{"chegou":2287,"fila":5,"publicado":2282,"aprovado_ultima":2,"reprovado_ultima":4,"erro":""},"Geography":{"chegou":1384,"fila":5,"publicado":1379,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Biology":{"chegou":3836,"fila":70,"publicado":3766,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Philosophy":{"chegou":2578,"fila":13,"publicado":2565,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Sociology":{"chegou":1467,"fila":2,"publicado":1465,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Literature":{"chegou":1680,"fila":5,"publicado":1675,"aprovado_ultima":1,"reprovado_ultima":2,"erro":""},"General Knowledge":{"chegou":1474,"fila":4,"publicado":1470,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Computer Science":{"chegou":1691,"fila":5,"publicado":1686,"aprovado_ultima":1,"reprovado_ultima":4,"erro":""},"Game":{"chegou":1731,"fila":2,"publicado":1729,"aprovado_ultima":3,"reprovado_ultima":0,"erro":""}},"alerts":["Mathematics: 5 reprovado(s) na ultima rodada","Portuguese: 7 reprovado(s) na ultima rodada","English: 3 reprovado(s) na ultima rodada","Chemistry: 2 reprovado(s) na ultima rodada","Physics: 3 reprovado(s) na ultima rodada","History: 4 reprovado(s) na ultima rodada","Geography: 2 reprovado(s) na ultima rodada","Biology: 3 reprovado(s) na ultima rodada","Philosophy: 5 reprovado(s) na ultima rodada","Sociology: 3 reprovado(s) na ultima rodada","Literature: 2 reprovado(s) na ultima rodada","General Knowledge: 4 reprovado(s) na ultima rodada","Computer Science: 4 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Orchard caravan routes in castle hobby workshops: How random draws invites fair rematches","disciplina":"Game","codigo":"Dragonfly-83Ndpq0SYId0","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T11:47:00Z","url":"https://andradepsa.github.io/fly/articles/orchard-caravan-routes-in-castle-hobby-workshops-how-random-draws-invites-fair-rematches/"},{"titulo":"Sunlit whisper networks in vineyard town halls: Why friendly rivalry complicates individual glory","disciplina":"Game","codigo":"Dragonfly-2ZbrRBy3Zyol","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T10:43:00Z","url":"https://andradepsa.github.io/fly/articles/sunlit-whisper-networks-in-vineyard-town-halls-why-friendly-rivalry-complicates-individual-glory/"},{"titulo":"Juniper chess variants in birch scout huts: When hidden information reshapes bold experimentation","disciplina":"Game","codigo":"Dragonfly-Nunvh7F05xgi","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T10:25:00Z","url":"https://andradepsa.github.io/fly/articles/juniper-chess-variants-in-birch-scout-huts-when-hidden-information-reshapes-bold-experimentation/"},{"titulo":"Marxist Criticism: Ideology, Form and the History Inside the Text","disciplina":"Literature","codigo":"Dragonfly-Tbs0eTAC7J6p","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T11:24:00Z","url":"https://andradepsa.github.io/fly/articles/marxist-criticism-ideology-eagleton-form-as-content/"},{"titulo":"Paper puppet stages in hilltop hostel courtyards: Why printed guides unsettles pattern recognition","disciplina":"Game","codigo":"Dragonfly-Hhqe4cxcJWo0","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T23:48:00Z","url":"https://andradepsa.github.io/fly/articles/paper-puppet-stages-in-hilltop-hostel-courtyards-why-printed-guides-unsettles-pattern-recognition/"},{"titulo":"Copper echo chambers in mill tournament tents: When saved replays discourages collective memory","disciplina":"Game","codigo":"Dragonfly-GYMUxi5z8bht","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T13:50:00Z","url":"https://andradepsa.github.io/fly/articles/copper-echo-chambers-in-mill-tournament-tents-when-saved-replays-discourages-collective-memory/"},{"titulo":"Information Retrieval Ranking for Flood forecasting services under Observability instrumentation and alert fatigue","disciplina":"Computer Science","codigo":"Dragonfly-TAA55pEtiNrg","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T10:30:00Z","url":"https://andradepsa.github.io/fly/articles/information-retrieval-ranking-for-flood-forecasting-services-under-observability/"},{"titulo":"Marcio Souza and Galvez: An Emperor Invented in Acre","disciplina":"Literature","codigo":"Dragonfly-x1EcVcj9RNSc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:28:00Z","url":"https://andradepsa.github.io/fly/articles/marcio-souza-galvez-imperador-acre-satire/"},{"titulo":"Marcia Tiburi and Uma Fuga Perfeita e Sem Volta: Escape Without Return","disciplina":"Literature","codigo":"Dragonfly-vTRhmXRAirzX","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/marcia-tiburi-fuga-perfeita-sem-volta-novel/"},{"titulo":"Lebanese Arabic Lexicon in Brazilian Merchant Families","disciplina":"Portuguese","codigo":"Dragonfly-UcnmDkOTKaNP","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-20T18:06:00Z","url":"https://andradepsa.github.io/fly/articles/lebanese-arabic-portuguese-merchant-lexicon-brazil/"},{"titulo":"Marcelo Mirisola and Joana a Contragosto: Cynicism as Confession","disciplina":"Literature","codigo":"Dragonfly-NFPh1Cd9HaGY","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:39:00Z","url":"https://andradepsa.github.io/fly/articles/marcelo-mirisola-joana-contragosto-cynical-city/"},{"titulo":"Marcelo Rubens Paiva and Blecaute: Three Friends in an Empty City","disciplina":"Literature","codigo":"Dragonfly-qcMC5awHaGtc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:23:00Z","url":"https://andradepsa.github.io/fly/articles/marcelo-rubens-paiva-blecaute-empty-city/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T11:54:08Z",
+ "totals": {
+  "chegou": 26711,
+  "fila": 136,
+  "publicado": 26575,
+  "aprovado_ultima": 7,
+  "reprovado_ultima": 47
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1371,
+   "fila": 5,
+   "publicado": 1366,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 1,
+    "content quality 98/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 1,
+    "referencias fora do tema": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 2052,
+   "fila": 11,
+   "publicado": 2041,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 1,
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 4,
+    "PDF must be 10-15 pages": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "English": {
+   "chegou": 1808,
+   "fila": 3,
+   "publicado": 1805,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3
+   }
+  },
+  "Chemistry": {
+   "chegou": 1506,
+   "fila": 3,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T04": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 7
+   }
+  },
+  "Physics": {
+   "chegou": 1850,
+   "fila": 3,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T07": 3,
+    "content quality 96/100 barred (minimum 85 and every criterio": 3,
+    "tema similar/repetido": 4
+   }
+  },
+  "History": {
+   "chegou": 2287,
+   "fila": 5,
+   "publicado": 2282,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Geography": {
+   "chegou": 1384,
+   "fila": 5,
+   "publicado": 1379,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2
+   }
+  },
+  "Biology": {
+   "chegou": 3836,
+   "fila": 70,
+   "publicado": 3766,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2578,
+   "fila": 13,
+   "publicado": 2565,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 2,
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3
+   }
+  },
+  "Sociology": {
+   "chegou": 1467,
+   "fila": 2,
+   "publicado": 1465,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3
+   }
+  },
+  "Literature": {
+   "chegou": 1679,
+   "fila": 5,
+   "publicado": 1674,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "PDF missing title": 1,
+    "referencias fora do tema": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1474,
+   "fila": 4,
+   "publicado": 1470,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4
+   }
+  },
+  "Computer Science": {
+   "chegou": 1691,
+   "fila": 5,
+   "publicado": 1686,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 5
+   }
+  },
+  "Game": {
+   "chegou": 1728,
+   "fila": 2,
+   "publicado": 1726,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  }
+ },
+ "alerts": [
+  "Mathematics: 5 reprovado(s) na ultima rodada",
+  "Portuguese: 7 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
+  "Chemistry: 2 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "History: 4 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 5 reprovado(s) na ultima rodada",
+  "Sociology: 3 reprovado(s) na ultima rodada",
+  "Literature: 2 reprovado(s) na ultima rodada",
+  "General Knowledge: 4 reprovado(s) na ultima rodada",
+  "Computer Science: 4 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Paper puppet stages in hilltop hostel courtyards: Why printed guides unsettles pattern recognition",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-Hhqe4cxcJWo0",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T23:48:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/paper-puppet-stages-in-hilltop-hostel-courtyards-why-printed-guides-unsettles-pattern-recognition/"
+  },
+  {
+   "titulo": "Copper echo chambers in mill tournament tents: When saved replays discourages collective memory",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-GYMUxi5z8bht",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T13:50:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/copper-echo-chambers-in-mill-tournament-tents-when-saved-replays-discourages-collective-memory/"
+  },
+  {
+   "titulo": "Information Retrieval Ranking for Flood forecasting services under Observability instrumentation and alert fatigue",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-TAA55pEtiNrg",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T10:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/information-retrieval-ranking-for-flood-forecasting-services-under-observability/"
+  },
+  {
+   "titulo": "Marcio Souza and Galvez: An Emperor Invented in Acre",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-x1EcVcj9RNSc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:28:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/marcio-souza-galvez-imperador-acre-satire/"
+  },
+  {
+   "titulo": "Marcia Tiburi and Uma Fuga Perfeita e Sem Volta: Escape Without Return",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-vTRhmXRAirzX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/marcia-tiburi-fuga-perfeita-sem-volta-novel/"
+  },
+  {
+   "titulo": "Lebanese Arabic Lexicon in Brazilian Merchant Families",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-UcnmDkOTKaNP",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-20T18:06:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lebanese-arabic-portuguese-merchant-lexicon-brazil/"
+  },
+  {
+   "titulo": "Marcelo Mirisola and Joana a Contragosto: Cynicism as Confession",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-NFPh1Cd9HaGY",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:39:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/marcelo-mirisola-joana-contragosto-cynical-city/"
+  },
+  {
+   "titulo": "Marcelo Rubens Paiva and Blecaute: Three Friends in an Empty City",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-qcMC5awHaGtc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:23:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/marcelo-rubens-paiva-blecaute-empty-city/"
+  },
+  {
+   "titulo": "Reading a Lead Sheet: Chord Symbols Above the Lyric",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-uh6eEz4lNTEK",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lead-sheet-chord-symbols-song-reading/"
+  },
+  {
+   "titulo": "The Layaway Payment Booklet in Portuguese: Instalments, Stamps and Proof of Every Payment",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-rR02O4qNCk1v",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:19:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/layaway-carne-payment-booklet-portuguese/"
+  },
+  {
+   "titulo": "Lateral Release in Portuguese Stop-Lateral Sequences: Atlas",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-TqCcXWvyy30S",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lateral-release-stop-lateral-atlas-portuguese/"
+  },
+  {
+   "titulo": "Lateral Reading for Source Evaluation: Teaching Students to Judge Online Claims by Leaving the Page",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-0rzVC4lYKl5a",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:03:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lateral-reading-source-evaluation-online-claims-students/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "generation/LaTeX compilation failed (UnicodeDecodeError)": 4,
+  "content quality 98/100 barred (minimum 85 and every criterio": 2,
+  "tema similar/repetido": 30,
+  "referencias fora do tema": 26,
+  "generation/LaTeX compilation failed (RuntimeError)": 3,
+  "PDF must be 10-15 pages": 1,
+  "published_at '2027-02-09T04": 2,
+  "content quality 96/100 barred (minimum 85 and every criterio": 5,
+  "published_at '2027-02-09T07": 3,
+  "PDF missing title": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
