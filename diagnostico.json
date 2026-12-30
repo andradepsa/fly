@@ -1,1 +1,361 @@
-{"generated_at":"2026-12-30T23:28:07Z","totals":{"chegou":27091,"fila":129,"publicado":26962,"aprovado_ultima":20,"reprovado_ultima":71},"disciplines":{"Mathematics":{"chegou":1407,"fila":15,"publicado":1392,"aprovado_ultima":1,"reprovado_ultima":5,"erro":""},"Portuguese":{"chegou":2131,"fila":6,"publicado":2125,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"English":{"chegou":1827,"fila":4,"publicado":1823,"aprovado_ultima":0,"reprovado_ultima":1,"erro":""},"Chemistry":{"chegou":1516,"fila":13,"publicado":1503,"aprovado_ultima":3,"reprovado_ultima":3,"erro":""},"Physics":{"chegou":1850,"fila":3,"publicado":1847,"aprovado_ultima":1,"reprovado_ultima":2,"erro":""},"History":{"chegou":2290,"fila":3,"publicado":2287,"aprovado_ultima":1,"reprovado_ultima":1,"erro":""},"Geography":{"chegou":1394,"fila":8,"publicado":1386,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Biology":{"chegou":3802,"fila":25,"publicado":3777,"aprovado_ultima":0,"reprovado_ultima":11,"erro":""},"Philosophy":{"chegou":2582,"fila":13,"publicado":2569,"aprovado_ultima":3,"reprovado_ultima":6,"erro":""},"Sociology":{"chegou":1472,"fila":7,"publicado":1465,"aprovado_ultima":4,"reprovado_ultima":22,"erro":""},"Literature":{"chegou":1741,"fila":9,"publicado":1732,"aprovado_ultima":1,"reprovado_ultima":11,"erro":""},"General Knowledge":{"chegou":1490,"fila":14,"publicado":1476,"aprovado_ultima":2,"reprovado_ultima":2,"erro":""},"Computer Science":{"chegou":1703,"fila":7,"publicado":1696,"aprovado_ultima":2,"reprovado_ultima":2,"erro":""},"Game":{"chegou":1886,"fila":2,"publicado":1884,"aprovado_ultima":2,"reprovado_ultima":3,"erro":""}},"alerts":["Mathematics: 5 reprovado(s) na ultima rodada","English: 1 reprovado(s) na ultima rodada","Chemistry: 3 reprovado(s) na ultima rodada","Physics: 2 reprovado(s) na ultima rodada","History: 1 reprovado(s) na ultima rodada","Geography: 2 reprovado(s) na ultima rodada","Biology: 11 reprovado(s) na ultima rodada","Philosophy: 6 reprovado(s) na ultima rodada","Sociology: 22 reprovado(s) na ultima rodada","Literature: 11 reprovado(s) na ultima rodada","General Knowledge: 2 reprovado(s) na ultima rodada","Computer Science: 2 reprovado(s) na ultima rodada","Game: 3 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Adaptation and Reproduction in Public Libraries: Theory And Application","disciplina":"Biology","codigo":"Dragonfly-xIVYA8StoU62","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/biology-adaptation-reproduction-public-libraries-theory-and-application-356034/"},{"titulo":"Ivory echo chambers in forge gallery mezzanines: When mixed ages obscures group trust","disciplina":"Game","codigo":"Dragonfly-qH38COcutE8L","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T15:39:00Z","url":"https://andradepsa.github.io/fly/articles/ivory-echo-chambers-in-forge-gallery-mezzanines-when-mixed-ages-obscures-group-trust/"},{"titulo":"Sixty Deaths, One Ledger: Return of the Obra Dinn and Deduction as Mourning","disciplina":"Literature","codigo":"Dragonfly-iou6OSyeEJXa","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:37:00Z","url":"https://andradepsa.github.io/fly/articles/obra-dinn-insurance-death-deduction-game/"},{"titulo":"Faded worked examples for learning linear equations: scaffolding, transfer and the expertise reversal boundary","disciplina":"Mathematics","codigo":"Dragonfly-eC1F8TaGOLCP","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-30T22:47:20Z","url":"https://andradepsa.github.io/fly/articles/faded-worked-examples-linear-equations-mathematics-learning/"},{"titulo":"Oral and Archives in Workplace Training: Technology And Mediation","disciplina":"History","codigo":"Dragonfly-viXblwtt9CxS","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/history-oral-archives-workplace-training-technology-and-mediation-8200605/"},{"titulo":"Iron horse fairs in upland hobby workshops: Why noisy rooms rewards rules literacy","disciplina":"Game","codigo":"Dragonfly-yJuc3fZDUf3p","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T13:03:00Z","url":"https://andradepsa.github.io/fly/articles/iron-horse-fairs-in-upland-hobby-workshops-why-noisy-rooms-rewards-rules-literacy/"},{"titulo":"Rethinking Dispersive Equation Analysis through Fractional Laplacian extension formulations in Aquifer recharge estimation","disciplina":"Mathematics","codigo":"Dragonfly-46av2MRrotZE","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T10:30:00Z","url":"https://andradepsa.github.io/fly/articles/rethinking-dispersive-equation-analysis-through-fractional-laplacian-extension/"},{"titulo":"Prosody Prediction for Portuguese Questions in Neural Text-to-Speech","disciplina":"Portuguese","codigo":"Dragonfly-5AVkRLPDUglp","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:27:00Z","url":"https://andradepsa.github.io/fly/articles/neural-tts-prosody-portuguese-question-intonation/"},{"titulo":"The Inverted Pyramid: Reading News Leads for What Matters Most","disciplina":"Portuguese","codigo":"Dragonfly-MP7GwknUG2OX","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T10:08:00Z","url":"https://andradepsa.github.io/fly/articles/news-inverted-pyramid-lead-comprehension/"},{"titulo":"How Antibiotic Resistance Spreads: Resistance Genes, Selection and One Health","disciplina":"General Knowledge","codigo":"Dragonfly-CxyuTbExNvbz","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-30T22:44:55Z","url":"https://andradepsa.github.io/fly/articles/how-antibiotic-resistance-spreads-genes-selection-one-health/"},{"titulo":"Lantern mask exchanges in stationside boathouse lofts: Why house rules obscures shared credit","disciplina":"Game","codigo":"Dragonfly-YQlmIRaHqcHW","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T15:45:00Z","url":"https://andradepsa.github.io/fly/articles/lantern-mask-exchanges-in-stationside-boathouse-lofts-why-house-rules-obscures-shared-credit/"},{"titulo":"Crimson harbour dues in gardenside village institutes: How borrowed components rewards team loyalty","disciplina":"Game","codigo":"Dragonfly-TpQgAaL0A05V","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T01:50:00Z","url":"https://andradepsa.github.io/fly/articles/crimson-harbour-dues-in-gardenside-village-institutes-how-borrowed-components-rewards-team-loyalty/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T23:31:33Z",
+ "totals": {
+  "chegou": 27011,
+  "fila": 48,
+  "publicado": 26963,
+  "aprovado_ultima": 13,
+  "reprovado_ultima": 52
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1403,
+   "fila": 11,
+   "publicado": 1392,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "page/JSON missing reference [8]": 1,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 2132,
+   "fila": 7,
+   "publicado": 2125,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "English": {
+   "chegou": 1823,
+   "fila": 0,
+   "publicado": 1823,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 14
+   }
+  },
+  "Chemistry": {
+   "chegou": 1515,
+   "fila": 12,
+   "publicado": 1503,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T06": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 7,
+    "referencias fora do tema": 1
+   }
+  },
+  "Physics": {
+   "chegou": 1850,
+   "fila": 3,
+   "publicado": 1847,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T10": 2,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 5
+   }
+  },
+  "History": {
+   "chegou": 2290,
+   "fila": 3,
+   "publicado": 2287,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Geography": {
+   "chegou": 1394,
+   "fila": 8,
+   "publicado": 1386,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 8
+   }
+  },
+  "Biology": {
+   "chegou": 3777,
+   "fila": 0,
+   "publicado": 3777,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2569,
+   "fila": 0,
+   "publicado": 2569,
+   "aprovado_ultima": 5,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 13,
+    "page/JSON missing reference [6]": 1,
+    "page/JSON missing reference [8]": 1,
+    "page/JSON missing reference [5]": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1466,
+   "fila": 1,
+   "publicado": 1465,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 5
+   }
+  },
+  "Literature": {
+   "chegou": 1733,
+   "fila": 0,
+   "publicado": 1733,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1476,
+   "fila": 0,
+   "publicado": 1476,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 15,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 30
+   }
+  },
+  "Computer Science": {
+   "chegou": 1699,
+   "fila": 3,
+   "publicado": 1696,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 4
+   }
+  },
+  "Game": {
+   "chegou": 1884,
+   "fila": 0,
+   "publicado": 1884,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 3 reprovado(s) na ultima rodada",
+  "English: 4 reprovado(s) na ultima rodada",
+  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "Physics: 2 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 8 reprovado(s) na ultima rodada",
+  "Sociology: 7 reprovado(s) na ultima rodada",
+  "Literature: 1 reprovado(s) na ultima rodada",
+  "General Knowledge: 15 reprovado(s) na ultima rodada",
+  "Computer Science: 2 reprovado(s) na ultima rodada",
+  "Game: 2 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Narrative and Realism in Museums: Challenges And Responses",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-f6vlxAjhydzZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/literature-narrative-realism-museums-challenges-and-responses-356832/"
+  },
+  {
+   "titulo": "Adaptation and Reproduction in Public Libraries: Theory And Application",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-xIVYA8StoU62",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/biology-adaptation-reproduction-public-libraries-theory-and-application-356034/"
+  },
+  {
+   "titulo": "Ivory echo chambers in forge gallery mezzanines: When mixed ages obscures group trust",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-qH38COcutE8L",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T15:39:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/ivory-echo-chambers-in-forge-gallery-mezzanines-when-mixed-ages-obscures-group-trust/"
+  },
+  {
+   "titulo": "Sixty Deaths, One Ledger: Return of the Obra Dinn and Deduction as Mourning",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-iou6OSyeEJXa",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:37:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/obra-dinn-insurance-death-deduction-game/"
+  },
+  {
+   "titulo": "Faded worked examples for learning linear equations: scaffolding, transfer and the expertise reversal boundary",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-eC1F8TaGOLCP",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-30T22:47:20Z",
+   "url": "https://andradepsa.github.io/fly/articles/faded-worked-examples-linear-equations-mathematics-learning/"
+  },
+  {
+   "titulo": "Oral and Archives in Workplace Training: Technology And Mediation",
+   "disciplina": "History",
+   "codigo": "Dragonfly-viXblwtt9CxS",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/history-oral-archives-workplace-training-technology-and-mediation-8200605/"
+  },
+  {
+   "titulo": "Iron horse fairs in upland hobby workshops: Why noisy rooms rewards rules literacy",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-yJuc3fZDUf3p",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T13:03:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/iron-horse-fairs-in-upland-hobby-workshops-why-noisy-rooms-rewards-rules-literacy/"
+  },
+  {
+   "titulo": "Rethinking Dispersive Equation Analysis through Fractional Laplacian extension formulations in Aquifer recharge estimation",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-46av2MRrotZE",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T10:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/rethinking-dispersive-equation-analysis-through-fractional-laplacian-extension/"
+  },
+  {
+   "titulo": "Prosody Prediction for Portuguese Questions in Neural Text-to-Speech",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-5AVkRLPDUglp",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:27:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/neural-tts-prosody-portuguese-question-intonation/"
+  },
+  {
+   "titulo": "The Inverted Pyramid: Reading News Leads for What Matters Most",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-MP7GwknUG2OX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T10:08:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/news-inverted-pyramid-lead-comprehension/"
+  },
+  {
+   "titulo": "How Antibiotic Resistance Spreads: Resistance Genes, Selection and One Health",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-CxyuTbExNvbz",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-30T22:44:55Z",
+   "url": "https://andradepsa.github.io/fly/articles/how-antibiotic-resistance-spreads-genes-selection-one-health/"
+  },
+  {
+   "titulo": "Lantern mask exchanges in stationside boathouse lofts: Why house rules obscures shared credit",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-YQlmIRaHqcHW",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T15:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lantern-mask-exchanges-in-stationside-boathouse-lofts-why-house-rules-obscures-shared-credit/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "page/JSON missing reference [8]": 2,
+  "referencias fora do tema": 17,
+  "tema similar/repetido": 93,
+  "published_at '2027-02-09T06": 2,
+  "content quality 96/100 barred (minimum 85 and every criterio": 1,
+  "published_at '2027-02-09T10": 2,
+  "page/JSON missing reference [6]": 1,
+  "page/JSON missing reference [5]": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
