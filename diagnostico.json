@@ -1,1 +1,358 @@
-{"generated_at":"2026-12-30T16:25:06Z","totals":{"chegou":26823,"fila":94,"publicado":26729,"aprovado_ultima":8,"reprovado_ultima":63},"disciplines":{"Mathematics":{"chegou":1380,"fila":8,"publicado":1372,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Portuguese":{"chegou":2078,"fila":3,"publicado":2075,"aprovado_ultima":3,"reprovado_ultima":1,"erro":""},"English":{"chegou":1815,"fila":5,"publicado":1810,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Chemistry":{"chegou":1511,"fila":8,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Physics":{"chegou":1857,"fila":10,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"History":{"chegou":2286,"fila":4,"publicado":2282,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Geography":{"chegou":1386,"fila":7,"publicado":1379,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Biology":{"chegou":3768,"fila":2,"publicado":3766,"aprovado_ultima":1,"reprovado_ultima":3,"erro":""},"Philosophy":{"chegou":2573,"fila":7,"publicado":2566,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Sociology":{"chegou":1473,"fila":8,"publicado":1465,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Literature":{"chegou":1700,"fila":7,"publicado":1693,"aprovado_ultima":1,"reprovado_ultima":6,"erro":""},"General Knowledge":{"chegou":1482,"fila":11,"publicado":1471,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Computer Science":{"chegou":1696,"fila":7,"publicado":1689,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Game":{"chegou":1818,"fila":7,"publicado":1811,"aprovado_ultima":3,"reprovado_ultima":2,"erro":""}},"alerts":["Mathematics: 6 reprovado(s) na ultima rodada","Portuguese: 1 reprovado(s) na ultima rodada","English: 7 reprovado(s) na ultima rodada","Chemistry: 5 reprovado(s) na ultima rodada","History: 6 reprovado(s) na ultima rodada","Geography: 5 reprovado(s) na ultima rodada","Biology: 3 reprovado(s) na ultima rodada","Philosophy: 6 reprovado(s) na ultima rodada","Sociology: 4 reprovado(s) na ultima rodada","Literature: 6 reprovado(s) na ultima rodada","General Knowledge: 7 reprovado(s) na ultima rodada","Computer Science: 5 reprovado(s) na ultima rodada","Game: 2 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Desert pattern looms in stationside school gyms: When traded favours clarifies quiet concentration","disciplina":"Game","codigo":"Dragonfly-p2T8oTDHB9Dy","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T18:03:00Z","url":"https://andradepsa.github.io/fly/articles/desert-pattern-looms-in-stationside-school-gyms-when-traded-favours-clarifies-quiet-concentration/"},{"titulo":"Iron route auctions in gardenside museum atriums: Why printed guides clarifies spatial reasoning","disciplina":"Game","codigo":"Dragonfly-fIs3OuNWE23j","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T05:28:00Z","url":"https://andradepsa.github.io/fly/articles/iron-route-auctions-in-gardenside-museum-atriums-why-printed-guides-clarifies-spatial-reasoning/"},{"titulo":"Canyon tile markets in quarry community barns: How mixed ages sharpens quiet concentration","disciplina":"Game","codigo":"Dragonfly-iCIbHDVzhxXe","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T01:53:00Z","url":"https://andradepsa.github.io/fly/articles/canyon-tile-markets-in-quarry-community-barns-how-mixed-ages-sharpens-quiet-concentration/"},{"titulo":"The Mirror Behind the Mark: Espelho de Correção and Fairness","disciplina":"Portuguese","codigo":"Dragonfly-toJxaeXrRS69","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:37:00Z","url":"https://andradepsa.github.io/fly/articles/marking-scheme-espelho-de-correcao-transparency/"},{"titulo":"Priming Without Seeing: Masked Translation Priming in Bilingual Word Recognition","disciplina":"Portuguese","codigo":"Dragonfly-TRJKI2Nk38ty","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:23:00Z","url":"https://andradepsa.github.io/fly/articles/masked-translation-priming-bilingual-lexical-access/"},{"titulo":"Mas and Mais: One Latin More Splits into But and More","disciplina":"Portuguese","codigo":"Dragonfly-u1ZWs1o5DlRW","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:00:00Z","url":"https://andradepsa.github.io/fly/articles/mas-mais-magis-but-more-doublet/"},{"titulo":"Second Chances With Standards: Mastery Retakes in Portuguese Assessment","disciplina":"Portuguese","codigo":"Dragonfly-enXxJKKyijwT","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:50:00Z","url":"https://andradepsa.github.io/fly/articles/mastery-retakes-grade-recovery-portuguese-assessment-policy/"},{"titulo":"Marriage Certificates in Portuguese: Property Regimes, Name Changes and Proof of Union","disciplina":"Portuguese","codigo":"Dragonfly-L9wR3KAGWtip","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:56:00Z","url":"https://andradepsa.github.io/fly/articles/marriage-certificate-certidao-casamento-portuguese/"},{"titulo":"Mas e o Caso de...? Counterexamples in Classroom Debate in Portuguese","disciplina":"Portuguese","codigo":"Dragonfly-7FrPe71RlbmG","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:25:00Z","url":"https://andradepsa.github.io/fly/articles/mas-e-o-caso-de-counterexamples-classroom-debate-portuguese/"},{"titulo":"Moonlit echo chambers in castle scout huts: How borrowed components clarifies lively debate","disciplina":"Game","codigo":"Dragonfly-tJYXZAlholuh","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T14:40:00Z","url":"https://andradepsa.github.io/fly/articles/moonlit-echo-chambers-in-castle-scout-huts-how-borrowed-components-clarifies-lively-debate/"},{"titulo":"Garden chess variants in stationside scout huts: Why worn pieces discourages calm recovery","disciplina":"Game","codigo":"Dragonfly-lobcIvUJjEnL","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T11:19:00Z","url":"https://andradepsa.github.io/fly/articles/garden-chess-variants-in-stationside-scout-huts-why-worn-pieces-discourages-calm-recovery/"},{"titulo":"Silver riddle contests in harbourside school gyms: How house rules complicates team loyalty","disciplina":"Game","codigo":"Dragonfly-eF4pZkMA1iy0","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T06:45:00Z","url":"https://andradepsa.github.io/fly/articles/silver-riddle-contests-in-harbourside-school-gyms-how-house-rules-complicates-team-loyalty/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T16:19:33Z",
+ "totals": {
+  "chegou": 26795,
+  "fila": 66,
+  "publicado": 26729,
+  "aprovado_ultima": 8,
+  "reprovado_ultima": 65
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1377,
+   "fila": 5,
+   "publicado": 1372,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 3
+   }
+  },
+  "Portuguese": {
+   "chegou": 2079,
+   "fila": 4,
+   "publicado": 2075,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 5,
+    "referencias fora do tema": 6,
+    "content quality 100/100 barred (minimum 85 and every criteri": 1
+   }
+  },
+  "English": {
+   "chegou": 1812,
+   "fila": 2,
+   "publicado": 1810,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 14
+   }
+  },
+  "Chemistry": {
+   "chegou": 1508,
+   "fila": 5,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T05": 5,
+    "content quality 96/100 barred (minimum 85 and every criterio": 5,
+    "tema similar/repetido": 10
+   }
+  },
+  "Physics": {
+   "chegou": 1854,
+   "fila": 7,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "History": {
+   "chegou": 2283,
+   "fila": 1,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6
+   }
+  },
+  "Geography": {
+   "chegou": 1384,
+   "fila": 5,
+   "publicado": 1379,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 1
+   }
+  },
+  "Biology": {
+   "chegou": 3766,
+   "fila": 0,
+   "publicado": 3766,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2571,
+   "fila": 5,
+   "publicado": 2566,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 9
+   }
+  },
+  "Sociology": {
+   "chegou": 1470,
+   "fila": 5,
+   "publicado": 1465,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 3,
+    "Theoretical Background must cite at least 2 distinct recogni": 1
+   }
+  },
+  "Literature": {
+   "chegou": 1703,
+   "fila": 10,
+   "publicado": 1693,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1478,
+   "fila": 7,
+   "publicado": 1471,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7
+   }
+  },
+  "Computer Science": {
+   "chegou": 1694,
+   "fila": 5,
+   "publicado": 1689,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 4
+   }
+  },
+  "Game": {
+   "chegou": 1816,
+   "fila": 5,
+   "publicado": 1811,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 2
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 6 reprovado(s) na ultima rodada",
+  "Portuguese: 8 reprovado(s) na ultima rodada",
+  "English: 7 reprovado(s) na ultima rodada",
+  "Chemistry: 5 reprovado(s) na ultima rodada",
+  "History: 6 reprovado(s) na ultima rodada",
+  "Geography: 5 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 6 reprovado(s) na ultima rodada",
+  "Sociology: 4 reprovado(s) na ultima rodada",
+  "Literature: 1 reprovado(s) na ultima rodada",
+  "General Knowledge: 7 reprovado(s) na ultima rodada",
+  "Computer Science: 5 reprovado(s) na ultima rodada",
+  "Game: 2 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Desert pattern looms in stationside school gyms: When traded favours clarifies quiet concentration",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-p2T8oTDHB9Dy",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T18:03:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/desert-pattern-looms-in-stationside-school-gyms-when-traded-favours-clarifies-quiet-concentration/"
+  },
+  {
+   "titulo": "Iron route auctions in gardenside museum atriums: Why printed guides clarifies spatial reasoning",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-fIs3OuNWE23j",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T05:28:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/iron-route-auctions-in-gardenside-museum-atriums-why-printed-guides-clarifies-spatial-reasoning/"
+  },
+  {
+   "titulo": "Canyon tile markets in quarry community barns: How mixed ages sharpens quiet concentration",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-iCIbHDVzhxXe",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T01:53:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/canyon-tile-markets-in-quarry-community-barns-how-mixed-ages-sharpens-quiet-concentration/"
+  },
+  {
+   "titulo": "The Mirror Behind the Mark: Espelho de Correção and Fairness",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-toJxaeXrRS69",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:37:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/marking-scheme-espelho-de-correcao-transparency/"
+  },
+  {
+   "titulo": "Priming Without Seeing: Masked Translation Priming in Bilingual Word Recognition",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-TRJKI2Nk38ty",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:23:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/masked-translation-priming-bilingual-lexical-access/"
+  },
+  {
+   "titulo": "Mas and Mais: One Latin More Splits into But and More",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-u1ZWs1o5DlRW",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mas-mais-magis-but-more-doublet/"
+  },
+  {
+   "titulo": "Second Chances With Standards: Mastery Retakes in Portuguese Assessment",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-enXxJKKyijwT",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:50:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mastery-retakes-grade-recovery-portuguese-assessment-policy/"
+  },
+  {
+   "titulo": "Marriage Certificates in Portuguese: Property Regimes, Name Changes and Proof of Union",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-L9wR3KAGWtip",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:56:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/marriage-certificate-certidao-casamento-portuguese/"
+  },
+  {
+   "titulo": "Mas e o Caso de...? Counterexamples in Classroom Debate in Portuguese",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-7FrPe71RlbmG",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mas-e-o-caso-de-counterexamples-classroom-debate-portuguese/"
+  },
+  {
+   "titulo": "Moonlit echo chambers in castle scout huts: How borrowed components clarifies lively debate",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-tJYXZAlholuh",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T14:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/moonlit-echo-chambers-in-castle-scout-huts-how-borrowed-components-clarifies-lively-debate/"
+  },
+  {
+   "titulo": "Garden chess variants in stationside scout huts: Why worn pieces discourages calm recovery",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-lobcIvUJjEnL",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T11:19:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/garden-chess-variants-in-stationside-scout-huts-why-worn-pieces-discourages-calm-recovery/"
+  },
+  {
+   "titulo": "Silver riddle contests in harbourside school gyms: How house rules complicates team loyalty",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-eF4pZkMA1iy0",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T06:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/silver-riddle-contests-in-harbourside-school-gyms-how-house-rules-complicates-team-loyalty/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 48,
+  "tema similar/repetido": 51,
+  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "published_at '2027-02-09T05": 5,
+  "content quality 96/100 barred (minimum 85 and every criterio": 5,
+  "Theoretical Background must cite at least 2 distinct recogni": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
