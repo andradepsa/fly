@@ -1,47 +1,46 @@
 {
- "generated_at": "2026-12-30T16:19:33Z",
+ "generated_at": "2026-12-30T16:29:47Z",
  "totals": {
-  "chegou": 26795,
+  "chegou": 26802,
   "fila": 66,
-  "publicado": 26729,
+  "publicado": 26736,
   "aprovado_ultima": 8,
-  "reprovado_ultima": 65
+  "reprovado_ultima": 60
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1377,
-   "fila": 5,
+   "chegou": 1378,
+   "fila": 6,
    "publicado": 1372,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 6,
-    "tema similar/repetido": 3
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 5
    }
   },
   "Portuguese": {
-   "chegou": 2079,
-   "fila": 4,
-   "publicado": 2075,
-   "aprovado_ultima": 4,
-   "reprovado_ultima": 8,
+   "chegou": 2081,
+   "fila": 3,
+   "publicado": 2078,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 5,
-    "referencias fora do tema": 6,
-    "content quality 100/100 barred (minimum 85 and every criteri": 1
+    "tema similar/repetido": 4,
+    "referencias fora do tema": 3
    }
   },
   "English": {
-   "chegou": 1812,
-   "fila": 2,
+   "chegou": 1816,
+   "fila": 6,
    "publicado": 1810,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 2,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 14
+    "tema similar/repetido": 2
    }
   },
   "Chemistry": {
@@ -53,8 +52,9 @@
    "erro": "",
    "motivos_reprovacao": {
     "published_at '2027-02-09T05": 5,
-    "content quality 96/100 barred (minimum 85 and every criterio": 5,
-    "tema similar/repetido": 10
+    "content quality 96/100 barred (minimum 85 and every criterio": 3,
+    "tema similar/repetido": 23,
+    "referencias fora do tema": 2
    }
   },
   "Physics": {
@@ -62,19 +62,24 @@
    "fila": 7,
    "publicado": 1847,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "",
-   "motivos_reprovacao": {}
-  },
-  "History": {
-   "chegou": 2283,
-   "fila": 1,
-   "publicado": 2282,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 6
+    "published_at '2027-02-09T08": 7,
+    "content quality 96/100 barred (minimum 85 and every criterio": 5,
+    "tema similar/repetido": 18,
+    "referencias fora do tema": 2
+   }
+  },
+  "History": {
+   "chegou": 2287,
+   "fila": 5,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1
    }
   },
   "Geography": {
@@ -105,11 +110,12 @@
    "fila": 5,
    "publicado": 2566,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 6,
-    "tema similar/repetido": 9
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 5,
+    "reference [8] year 1872 out of range": 1
    }
   },
   "Sociology": {
@@ -117,23 +123,24 @@
    "fila": 5,
    "publicado": 1465,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 4,
-    "tema similar/repetido": 3,
-    "Theoretical Background must cite at least 2 distinct recogni": 1
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 2
    }
   },
   "Literature": {
-   "chegou": 1703,
-   "fila": 10,
-   "publicado": 1693,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "chegou": 1696,
+   "fila": 2,
+   "publicado": 1694,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 1
+    "referencias fora do tema": 3,
+    "PDF must be 10-15 pages": 1,
+    "PDF missing title": 1
    }
   },
   "General Knowledge": {
@@ -160,33 +167,125 @@
    }
   },
   "Game": {
-   "chegou": 1816,
+   "chegou": 1819,
    "fila": 5,
-   "publicado": 1811,
-   "aprovado_ultima": 3,
-   "reprovado_ultima": 2,
+   "publicado": 1814,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 1,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 2
+    "tema similar/repetido": 1
    }
   }
  },
  "alerts": [
-  "Mathematics: 6 reprovado(s) na ultima rodada",
-  "Portuguese: 8 reprovado(s) na ultima rodada",
-  "English: 7 reprovado(s) na ultima rodada",
+  "Mathematics: 5 reprovado(s) na ultima rodada",
+  "Portuguese: 4 reprovado(s) na ultima rodada",
+  "English: 2 reprovado(s) na ultima rodada",
   "Chemistry: 5 reprovado(s) na ultima rodada",
-  "History: 6 reprovado(s) na ultima rodada",
+  "Physics: 7 reprovado(s) na ultima rodada",
+  "History: 1 reprovado(s) na ultima rodada",
   "Geography: 5 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 6 reprovado(s) na ultima rodada",
-  "Sociology: 4 reprovado(s) na ultima rodada",
-  "Literature: 1 reprovado(s) na ultima rodada",
+  "Philosophy: 5 reprovado(s) na ultima rodada",
+  "Sociology: 5 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
   "General Knowledge: 7 reprovado(s) na ultima rodada",
   "Computer Science: 5 reprovado(s) na ultima rodada",
-  "Game: 2 reprovado(s) na ultima rodada"
+  "Game: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Clockwork colour palettes in rowan festival arenas: When uneven experience unsettles shared credit",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-b3UJbG8ZpoYV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T22:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/clockwork-colour-palettes-in-rowan-festival-arenas-when-uneven-experience-unsettles-shared-credit/"
+  },
+  {
+   "titulo": "Desert shadow plays in hazel hostel courtyards: When worn pieces invites generous teaching",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-JlhaDiaSmSaF",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T20:43:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/desert-shadow-plays-in-hazel-hostel-courtyards-when-worn-pieces-invites-generous-teaching/"
+  },
+  {
+   "titulo": "Forest song duels in canal youth lodges: How shared control rewards generous teaching",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-PDvm0JQMbcBZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T04:50:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/forest-song-duels-in-canal-youth-lodges-how-shared-control-rewards-generous-teaching/"
+  },
+  {
+   "titulo": "The World Is Blocks: Minecraft, Sandbox Play, and Literature Without an Author",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-kjO5lFyr0L9j",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/minecraft-mojang-sandbox-building-game/"
+  },
+  {
+   "titulo": "The Maximal Onset Principle in Portuguese Syllabification of Atlas",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-XTBHwH51M47m",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/maximal-onset-syllabification-atlas-portuguese/"
+  },
+  {
+   "titulo": "Maze Tests for Reading Screening: Sentence Choices, Guessing and Quick Progress Checks",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-PB1EXKS49oaF",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/maze-test-sentence-choice-reading-screening/"
+  },
+  {
+   "titulo": "Seeing Ba, Hearing Da: The McGurk Effect With Portuguese Syllables",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-M4H2RS6IKd3c",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mcgurk-effect-portuguese-syllables-perception/"
+  },
   {
    "titulo": "Desert pattern looms in stationside school gyms: When traded favours clarifies quiet concentration",
    "disciplina": "Game",
@@ -251,108 +350,19 @@
    ],
    "publicado_em": "2026-12-21T16:23:00Z",
    "url": "https://andradepsa.github.io/fly/articles/masked-translation-priming-bilingual-lexical-access/"
-  },
-  {
-   "titulo": "Mas and Mais: One Latin More Splits into But and More",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-u1ZWs1o5DlRW",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T15:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mas-mais-magis-but-more-doublet/"
-  },
-  {
-   "titulo": "Second Chances With Standards: Mastery Retakes in Portuguese Assessment",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-enXxJKKyijwT",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T13:50:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mastery-retakes-grade-recovery-portuguese-assessment-policy/"
-  },
-  {
-   "titulo": "Marriage Certificates in Portuguese: Property Regimes, Name Changes and Proof of Union",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-L9wR3KAGWtip",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:56:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/marriage-certificate-certidao-casamento-portuguese/"
-  },
-  {
-   "titulo": "Mas e o Caso de...? Counterexamples in Classroom Debate in Portuguese",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-7FrPe71RlbmG",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:25:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mas-e-o-caso-de-counterexamples-classroom-debate-portuguese/"
-  },
-  {
-   "titulo": "Moonlit echo chambers in castle scout huts: How borrowed components clarifies lively debate",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-tJYXZAlholuh",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T14:40:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/moonlit-echo-chambers-in-castle-scout-huts-how-borrowed-components-clarifies-lively-debate/"
-  },
-  {
-   "titulo": "Garden chess variants in stationside scout huts: Why worn pieces discourages calm recovery",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-lobcIvUJjEnL",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T11:19:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/garden-chess-variants-in-stationside-scout-huts-why-worn-pieces-discourages-calm-recovery/"
-  },
-  {
-   "titulo": "Silver riddle contests in harbourside school gyms: How house rules complicates team loyalty",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-eF4pZkMA1iy0",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T06:45:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/silver-riddle-contests-in-harbourside-school-gyms-how-house-rules-complicates-team-loyalty/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "referencias fora do tema": 48,
-  "tema similar/repetido": 51,
-  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "referencias fora do tema": 44,
+  "tema similar/repetido": 65,
   "published_at '2027-02-09T05": 5,
-  "content quality 96/100 barred (minimum 85 and every criterio": 5,
-  "Theoretical Background must cite at least 2 distinct recogni": 1
+  "content quality 96/100 barred (minimum 85 and every criterio": 8,
+  "published_at '2027-02-09T08": 7,
+  "reference [8] year 1872 out of range": 1,
+  "PDF must be 10-15 pages": 1,
+  "PDF missing title": 1
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }

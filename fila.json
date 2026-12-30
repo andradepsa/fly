@@ -1,1 +1,94 @@
-{"generated_at":"2026-12-30T16:28:24Z","disciplines":{"Mathematics":{"chegou":1378,"fila":6,"publicado":1372,"erro":""},"Portuguese":{"chegou":2078,"fila":3,"publicado":2075,"erro":""},"English":{"chegou":1816,"fila":6,"publicado":1810,"erro":""},"Chemistry":{"chegou":1508,"fila":5,"publicado":1503,"erro":""},"Physics":{"chegou":1854,"fila":7,"publicado":1847,"erro":""},"History":{"chegou":2287,"fila":5,"publicado":2282,"erro":""},"Geography":{"chegou":1384,"fila":5,"publicado":1379,"erro":""},"Biology":{"chegou":3766,"fila":0,"publicado":3766,"erro":""},"Philosophy":{"chegou":2571,"fila":5,"publicado":2566,"erro":""},"Sociology":{"chegou":1470,"fila":5,"publicado":1465,"erro":""},"Literature":{"chegou":1695,"fila":2,"publicado":1693,"erro":""},"General Knowledge":{"chegou":1478,"fila":7,"publicado":1471,"erro":""},"Computer Science":{"chegou":1694,"fila":5,"publicado":1689,"erro":""},"Game":{"chegou":1816,"fila":5,"publicado":1811,"erro":""}},"totals":{"chegou":26795,"fila":66,"publicado":26729}}
+{
+ "generated_at": "2026-12-30T16:29:47Z",
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1378,
+   "fila": 6,
+   "publicado": 1372,
+   "erro": ""
+  },
+  "Portuguese": {
+   "chegou": 2081,
+   "fila": 3,
+   "publicado": 2078,
+   "erro": ""
+  },
+  "English": {
+   "chegou": 1816,
+   "fila": 6,
+   "publicado": 1810,
+   "erro": ""
+  },
+  "Chemistry": {
+   "chegou": 1508,
+   "fila": 5,
+   "publicado": 1503,
+   "erro": ""
+  },
+  "Physics": {
+   "chegou": 1854,
+   "fila": 7,
+   "publicado": 1847,
+   "erro": ""
+  },
+  "History": {
+   "chegou": 2287,
+   "fila": 5,
+   "publicado": 2282,
+   "erro": ""
+  },
+  "Geography": {
+   "chegou": 1384,
+   "fila": 5,
+   "publicado": 1379,
+   "erro": ""
+  },
+  "Biology": {
+   "chegou": 3766,
+   "fila": 0,
+   "publicado": 3766,
+   "erro": ""
+  },
+  "Philosophy": {
+   "chegou": 2571,
+   "fila": 5,
+   "publicado": 2566,
+   "erro": ""
+  },
+  "Sociology": {
+   "chegou": 1470,
+   "fila": 5,
+   "publicado": 1465,
+   "erro": ""
+  },
+  "Literature": {
+   "chegou": 1696,
+   "fila": 2,
+   "publicado": 1694,
+   "erro": ""
+  },
+  "General Knowledge": {
+   "chegou": 1478,
+   "fila": 7,
+   "publicado": 1471,
+   "erro": ""
+  },
+  "Computer Science": {
+   "chegou": 1694,
+   "fila": 5,
+   "publicado": 1689,
+   "erro": ""
+  },
+  "Game": {
+   "chegou": 1819,
+   "fila": 5,
+   "publicado": 1814,
+   "erro": ""
+  }
+ },
+ "totals": {
+  "chegou": 26802,
+  "fila": 66,
+  "publicado": 26736
+ }
+}
