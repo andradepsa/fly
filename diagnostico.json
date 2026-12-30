@@ -1,1 +1,368 @@
-{"generated_at":"2026-12-30T00:03:48Z","totals":{"chegou":26494,"fila":221,"publicado":26273,"aprovado_ultima":10,"reprovado_ultima":111},"disciplines":{"Mathematics":{"chegou":1360,"fila":16,"publicado":1344,"aprovado_ultima":0,"reprovado_ultima":13,"erro":""},"Portuguese":{"chegou":1939,"fila":6,"publicado":1933,"aprovado_ultima":3,"reprovado_ultima":9,"erro":""},"English":{"chegou":1779,"fila":7,"publicado":1772,"aprovado_ultima":0,"reprovado_ultima":1,"erro":""},"Chemistry":{"chegou":1509,"fila":6,"publicado":1503,"aprovado_ultima":1,"reprovado_ultima":9,"erro":""},"Physics":{"chegou":1856,"fila":9,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"History":{"chegou":2292,"fila":10,"publicado":2282,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"Geography":{"chegou":1389,"fila":11,"publicado":1378,"aprovado_ultima":1,"reprovado_ultima":5,"erro":""},"Biology":{"chegou":3767,"fila":4,"publicado":3763,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Philosophy":{"chegou":2570,"fila":9,"publicado":2561,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"Sociology":{"chegou":1513,"fila":51,"publicado":1462,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Literature":{"chegou":1634,"fila":15,"publicado":1619,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"General Knowledge":{"chegou":1479,"fila":11,"publicado":1468,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Computer Science":{"chegou":1706,"fila":56,"publicado":1650,"aprovado_ultima":3,"reprovado_ultima":14,"erro":""},"Game":{"chegou":1701,"fila":10,"publicado":1691,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""}},"alerts":["Mathematics: 13 reprovado(s) na ultima rodada","Portuguese: 9 reprovado(s) na ultima rodada","English: 1 reprovado(s) na ultima rodada","Chemistry: 9 reprovado(s) na ultima rodada","Physics: 8 reprovado(s) na ultima rodada","History: 7 reprovado(s) na ultima rodada","Geography: 5 reprovado(s) na ultima rodada","Biology: 5 reprovado(s) na ultima rodada","Philosophy: 7 reprovado(s) na ultima rodada","Sociology: 8 reprovado(s) na ultima rodada","Literature: 10 reprovado(s) na ultima rodada","General Knowledge: 7 reprovado(s) na ultima rodada","Computer Science: 14 reprovado(s) na ultima rodada","Game: 8 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Conditionals and Rhythm in Science Fairs: Equity And Access","disciplina":"English","codigo":"Dragonfly-4YmUHgzvyAEE","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/english-conditionals-rhythm-science-fairs-equity-and-access-12000861/"},{"titulo":"Final Sounds Cats Dogs Horses in Pet Shop Dialogues","disciplina":"English","codigo":"Dragonfly-hUM3xBIHXhf8","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/final-sounds-cats-dogs-horses-in-pet-shop-dialogues/"},{"titulo":"Language Exchange Partners in Community Conversation Cafe Meetings","disciplina":"English","codigo":"Dragonfly-o5d5ZqcWFQsc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/language-exchange-partners-in-community-conversation-cafe-meetings/"},{"titulo":"Thanking Hosts Dinner Invitations in Thank You Message Writing","disciplina":"English","codigo":"Dragonfly-Qobna9owPhoN","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/thanking-hosts-dinner-invitations-in-thank-you-message-writing/"},{"titulo":"Congestion Pricing Link Markets for Arctic Weather Post Emergency Beacon Traffic","disciplina":"Computer Science","codigo":"Dragonfly-52aSDZqhk4I2","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/congestion-pricing-link-markets-for-arctic-weather-post-emergency-beacon-traffic/"},{"titulo":"Dark Mode Contrast Adaptation for Observatory Visitor Centre Ticket Kiosk Interfaces","disciplina":"Computer Science","codigo":"Dragonfly-mj48Yh51kzFP","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/dark-mode-contrast-adaptation-for-observatory-visitor-centre-ticket-kiosk-interfaces/"},{"titulo":"Huge Page Compaction Strategies for Wind Farm Substation Sensor Polling Nodes","disciplina":"Computer Science","codigo":"Dragonfly-qBFQUc1mwfb4","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/huge-page-compaction-strategies-for-wind-farm-substation-sensor-polling-nodes/"},{"titulo":"Hybrid Transactional Analytical Processing for Fossil Preparation Laboratory Specimen Loan Registers","disciplina":"Computer Science","codigo":"Dragonfly-NJhFByZahhaY","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/hybrid-transactional-analytical-processing-for-fossil-preparation-laboratory-specimen-loan-registers/"},{"titulo":"Journal Replay Crash Consistency for Sewage Treatment Clarifier Controller Gateway Computers","disciplina":"Computer Science","codigo":"Dragonfly-dhFxCwHj9hSm","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/journal-replay-crash-consistency-for-sewage-treatment-clarifier-controller-gateway-computers/"},{"titulo":"Memory Hotplug Balloon Drivers for Wind Farm Substation Alarm Panel Terminals","disciplina":"Computer Science","codigo":"Dragonfly-Anm5FqPTCYIY","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/memory-hotplug-balloon-drivers-for-wind-farm-substation-alarm-panel-terminals/"},{"titulo":"Advancing Wireless Sensor Protocols in Industrial predictive maintenance via Observability instrumentation and alert fatigue","disciplina":"Computer Science","codigo":"Dragonfly-azRzjgsj3XjY","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T06:45:00Z","url":"https://andradepsa.github.io/fly/articles/advancing-wireless-sensor-protocols-in-industrial-predictive-maintenance-via/"},{"titulo":"A Hint Is Not the Answer: Hint Cards in Reading Tasks","disciplina":"Portuguese","codigo":"Dragonfly-JsFfimaOWhiv","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:39:00Z","url":"https://andradepsa.github.io/fly/articles/hint-cards-reading-tasks-assessment-support/"}],"ok":false}
+{
+ "generated_at": "2026-12-29T23:59:43Z",
+ "totals": {
+  "chegou": 26440,
+  "fila": 167,
+  "publicado": 26273,
+  "aprovado_ultima": 14,
+  "reprovado_ultima": 195
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1355,
+   "fila": 11,
+   "publicado": 1344,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 13,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 100/100 barred (minimum 85 and every criteri": 1,
+    "tema similar/repetido": 14,
+    "referencias fora do tema": 12
+   }
+  },
+  "Portuguese": {
+   "chegou": 1935,
+   "fila": 2,
+   "publicado": 1933,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 12
+   }
+  },
+  "English": {
+   "chegou": 1778,
+   "fila": 6,
+   "publicado": 1772,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 12
+   }
+  },
+  "Chemistry": {
+   "chegou": 1517,
+   "fila": 14,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 55,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 83,
+    "referencias fora do tema": 22,
+    "content quality 96/100 barred (minimum 85 and every criterio": 3
+   }
+  },
+  "Physics": {
+   "chegou": 1853,
+   "fila": 6,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 12
+   }
+  },
+  "History": {
+   "chegou": 2288,
+   "fila": 6,
+   "publicado": 2282,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 10
+   }
+  },
+  "Geography": {
+   "chegou": 1384,
+   "fila": 6,
+   "publicado": 1378,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 10,
+    "referencias fora do tema": 3
+   }
+  },
+  "Biology": {
+   "chegou": 3764,
+   "fila": 1,
+   "publicado": 3763,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6,
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2568,
+   "fila": 7,
+   "publicado": 2561,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7,
+    "tema similar/repetido": 13
+   }
+  },
+  "Sociology": {
+   "chegou": 1494,
+   "fila": 32,
+   "publicado": 1462,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 6
+   }
+  },
+  "Literature": {
+   "chegou": 1630,
+   "fila": 11,
+   "publicado": 1619,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "PDF must be 10-15 pages": 1,
+    "tema similar/repetido": 3,
+    "referencias fora do tema": 6
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1476,
+   "fila": 8,
+   "publicado": 1468,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 3
+   }
+  },
+  "Computer Science": {
+   "chegou": 1701,
+   "fila": 51,
+   "publicado": 1650,
+   "aprovado_ultima": 6,
+   "reprovado_ultima": 45,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 18,
+    "referencias fora do tema": 37
+   }
+  },
+  "Game": {
+   "chegou": 1697,
+   "fila": 6,
+   "publicado": 1691,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 14
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 13 reprovado(s) na ultima rodada",
+  "Portuguese: 9 reprovado(s) na ultima rodada",
+  "English: 8 reprovado(s) na ultima rodada",
+  "Chemistry: 55 reprovado(s) na ultima rodada",
+  "Physics: 8 reprovado(s) na ultima rodada",
+  "History: 7 reprovado(s) na ultima rodada",
+  "Geography: 5 reprovado(s) na ultima rodada",
+  "Biology: 5 reprovado(s) na ultima rodada",
+  "Philosophy: 7 reprovado(s) na ultima rodada",
+  "Sociology: 8 reprovado(s) na ultima rodada",
+  "Literature: 10 reprovado(s) na ultima rodada",
+  "General Knowledge: 7 reprovado(s) na ultima rodada",
+  "Computer Science: 45 reprovado(s) na ultima rodada",
+  "Game: 8 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Conditionals and Rhythm in Science Fairs: Equity And Access",
+   "disciplina": "English",
+   "codigo": "Dragonfly-4YmUHgzvyAEE",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-conditionals-rhythm-science-fairs-equity-and-access-12000861/"
+  },
+  {
+   "titulo": "Final Sounds Cats Dogs Horses in Pet Shop Dialogues",
+   "disciplina": "English",
+   "codigo": "Dragonfly-hUM3xBIHXhf8",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/final-sounds-cats-dogs-horses-in-pet-shop-dialogues/"
+  },
+  {
+   "titulo": "Language Exchange Partners in Community Conversation Cafe Meetings",
+   "disciplina": "English",
+   "codigo": "Dragonfly-o5d5ZqcWFQsc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/language-exchange-partners-in-community-conversation-cafe-meetings/"
+  },
+  {
+   "titulo": "Thanking Hosts Dinner Invitations in Thank You Message Writing",
+   "disciplina": "English",
+   "codigo": "Dragonfly-Qobna9owPhoN",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/thanking-hosts-dinner-invitations-in-thank-you-message-writing/"
+  },
+  {
+   "titulo": "Congestion Pricing Link Markets for Arctic Weather Post Emergency Beacon Traffic",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-52aSDZqhk4I2",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/congestion-pricing-link-markets-for-arctic-weather-post-emergency-beacon-traffic/"
+  },
+  {
+   "titulo": "Dark Mode Contrast Adaptation for Observatory Visitor Centre Ticket Kiosk Interfaces",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-mj48Yh51kzFP",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/dark-mode-contrast-adaptation-for-observatory-visitor-centre-ticket-kiosk-interfaces/"
+  },
+  {
+   "titulo": "Huge Page Compaction Strategies for Wind Farm Substation Sensor Polling Nodes",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-qBFQUc1mwfb4",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/huge-page-compaction-strategies-for-wind-farm-substation-sensor-polling-nodes/"
+  },
+  {
+   "titulo": "Hybrid Transactional Analytical Processing for Fossil Preparation Laboratory Specimen Loan Registers",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-NJhFByZahhaY",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/hybrid-transactional-analytical-processing-for-fossil-preparation-laboratory-specimen-loan-registers/"
+  },
+  {
+   "titulo": "Journal Replay Crash Consistency for Sewage Treatment Clarifier Controller Gateway Computers",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-dhFxCwHj9hSm",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/journal-replay-crash-consistency-for-sewage-treatment-clarifier-controller-gateway-computers/"
+  },
+  {
+   "titulo": "Memory Hotplug Balloon Drivers for Wind Farm Substation Alarm Panel Terminals",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-Anm5FqPTCYIY",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/memory-hotplug-balloon-drivers-for-wind-farm-substation-alarm-panel-terminals/"
+  },
+  {
+   "titulo": "Advancing Wireless Sensor Protocols in Industrial predictive maintenance via Observability instrumentation and alert fatigue",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-azRzjgsj3XjY",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T06:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/advancing-wireless-sensor-protocols-in-industrial-predictive-maintenance-via/"
+  },
+  {
+   "titulo": "A Hint Is Not the Answer: Hint Cards in Reading Tasks",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-JsFfimaOWhiv",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:39:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/hint-cards-reading-tasks-assessment-support/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "tema similar/repetido": 216,
+  "referencias fora do tema": 115,
+  "generation/LaTeX compilation failed (RuntimeError)": 1,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "PDF must be 10-15 pages": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
