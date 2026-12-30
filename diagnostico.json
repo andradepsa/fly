@@ -1,1 +1,357 @@
-{"generated_at":"2026-12-30T19:54:55Z","totals":{"chegou":27016,"fila":151,"publicado":26865,"aprovado_ultima":10,"reprovado_ultima":67},"disciplines":{"Mathematics":{"chegou":1384,"fila":2,"publicado":1382,"aprovado_ultima":1,"reprovado_ultima":4,"erro":""},"Portuguese":{"chegou":2117,"fila":10,"publicado":2107,"aprovado_ultima":2,"reprovado_ultima":5,"erro":""},"English":{"chegou":1827,"fila":9,"publicado":1818,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"Chemistry":{"chegou":1510,"fila":7,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Physics":{"chegou":1853,"fila":6,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"History":{"chegou":2298,"fila":14,"publicado":2284,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Geography":{"chegou":1414,"fila":31,"publicado":1383,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Biology":{"chegou":3779,"fila":8,"publicado":3771,"aprovado_ultima":0,"reprovado_ultima":20,"erro":""},"Philosophy":{"chegou":2585,"fila":18,"publicado":2567,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Sociology":{"chegou":1474,"fila":9,"publicado":1465,"aprovado_ultima":3,"reprovado_ultima":9,"erro":""},"Literature":{"chegou":1717,"fila":2,"publicado":1715,"aprovado_ultima":1,"reprovado_ultima":5,"erro":""},"General Knowledge":{"chegou":1491,"fila":18,"publicado":1473,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Computer Science":{"chegou":1706,"fila":12,"publicado":1694,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Game":{"chegou":1861,"fila":5,"publicado":1856,"aprovado_ultima":2,"reprovado_ultima":2,"erro":""}},"alerts":["Mathematics: 4 reprovado(s) na ultima rodada","Portuguese: 5 reprovado(s) na ultima rodada","English: 7 reprovado(s) na ultima rodada","Chemistry: 3 reprovado(s) na ultima rodada","Physics: 3 reprovado(s) na ultima rodada","History: 3 reprovado(s) na ultima rodada","Biology: 20 reprovado(s) na ultima rodada","Sociology: 9 reprovado(s) na ultima rodada","Literature: 5 reprovado(s) na ultima rodada","Computer Science: 6 reprovado(s) na ultima rodada","Game: 2 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Inequalities and Vectors in Study Groups: Collaboration And Dialogue","disciplina":"Mathematics","codigo":"Dragonfly-WtnvSkL5owV8","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/mathematics-inequalities-vectors-study-groups-collaboration-and-dialogue-3000825/"},{"titulo":"Speech and Assessment in Urban Neighbourhoods: History And Development","disciplina":"English","codigo":"Dragonfly-k0MCbDab3KPI","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/english-speech-assessment-urban-neighbourhoods-history-and-development-4000959/"},{"titulo":"Moonlit caravan routes in birch train carriages: How audience applause rewards team loyalty","disciplina":"Game","codigo":"Dragonfly-21z4XWkmH7vm","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T23:01:00Z","url":"https://andradepsa.github.io/fly/articles/moonlit-caravan-routes-in-birch-train-carriages-how-audience-applause-rewards-team-loyalty/"},{"titulo":"Carousel colour palettes in harbourside arcade galleries: Why printed maps rewards honest bluffing","disciplina":"Game","codigo":"Dragonfly-OurFyKx9qTCP","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T14:11:00Z","url":"https://andradepsa.github.io/fly/articles/carousel-colour-palettes-in-harbourside-arcade-galleries-why-printed-maps-rewards-honest-bluffing/"},{"titulo":"Nelida Pinon and A Republica dos Sonhos: Immigrant Saga, Galician Memory and Brazilian Invention","disciplina":"Literature","codigo":"Dragonfly-DcUwi3WSySJe","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:54:05Z","url":"https://andradepsa.github.io/fly/articles/nelida-pinon-republica-dos-sonhos-immigrant-saga/"},{"titulo":"Nei Lopes and Bantos, Males e Identidade Negra: The Dictionary as Decolonisation","disciplina":"Literature","codigo":"Dragonfly-CaU1hu1ayhAi","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:51:41Z","url":"https://andradepsa.github.io/fly/articles/nei-lopes-bantos-males-identity-essay-dictionary/"},{"titulo":"Upturned Nose: Nariz Empinado and Arrogance","disciplina":"Portuguese","codigo":"Dragonfly-ajq1FKi3z8sa","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:49:00Z","url":"https://andradepsa.github.io/fly/articles/nariz-empinado-arrogance-posture-idiom/"},{"titulo":"Ending on a Rise: Narrative Final Rises in Brazilian Speech","disciplina":"Portuguese","codigo":"Dragonfly-R3HjnPbIPFbA","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/narrative-final-rise-uptalk-brazilian-portuguese/"},{"titulo":"Shimura Variety Arithmetic in Quantum error correction: Oseledets splitting and Lyapunov spectrum estimation","disciplina":"Mathematics","codigo":"Dragonfly-ZwM9ITAHF1Kp","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T10:45:00Z","url":"https://andradepsa.github.io/fly/articles/shimura-variety-arithmetic-in-quantum-error-correction-oseledets-splitting-and-lyapunov/"},{"titulo":"Translation and Feedback in Urban Neighbourhoods: Theory And Application","disciplina":"English","codigo":"Dragonfly-u7fvXN1zpaYN","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/english-translation-feedback-urban-neighbourhoods-theory-and-application-4000971/"},{"titulo":"Character and Comedy in Museums: Methods And Evidence","disciplina":"Literature","codigo":"Dragonfly-YCncNPXVytoV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/literature-character-comedy-museums-methods-and-evidence-356794/"},{"titulo":"Bacteria and Immunology in Public Libraries: Equity And Access","disciplina":"Biology","codigo":"Dragonfly-9GXvZeRM1qYv","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/biology-bacteria-immunology-public-libraries-equity-and-access-355988/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T19:55:43Z",
+ "totals": {
+  "chegou": 27017,
+  "fila": 152,
+  "publicado": 26865,
+  "aprovado_ultima": 11,
+  "reprovado_ultima": 50
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1385,
+   "fila": 3,
+   "publicado": 1382,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7
+   }
+  },
+  "Portuguese": {
+   "chegou": 2118,
+   "fila": 11,
+   "publicado": 2107,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 10
+   }
+  },
+  "English": {
+   "chegou": 1827,
+   "fila": 9,
+   "publicado": 1818,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 30
+   }
+  },
+  "Chemistry": {
+   "chegou": 1511,
+   "fila": 8,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T06": 3,
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 9,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2
+   }
+  },
+  "Physics": {
+   "chegou": 1854,
+   "fila": 7,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T09": 3,
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 9,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2
+   }
+  },
+  "History": {
+   "chegou": 2299,
+   "fila": 15,
+   "publicado": 2284,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 2,
+    "published_at '2026-12-31T20": 1,
+    "referencias fora do tema": 1
+   }
+  },
+  "Geography": {
+   "chegou": 1414,
+   "fila": 31,
+   "publicado": 1383,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Biology": {
+   "chegou": 3771,
+   "fila": 0,
+   "publicado": 3771,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2585,
+   "fila": 18,
+   "publicado": 2567,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Sociology": {
+   "chegou": 1474,
+   "fila": 9,
+   "publicado": 1465,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "Theoretical Background must cite at least 2 distinct recogni": 2,
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 9
+   }
+  },
+  "Literature": {
+   "chegou": 1719,
+   "fila": 4,
+   "publicado": 1715,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "tema similar/repetido": 7
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1492,
+   "fila": 19,
+   "publicado": 1473,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Computer Science": {
+   "chegou": 1707,
+   "fila": 13,
+   "publicado": 1694,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 10,
+    "referencias fora do tema": 2
+   }
+  },
+  "Game": {
+   "chegou": 1861,
+   "fila": 5,
+   "publicado": 1856,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 4 reprovado(s) na ultima rodada",
+  "Portuguese: 5 reprovado(s) na ultima rodada",
+  "English: 7 reprovado(s) na ultima rodada",
+  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "History: 3 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Sociology: 9 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
+  "Computer Science: 6 reprovado(s) na ultima rodada",
+  "Game: 2 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Inequalities and Vectors in Study Groups: Collaboration And Dialogue",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-WtnvSkL5owV8",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mathematics-inequalities-vectors-study-groups-collaboration-and-dialogue-3000825/"
+  },
+  {
+   "titulo": "Speech and Assessment in Urban Neighbourhoods: History And Development",
+   "disciplina": "English",
+   "codigo": "Dragonfly-k0MCbDab3KPI",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-speech-assessment-urban-neighbourhoods-history-and-development-4000959/"
+  },
+  {
+   "titulo": "Moonlit caravan routes in birch train carriages: How audience applause rewards team loyalty",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-21z4XWkmH7vm",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T23:01:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/moonlit-caravan-routes-in-birch-train-carriages-how-audience-applause-rewards-team-loyalty/"
+  },
+  {
+   "titulo": "Carousel colour palettes in harbourside arcade galleries: Why printed maps rewards honest bluffing",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-OurFyKx9qTCP",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T14:11:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/carousel-colour-palettes-in-harbourside-arcade-galleries-why-printed-maps-rewards-honest-bluffing/"
+  },
+  {
+   "titulo": "Nelida Pinon and A Republica dos Sonhos: Immigrant Saga, Galician Memory and Brazilian Invention",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-DcUwi3WSySJe",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:54:05Z",
+   "url": "https://andradepsa.github.io/fly/articles/nelida-pinon-republica-dos-sonhos-immigrant-saga/"
+  },
+  {
+   "titulo": "Nei Lopes and Bantos, Males e Identidade Negra: The Dictionary as Decolonisation",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-CaU1hu1ayhAi",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:51:41Z",
+   "url": "https://andradepsa.github.io/fly/articles/nei-lopes-bantos-males-identity-essay-dictionary/"
+  },
+  {
+   "titulo": "Upturned Nose: Nariz Empinado and Arrogance",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-ajq1FKi3z8sa",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:49:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/nariz-empinado-arrogance-posture-idiom/"
+  },
+  {
+   "titulo": "Ending on a Rise: Narrative Final Rises in Brazilian Speech",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-R3HjnPbIPFbA",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/narrative-final-rise-uptalk-brazilian-portuguese/"
+  },
+  {
+   "titulo": "Shimura Variety Arithmetic in Quantum error correction: Oseledets splitting and Lyapunov spectrum estimation",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-ZwM9ITAHF1Kp",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T10:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/shimura-variety-arithmetic-in-quantum-error-correction-oseledets-splitting-and-lyapunov/"
+  },
+  {
+   "titulo": "Translation and Feedback in Urban Neighbourhoods: Theory And Application",
+   "disciplina": "English",
+   "codigo": "Dragonfly-u7fvXN1zpaYN",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-translation-feedback-urban-neighbourhoods-theory-and-application-4000971/"
+  },
+  {
+   "titulo": "Character and Comedy in Museums: Methods And Evidence",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-YCncNPXVytoV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/literature-character-comedy-museums-methods-and-evidence-356794/"
+  },
+  {
+   "titulo": "Bacteria and Immunology in Public Libraries: Equity And Access",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-9GXvZeRM1qYv",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/biology-bacteria-immunology-public-libraries-equity-and-access-355988/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "tema similar/repetido": 96,
+  "referencias fora do tema": 12,
+  "published_at '2027-02-09T06": 3,
+  "content quality 96/100 barred (minimum 85 and every criterio": 4,
+  "published_at '2027-02-09T09": 3,
+  "published_at '2026-12-31T20": 1,
+  "Theoretical Background must cite at least 2 distinct recogni": 2,
+  "generation/LaTeX compilation failed (RuntimeError)": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
