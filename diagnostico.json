@@ -1,1 +1,365 @@
-{"generated_at":"2026-12-30T16:00:37Z","totals":{"chegou":26794,"fila":83,"publicado":26711,"aprovado_ultima":8,"reprovado_ultima":73},"disciplines":{"Mathematics":{"chegou":1378,"fila":7,"publicado":1371,"aprovado_ultima":1,"reprovado_ultima":4,"erro":""},"Portuguese":{"chegou":2076,"fila":8,"publicado":2068,"aprovado_ultima":1,"reprovado_ultima":8,"erro":""},"English":{"chegou":1817,"fila":7,"publicado":1810,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Chemistry":{"chegou":1510,"fila":7,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Physics":{"chegou":1854,"fila":7,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"History":{"chegou":2285,"fila":3,"publicado":2282,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Geography":{"chegou":1385,"fila":6,"publicado":1379,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Biology":{"chegou":3768,"fila":2,"publicado":3766,"aprovado_ultima":1,"reprovado_ultima":3,"erro":""},"Philosophy":{"chegou":2567,"fila":1,"publicado":2566,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Sociology":{"chegou":1471,"fila":6,"publicado":1465,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Literature":{"chegou":1698,"fila":8,"publicado":1690,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"General Knowledge":{"chegou":1479,"fila":8,"publicado":1471,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Computer Science":{"chegou":1696,"fila":7,"publicado":1689,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Game":{"chegou":1810,"fila":6,"publicado":1804,"aprovado_ultima":4,"reprovado_ultima":1,"erro":""}},"alerts":["Mathematics: 4 reprovado(s) na ultima rodada","Portuguese: 8 reprovado(s) na ultima rodada","English: 6 reprovado(s) na ultima rodada","Chemistry: 5 reprovado(s) na ultima rodada","Physics: 7 reprovado(s) na ultima rodada","History: 7 reprovado(s) na ultima rodada","Geography: 5 reprovado(s) na ultima rodada","Biology: 3 reprovado(s) na ultima rodada","Philosophy: 3 reprovado(s) na ultima rodada","Sociology: 5 reprovado(s) na ultima rodada","Literature: 7 reprovado(s) na ultima rodada","General Knowledge: 7 reprovado(s) na ultima rodada","Computer Science: 5 reprovado(s) na ultima rodada","Game: 1 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Micheliny Verunschk and O Som do Rugido da Onca: Colonial Violence, Indigenous Memory","disciplina":"Literature","codigo":"Dragonfly-caeCI3ClbHJQ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:13:41Z","url":"https://andradepsa.github.io/fly/articles/micheliny-verunschk-som-rugido-onca-historical-novel/"},{"titulo":"Rethinking Noncommutative Geometry Tools through Anisotropic diffusion and directional regularity in Peatland carbon accounting","disciplina":"Mathematics","codigo":"Dragonfly-OHBVQt5ha5P6","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-18T09:00:00Z","url":"https://andradepsa.github.io/fly/articles/rethinking-noncommutative-geometry-tools-through-anisotropic-diffusion-and-directional/"},{"titulo":"Film subtitle condensation choices in mountain rescue briefings: Automated Feedback and Human Judgement","disciplina":"English","codigo":"Dragonfly-LGEVUGaBwitV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-26T20:08:39Z","url":"https://andradepsa.github.io/fly/articles/film-subtitle-condensation-choices-in-mountain-rescue-briefings/"},{"titulo":"Clockwork mosaic workshops in market gallery mezzanines: Why audience applause invites verbal negotiation","disciplina":"Game","codigo":"Dragonfly-UkkZZU7CXAwj","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T18:39:00Z","url":"https://andradepsa.github.io/fly/articles/clockwork-mosaic-workshops-in-market-gallery-mezzanines-why-audience-applause-invites-verbal/"},{"titulo":"Theatre dance patterns in riverside library annexes: How worn pieces sharpens playful risk","disciplina":"Game","codigo":"Dragonfly-KYeDwaphlrbd","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T16:21:00Z","url":"https://andradepsa.github.io/fly/articles/theatre-dance-patterns-in-riverside-library-annexes-how-worn-pieces-sharpens-playful-risk/"},{"titulo":"Copper dice towers in upland festival arenas: How saved replays steadies lively debate","disciplina":"Game","codigo":"Dragonfly-bqzdVkxg0odS","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T13:49:00Z","url":"https://andradepsa.github.io/fly/articles/copper-dice-towers-in-upland-festival-arenas-how-saved-replays-steadies-lively-debate/"},{"titulo":"Velvet boat regattas in valley village institutes: How digital timers clarifies calm recovery","disciplina":"Game","codigo":"Dragonfly-rIVlLd09Ffcs","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T10:00:00Z","url":"https://andradepsa.github.io/fly/articles/velvet-boat-regattas-in-valley-village-institutes-how-digital-timers-clarifies-calm-recovery/"},{"titulo":"Indigo boat regattas in clifftop community barns: Why random draws clarifies spectator delight","disciplina":"Game","codigo":"Dragonfly-7FYJ653MiVHW","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T00:17:00Z","url":"https://andradepsa.github.io/fly/articles/indigo-boat-regattas-in-clifftop-community-barns-why-random-draws-clarifies-spectator-delight/"},{"titulo":"Gadamer on Secular Ethics Across Class Divisions: Concepts, Cases and Consequences","disciplina":"Philosophy","codigo":"Dragonfly-fzQe0SWdoVlL","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T20:01:00Z","url":"https://andradepsa.github.io/fly/articles/gadamer-secular-ethics-across-class-divisions/"},{"titulo":"Madeira and Azores Island Portuguese: Atlantic Variation, Migration and Regional Identity","disciplina":"Portuguese","codigo":"Dragonfly-rfTByxaeOr9N","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:02:00Z","url":"https://andradepsa.github.io/fly/articles/madeira-azores-island-portuguese-variation-identity/"},{"titulo":"Clockwork railway sidings in cedar train carriages: Why secret goals exposes spectator delight","disciplina":"Game","codigo":"Dragonfly-Bvh21dGcZdlG","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:26:00Z","url":"https://andradepsa.github.io/fly/articles/clockwork-railway-sidings-in-cedar-train-carriages-why-secret-goals-exposes-spectator-delight/"},{"titulo":"Marble song duels in cedar club rooms: How mixed ages rewards spectator delight","disciplina":"Game","codigo":"Dragonfly-LXwmH17Nb594","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T20:55:00Z","url":"https://andradepsa.github.io/fly/articles/marble-song-duels-in-cedar-club-rooms-how-mixed-ages-rewards-spectator-delight/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T16:08:40Z",
+ "totals": {
+  "chegou": 26789,
+  "fila": 69,
+  "publicado": 26720,
+  "aprovado_ultima": 9,
+  "reprovado_ultima": 59
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1378,
+   "fila": 6,
+   "publicado": 1372,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 2077,
+   "fila": 8,
+   "publicado": 2069,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 97/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 3,
+    "referencias fora do tema": 2,
+    "PDF must be 10-15 pages": 1
+   }
+  },
+  "English": {
+   "chegou": 1814,
+   "fila": 4,
+   "publicado": 1810,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 14
+   }
+  },
+  "Chemistry": {
+   "chegou": 1508,
+   "fila": 5,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T05": 5,
+    "content quality 96/100 barred (minimum 85 and every criterio": 4,
+    "tema similar/repetido": 9,
+    "referencias fora do tema": 1
+   }
+  },
+  "Physics": {
+   "chegou": 1847,
+   "fila": 0,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T08": 3,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 8,
+    "referencias fora do tema": 1
+   }
+  },
+  "History": {
+   "chegou": 2289,
+   "fila": 7,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Geography": {
+   "chegou": 1384,
+   "fila": 5,
+   "publicado": 1379,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 2
+   }
+  },
+  "Biology": {
+   "chegou": 3768,
+   "fila": 2,
+   "publicado": 3766,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2572,
+   "fila": 6,
+   "publicado": 2566,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Sociology": {
+   "chegou": 1469,
+   "fila": 4,
+   "publicado": 1465,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "Theoretical Background must cite at least 2 distinct recogni": 1,
+    "tema similar/repetido": 2
+   }
+  },
+  "Literature": {
+   "chegou": 1698,
+   "fila": 5,
+   "publicado": 1693,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "PDF missing title": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1478,
+   "fila": 7,
+   "publicado": 1471,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7
+   }
+  },
+  "Computer Science": {
+   "chegou": 1694,
+   "fila": 5,
+   "publicado": 1689,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 7
+   }
+  },
+  "Game": {
+   "chegou": 1813,
+   "fila": 5,
+   "publicado": 1808,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 1
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 6 reprovado(s) na ultima rodada",
+  "Portuguese: 5 reprovado(s) na ultima rodada",
+  "English: 7 reprovado(s) na ultima rodada",
+  "Chemistry: 5 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "Geography: 5 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Sociology: 5 reprovado(s) na ultima rodada",
+  "Literature: 6 reprovado(s) na ultima rodada",
+  "General Knowledge: 7 reprovado(s) na ultima rodada",
+  "Computer Science: 5 reprovado(s) na ultima rodada",
+  "Game: 2 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Moonlit echo chambers in castle scout huts: How borrowed components clarifies lively debate",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-tJYXZAlholuh",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T14:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/moonlit-echo-chambers-in-castle-scout-huts-how-borrowed-components-clarifies-lively-debate/"
+  },
+  {
+   "titulo": "Garden chess variants in stationside scout huts: Why worn pieces discourages calm recovery",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-lobcIvUJjEnL",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T11:19:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/garden-chess-variants-in-stationside-scout-huts-why-worn-pieces-discourages-calm-recovery/"
+  },
+  {
+   "titulo": "Silver riddle contests in harbourside school gyms: How house rules complicates team loyalty",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-eF4pZkMA1iy0",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T06:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/silver-riddle-contests-in-harbourside-school-gyms-how-house-rules-complicates-team-loyalty/"
+  },
+  {
+   "titulo": "Moonlit gear trains in stationside senior centres: When uneven experience invites group trust",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-4SW0K0LmMBHE",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T05:31:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/moonlit-gear-trains-in-stationside-senior-centres-when-uneven-experience-invites-group-trust/"
+  },
+  {
+   "titulo": "All My Sons by Arthur Miller: Joe Keller Sold Cracked Cylinder Heads and Called It Providing for His Family",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-KV3lnd1wT1Zg",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T18:05:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/miller-all-my-sons-keller-factory/"
+  },
+  {
+   "titulo": "A Language That Cannot Lie: Avice, the Ariekei, and Embassytown",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-lTkmnZ0dloSL",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:49:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mieville-embassytown-avice-ariekei-language/"
+  },
+  {
+   "titulo": "Miguel Sanches Neto and Chove sobre Minha Infancia: Rain Over a Formation",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-T02DVgioV5Bm",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/miguel-sanches-neto-chove-infancia-memoir-novel/"
+  },
+  {
+   "titulo": "A Code in the Margin: Annotation Systems for Academic Reading",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-d7VJ8nMNCOrK",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T10:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/marginalia-annotation-codes-academic-reading/"
+  },
+  {
+   "titulo": "Verification protocols and reproducibility standards Meets Geometric Measure Theory: Evidence from Wildfire smoke exposure mapping",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-4ANB91xt8E1l",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-18T10:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/verification-protocols-and-reproducibility-standards-meets-geometric-measure-theory/"
+  },
+  {
+   "titulo": "Micheliny Verunschk and O Som do Rugido da Onca: Colonial Violence, Indigenous Memory",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-caeCI3ClbHJQ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:13:41Z",
+   "url": "https://andradepsa.github.io/fly/articles/micheliny-verunschk-som-rugido-onca-historical-novel/"
+  },
+  {
+   "titulo": "Rethinking Noncommutative Geometry Tools through Anisotropic diffusion and directional regularity in Peatland carbon accounting",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-OHBVQt5ha5P6",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-18T09:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/rethinking-noncommutative-geometry-tools-through-anisotropic-diffusion-and-directional/"
+  },
+  {
+   "titulo": "Film subtitle condensation choices in mountain rescue briefings: Automated Feedback and Human Judgement",
+   "disciplina": "English",
+   "codigo": "Dragonfly-LGEVUGaBwitV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T20:08:39Z",
+   "url": "https://andradepsa.github.io/fly/articles/film-subtitle-condensation-choices-in-mountain-rescue-briefings/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 37,
+  "tema similar/repetido": 47,
+  "content quality 97/100 barred (minimum 85 and every criterio": 1,
+  "PDF must be 10-15 pages": 1,
+  "published_at '2027-02-09T05": 5,
+  "content quality 96/100 barred (minimum 85 and every criterio": 6,
+  "published_at '2027-02-09T08": 3,
+  "Theoretical Background must cite at least 2 distinct recogni": 1,
+  "PDF missing title": 1,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
