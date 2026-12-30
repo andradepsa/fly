@@ -1,1 +1,366 @@
-{"generated_at":"2026-12-30T02:26:28Z","totals":{"chegou":26478,"fila":136,"publicado":26342,"aprovado_ultima":10,"reprovado_ultima":114},"disciplines":{"Mathematics":{"chegou":1355,"fila":6,"publicado":1349,"aprovado_ultima":1,"reprovado_ultima":2,"erro":""},"Portuguese":{"chegou":1948,"fila":5,"publicado":1943,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"English":{"chegou":1790,"fila":7,"publicado":1783,"aprovado_ultima":2,"reprovado_ultima":42,"erro":""},"Chemistry":{"chegou":1508,"fila":5,"publicado":1503,"aprovado_ultima":1,"reprovado_ultima":3,"erro":""},"Physics":{"chegou":1850,"fila":3,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"History":{"chegou":2287,"fila":5,"publicado":2282,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Geography":{"chegou":1444,"fila":66,"publicado":1378,"aprovado_ultima":1,"reprovado_ultima":12,"erro":""},"Biology":{"chegou":3767,"fila":3,"publicado":3764,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Philosophy":{"chegou":2570,"fila":7,"publicado":2563,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Sociology":{"chegou":1470,"fila":6,"publicado":1464,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Literature":{"chegou":1631,"fila":4,"publicado":1627,"aprovado_ultima":3,"reprovado_ultima":4,"erro":""},"General Knowledge":{"chegou":1476,"fila":8,"publicado":1468,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Computer Science":{"chegou":1668,"fila":5,"publicado":1663,"aprovado_ultima":1,"reprovado_ultima":3,"erro":""},"Game":{"chegou":1714,"fila":6,"publicado":1708,"aprovado_ultima":0,"reprovado_ultima":16,"erro":""}},"alerts":["Mathematics: 2 reprovado(s) na ultima rodada","Portuguese: 7 reprovado(s) na ultima rodada","English: 42 reprovado(s) na ultima rodada","Chemistry: 3 reprovado(s) na ultima rodada","Physics: 6 reprovado(s) na ultima rodada","History: 2 reprovado(s) na ultima rodada","Geography: 12 reprovado(s) na ultima rodada","Biology: 7 reprovado(s) na ultima rodada","Philosophy: 2 reprovado(s) na ultima rodada","Sociology: 3 reprovado(s) na ultima rodada","Literature: 4 reprovado(s) na ultima rodada","General Knowledge: 5 reprovado(s) na ultima rodada","Computer Science: 3 reprovado(s) na ultima rodada","Game: 16 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Promise Commitment Language in Wedding Vow Exchange Ceremonies","disciplina":"English","codigo":"Dragonfly-6rDhNZvKf5u1","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/promise-commitment-language-in-wedding-vow-exchange-ceremonies/"},{"titulo":"Inspection report judgements in retirement party speeches: Curriculum Sequencing and Progression","disciplina":"English","codigo":"Dragonfly-ccEO1pGNOVO8","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T13:27:00Z","url":"https://andradepsa.github.io/fly/articles/inspection-report-judgements-in-retirement-party-speeches/"},{"titulo":"The Court in Animal Dress: Verse Fable and Power in La Fontaine","disciplina":"Literature","codigo":"Dragonfly-S8HHAiORjqkR","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:00:00Z","url":"https://andradepsa.github.io/fly/articles/la-fontaine-fables-verse-animal-court/"},{"titulo":"Kutiyattam in Kerala: Sanskrit Theatre Kept Alive by Temple Time","disciplina":"Literature","codigo":"Dragonfly-V3t1iMXXlMua","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T14:26:52Z","url":"https://andradepsa.github.io/fly/articles/kutiyattam-kerala-sanskrit-theatre-temple/"},{"titulo":"Busu: Poison Sugar and the Servants Who Outwit a Kyogen Master","disciplina":"Literature","codigo":"Dragonfly-Ru8dXe2gX05W","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T14:22:52Z","url":"https://andradepsa.github.io/fly/articles/kyogen-busu-poison-sugar-servants-comedy/"},{"titulo":"Graded Passage Inventories: Finding Independent, Instructional and Frustration Reading Levels","disciplina":"Portuguese","codigo":"Dragonfly-tZWWJ2xrmCIm","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/graded-passage-inventory-independent-instructional-frustration/"},{"titulo":"Dynamical stability and long horizon behaviour Meets Elliptic Curve Cryptography: Evidence from Auction mechanism design","disciplina":"Mathematics","codigo":"Dragonfly-UUpy9l22WueH","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-19T21:45:00Z","url":"https://andradepsa.github.io/fly/articles/dynamical-stability-and-long-horizon-behaviour-meets-elliptic-curve-cryptography-evidence/"},{"titulo":"List Intonation Final Fall in Recipe Ingredient Reading Practice","disciplina":"English","codigo":"Dragonfly-kY2RvSC4uQmc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/list-intonation-final-fall-in-recipe-ingredient-reading-practice/"},{"titulo":"Jargon Acronyms KPI ROI in Startup Investor Pitch Deck Language","disciplina":"English","codigo":"Dragonfly-IoKVNnfwQsVX","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/jargon-acronyms-kpi-roi-in-startup-investor-pitch-deck-language/"},{"titulo":"Advice Giving Tentativeness in Agony Aunt Column Response Writing","disciplina":"English","codigo":"Dragonfly-QIf2gtOXBDPK","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/advice-giving-tentativeness-in-agony-aunt-column-response-writing/"},{"titulo":"Silent H Hour Honest in Job Interview Self Introduction Practice","disciplina":"English","codigo":"Dragonfly-3LpJqe7u1NJC","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/silent-h-hour-honest-in-job-interview-self-introduction-practice/"},{"titulo":"Technical Vocabulary Photosynthesis Evaporation in Primary Science Glossary Entries","disciplina":"English","codigo":"Dragonfly-ZKnxrS99P8Ij","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/technical-vocabulary-photosynthesis-evaporation-in-primary-science-glossary-entries/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T02:39:00Z",
+ "totals": {
+  "chegou": 26424,
+  "fila": 81,
+  "publicado": 26343,
+  "aprovado_ultima": 3,
+  "reprovado_ultima": 111
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1354,
+   "fila": 5,
+   "publicado": 1349,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3
+   }
+  },
+  "Portuguese": {
+   "chegou": 1952,
+   "fila": 8,
+   "publicado": 1944,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 4,
+    "referencias fora do tema": 1
+   }
+  },
+  "English": {
+   "chegou": 1788,
+   "fila": 5,
+   "publicado": 1783,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7,
+    "referencias fora do tema": 2
+   }
+  },
+  "Chemistry": {
+   "chegou": 1508,
+   "fila": 5,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 11
+   }
+  },
+  "Physics": {
+   "chegou": 1854,
+   "fila": 7,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 3,
+    "referencias fora do tema": 1
+   }
+  },
+  "History": {
+   "chegou": 2287,
+   "fila": 5,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Geography": {
+   "chegou": 1384,
+   "fila": 6,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 65,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 40,
+    "tema similar/repetido": 56,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "Biology": {
+   "chegou": 3770,
+   "fila": 6,
+   "publicado": 3764,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 2
+   }
+  },
+  "Philosophy": {
+   "chegou": 2569,
+   "fila": 6,
+   "publicado": 2563,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 2
+   }
+  },
+  "Sociology": {
+   "chegou": 1469,
+   "fila": 5,
+   "publicado": 1464,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 1
+   }
+  },
+  "Literature": {
+   "chegou": 1633,
+   "fila": 6,
+   "publicado": 1627,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "PDF must be 10-15 pages": 2,
+    "referencias fora do tema": 1,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1475,
+   "fila": 7,
+   "publicado": 1468,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 1
+   }
+  },
+  "Computer Science": {
+   "chegou": 1668,
+   "fila": 5,
+   "publicado": 1663,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 3
+   }
+  },
+  "Game": {
+   "chegou": 1713,
+   "fila": 5,
+   "publicado": 1708,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 9
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 3 reprovado(s) na ultima rodada",
+  "Portuguese: 3 reprovado(s) na ultima rodada",
+  "English: 7 reprovado(s) na ultima rodada",
+  "Chemistry: 3 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "History: 3 reprovado(s) na ultima rodada",
+  "Geography: 65 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 2 reprovado(s) na ultima rodada",
+  "Sociology: 3 reprovado(s) na ultima rodada",
+  "Literature: 4 reprovado(s) na ultima rodada",
+  "General Knowledge: 4 reprovado(s) na ultima rodada",
+  "Computer Science: 2 reprovado(s) na ultima rodada",
+  "Game: 6 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Agreement Error Detection in Portuguese Grammar Checking",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-BRoScrXrgSZL",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/grammar-checking-portuguese-agreement-errors/"
+  },
+  {
+   "titulo": "Promise Commitment Language in Wedding Vow Exchange Ceremonies",
+   "disciplina": "English",
+   "codigo": "Dragonfly-6rDhNZvKf5u1",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/promise-commitment-language-in-wedding-vow-exchange-ceremonies/"
+  },
+  {
+   "titulo": "Inspection report judgements in retirement party speeches: Curriculum Sequencing and Progression",
+   "disciplina": "English",
+   "codigo": "Dragonfly-ccEO1pGNOVO8",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T13:27:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/inspection-report-judgements-in-retirement-party-speeches/"
+  },
+  {
+   "titulo": "The Court in Animal Dress: Verse Fable and Power in La Fontaine",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-S8HHAiORjqkR",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/la-fontaine-fables-verse-animal-court/"
+  },
+  {
+   "titulo": "Kutiyattam in Kerala: Sanskrit Theatre Kept Alive by Temple Time",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-V3t1iMXXlMua",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T14:26:52Z",
+   "url": "https://andradepsa.github.io/fly/articles/kutiyattam-kerala-sanskrit-theatre-temple/"
+  },
+  {
+   "titulo": "Busu: Poison Sugar and the Servants Who Outwit a Kyogen Master",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-Ru8dXe2gX05W",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T14:22:52Z",
+   "url": "https://andradepsa.github.io/fly/articles/kyogen-busu-poison-sugar-servants-comedy/"
+  },
+  {
+   "titulo": "Graded Passage Inventories: Finding Independent, Instructional and Frustration Reading Levels",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-tZWWJ2xrmCIm",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/graded-passage-inventory-independent-instructional-frustration/"
+  },
+  {
+   "titulo": "Dynamical stability and long horizon behaviour Meets Elliptic Curve Cryptography: Evidence from Auction mechanism design",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-UUpy9l22WueH",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-19T21:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/dynamical-stability-and-long-horizon-behaviour-meets-elliptic-curve-cryptography-evidence/"
+  },
+  {
+   "titulo": "List Intonation Final Fall in Recipe Ingredient Reading Practice",
+   "disciplina": "English",
+   "codigo": "Dragonfly-kY2RvSC4uQmc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/list-intonation-final-fall-in-recipe-ingredient-reading-practice/"
+  },
+  {
+   "titulo": "Jargon Acronyms KPI ROI in Startup Investor Pitch Deck Language",
+   "disciplina": "English",
+   "codigo": "Dragonfly-IoKVNnfwQsVX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/jargon-acronyms-kpi-roi-in-startup-investor-pitch-deck-language/"
+  },
+  {
+   "titulo": "Advice Giving Tentativeness in Agony Aunt Column Response Writing",
+   "disciplina": "English",
+   "codigo": "Dragonfly-QIf2gtOXBDPK",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/advice-giving-tentativeness-in-agony-aunt-column-response-writing/"
+  },
+  {
+   "titulo": "Silent H Hour Honest in Job Interview Self Introduction Practice",
+   "disciplina": "English",
+   "codigo": "Dragonfly-3LpJqe7u1NJC",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/silent-h-hour-honest-in-job-interview-self-introduction-practice/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 66,
+  "tema similar/repetido": 102,
+  "content quality 96/100 barred (minimum 85 and every criterio": 5,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1,
+  "PDF must be 10-15 pages": 2
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
