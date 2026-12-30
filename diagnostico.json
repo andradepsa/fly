@@ -1,1 +1,389 @@
-{"generated_at":"2026-12-30T01:36:37Z","totals":{"chegou":26528,"fila":219,"publicado":26309,"aprovado_ultima":5,"reprovado_ultima":101},"disciplines":{"Mathematics":{"chegou":1351,"fila":4,"publicado":1347,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Portuguese":{"chegou":1963,"fila":21,"publicado":1942,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"English":{"chegou":1788,"fila":12,"publicado":1776,"aprovado_ultima":1,"reprovado_ultima":5,"erro":""},"Chemistry":{"chegou":1544,"fila":41,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":40,"erro":""},"Physics":{"chegou":1850,"fila":3,"publicado":1847,"aprovado_ultima":1,"reprovado_ultima":8,"erro":""},"History":{"chegou":2288,"fila":6,"publicado":2282,"aprovado_ultima":1,"reprovado_ultima":5,"erro":""},"Geography":{"chegou":1389,"fila":11,"publicado":1378,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Biology":{"chegou":3785,"fila":21,"publicado":3764,"aprovado_ultima":1,"reprovado_ultima":6,"erro":""},"Philosophy":{"chegou":2582,"fila":19,"publicado":2563,"aprovado_ultima":1,"reprovado_ultima":5,"erro":""},"Sociology":{"chegou":1482,"fila":18,"publicado":1464,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Literature":{"chegou":1638,"fila":17,"publicado":1621,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"General Knowledge":{"chegou":1476,"fila":8,"publicado":1468,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Computer Science":{"chegou":1684,"fila":21,"publicado":1663,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Game":{"chegou":1708,"fila":17,"publicado":1691,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""}},"alerts":["Mathematics: 4 reprovado(s) na ultima rodada","Portuguese: 6 reprovado(s) na ultima rodada","English: 5 reprovado(s) na ultima rodada","Chemistry: 40 reprovado(s) na ultima rodada","Physics: 8 reprovado(s) na ultima rodada","History: 5 reprovado(s) na ultima rodada","Biology: 6 reprovado(s) na ultima rodada","Philosophy: 5 reprovado(s) na ultima rodada","Sociology: 6 reprovado(s) na ultima rodada","Literature: 2 reprovado(s) na ultima rodada","General Knowledge: 4 reprovado(s) na ultima rodada","Computer Science: 4 reprovado(s) na ultima rodada","Game: 6 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Wayfinding sign wording in weight loss group sessions: Automated Feedback and Human Judgement","disciplina":"English","codigo":"Dragonfly-NxgYa8nN0mGq","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T13:04:30Z","url":"https://andradepsa.github.io/fly/articles/wayfinding-sign-wording-in-weight-loss-group-sessions/"},{"titulo":"Speech and Stress in Science Fairs: Evidence And Practice","disciplina":"English","codigo":"Dragonfly-8ncNRAXbPjJ7","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/english-speech-stress-science-fairs-evidence-and-practice-12000831/"},{"titulo":"Homeostasis and Respiration in Rural Communities: Future Directions","disciplina":"Biology","codigo":"Dragonfly-HIB7JP1LOzUC","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/biology-homeostasis-respiration-rural-communities-future-directions-36014159/"},{"titulo":"Glossary or Dictionary Choosing the Right Word Authority","disciplina":"Portuguese","codigo":"Dragonfly-Py9e2EQ7stbZ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:20:00Z","url":"https://andradepsa.github.io/fly/articles/glossary-versus-dictionary-word-choice-reading/"},{"titulo":"Global Before Local: Revision Sequencing and Draft Comparison That Raise Writing Quality","disciplina":"Portuguese","codigo":"Dragonfly-nEesbfuEiRa2","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:12:45Z","url":"https://andradepsa.github.io/fly/articles/global-local-revision-sequencing-draft-comparison-writing/"},{"titulo":"Differential Geometry Structures and Spectral diagnostics and conditioning measures within Materials microstructure simulation","disciplina":"Mathematics","codigo":"Dragonfly-NJa2H2TuJoBJ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-19T18:45:00Z","url":"https://andradepsa.github.io/fly/articles/differential-geometry-structures-and-spectral-diagnostics-and-conditioning-measures/"},{"titulo":"Debugging and Networks in Examination Preparation: Collaboration And Dialogue","disciplina":"Computer Science","codigo":"Dragonfly-gLvrC24IyRJv","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/computer-science-debugging-networks-examination-preparation-collaboration-and-dialogue-190022208/"},{"titulo":"Old Before New: Information Flow Inside the Academic Paragraph","disciplina":"Portuguese","codigo":"Dragonfly-Ho7L3GspHjqk","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T10:38:00Z","url":"https://andradepsa.github.io/fly/articles/given-new-information-flow-paragraphs/"},{"titulo":"Advancing Database Index Structures in Retail inventory forecasting via Model drift monitoring and retraining triggers","disciplina":"Computer Science","codigo":"Dragonfly-qQ4tWeZ9zOKU","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-19T20:45:00Z","url":"https://andradepsa.github.io/fly/articles/advancing-database-index-structures-in-retail-inventory-forecasting-via-model-drift/"},{"titulo":"In flight safety narration in weight loss group sessions: Processing Load and Comprehension Outcomes","disciplina":"English","codigo":"Dragonfly-yVzVCvleILLT","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T12:45:00Z","url":"https://andradepsa.github.io/fly/articles/in-flight-safety-narration-in-weight-loss-group-sessions/"},{"titulo":"Canon and Translation in The Golden Notebook by Doris Lessing: Place, Exile and Belonging","disciplina":"Literature","codigo":"Dragonfly-FGlfbrGe1zky","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-26T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/canon-and-translation-in-the-golden-notebook-by-doris-lessing-place-exile-and-belonging-69800076/"},{"titulo":"Phonological Clues in Ascender and Acender in Stairs","disciplina":"Portuguese","codigo":"Dragonfly-Ck0lXn39rfjc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T21:00:00Z","url":"https://andradepsa.github.io/fly/articles/phonological-clues-in-ascender-and-acender-in-stairs/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T01:38:20Z",
+ "totals": {
+  "chegou": 26469,
+  "fila": 160,
+  "publicado": 26309,
+  "aprovado_ultima": 7,
+  "reprovado_ultima": 114
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1351,
+   "fila": 4,
+   "publicado": 1347,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 1956,
+   "fila": 14,
+   "publicado": 1942,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "PDF must be 10-15 pages": 4,
+    "generation/LaTeX compilation failed (RuntimeError)": 2,
+    "page/JSON missing reference [3]": 1,
+    "tema similar/repetido": 4,
+    "content quality 100/100 barred (minimum 85 and every criteri": 1,
+    "referencias fora do tema": 2
+   }
+  },
+  "English": {
+   "chegou": 1780,
+   "fila": 4,
+   "publicado": 1776,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6,
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Chemistry": {
+   "chegou": 1547,
+   "fila": 44,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 40,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 13,
+    "tema similar/repetido": 80,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "PDF must be 10-15 pages": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Physics": {
+   "chegou": 1850,
+   "fila": 3,
+   "publicado": 1847,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 11,
+    "generation/LaTeX compilation failed (RuntimeError)": 2,
+    "page/JSON missing reference [6]": 1,
+    "referencias fora do tema": 1
+   }
+  },
+  "History": {
+   "chegou": 2284,
+   "fila": 2,
+   "publicado": 2282,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Geography": {
+   "chegou": 1389,
+   "fila": 11,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Biology": {
+   "chegou": 3776,
+   "fila": 12,
+   "publicado": 3764,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 4,
+    "generation/LaTeX compilation failed (RuntimeError)": 4,
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2573,
+   "fila": 10,
+   "publicado": 2563,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "page/JSON missing reference [5]": 1,
+    "tema similar/repetido": 5,
+    "referencias fora do tema": 2,
+    "PDF must be 10-15 pages": 2,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1472,
+   "fila": 8,
+   "publicado": 1464,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "tema similar/repetido": 4,
+    "page/JSON missing reference [7]": 1,
+    "page/JSON missing reference [4]": 1,
+    "page/JSON missing reference [3]": 1,
+    "Theoretical Background must cite at least 2 distinct recogni": 1,
+    "referencias fora do tema": 2
+   }
+  },
+  "Literature": {
+   "chegou": 1640,
+   "fila": 19,
+   "publicado": 1621,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "page/JSON missing reference [8]": 2,
+    "page/JSON missing reference [6]": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1474,
+   "fila": 6,
+   "publicado": 1468,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "PDF must be 10-15 pages": 1
+   }
+  },
+  "Computer Science": {
+   "chegou": 1675,
+   "fila": 12,
+   "publicado": 1663,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 6
+   }
+  },
+  "Game": {
+   "chegou": 1702,
+   "fila": 11,
+   "publicado": 1691,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 9,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 2 reprovado(s) na ultima rodada",
+  "Portuguese: 10 reprovado(s) na ultima rodada",
+  "English: 8 reprovado(s) na ultima rodada",
+  "Chemistry: 40 reprovado(s) na ultima rodada",
+  "Physics: 8 reprovado(s) na ultima rodada",
+  "History: 3 reprovado(s) na ultima rodada",
+  "Biology: 10 reprovado(s) na ultima rodada",
+  "Philosophy: 9 reprovado(s) na ultima rodada",
+  "Sociology: 9 reprovado(s) na ultima rodada",
+  "Literature: 2 reprovado(s) na ultima rodada",
+  "General Knowledge: 2 reprovado(s) na ultima rodada",
+  "Computer Science: 4 reprovado(s) na ultima rodada",
+  "Game: 7 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Wayfinding sign wording in weight loss group sessions: Automated Feedback and Human Judgement",
+   "disciplina": "English",
+   "codigo": "Dragonfly-NxgYa8nN0mGq",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T13:04:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/wayfinding-sign-wording-in-weight-loss-group-sessions/"
+  },
+  {
+   "titulo": "Speech and Stress in Science Fairs: Evidence And Practice",
+   "disciplina": "English",
+   "codigo": "Dragonfly-8ncNRAXbPjJ7",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-speech-stress-science-fairs-evidence-and-practice-12000831/"
+  },
+  {
+   "titulo": "Homeostasis and Respiration in Rural Communities: Future Directions",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-HIB7JP1LOzUC",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/biology-homeostasis-respiration-rural-communities-future-directions-36014159/"
+  },
+  {
+   "titulo": "Glossary or Dictionary Choosing the Right Word Authority",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-Py9e2EQ7stbZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:20:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/glossary-versus-dictionary-word-choice-reading/"
+  },
+  {
+   "titulo": "Global Before Local: Revision Sequencing and Draft Comparison That Raise Writing Quality",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-nEesbfuEiRa2",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:12:45Z",
+   "url": "https://andradepsa.github.io/fly/articles/global-local-revision-sequencing-draft-comparison-writing/"
+  },
+  {
+   "titulo": "Differential Geometry Structures and Spectral diagnostics and conditioning measures within Materials microstructure simulation",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-NJa2H2TuJoBJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-19T18:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/differential-geometry-structures-and-spectral-diagnostics-and-conditioning-measures/"
+  },
+  {
+   "titulo": "Debugging and Networks in Examination Preparation: Collaboration And Dialogue",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-gLvrC24IyRJv",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/computer-science-debugging-networks-examination-preparation-collaboration-and-dialogue-190022208/"
+  },
+  {
+   "titulo": "Old Before New: Information Flow Inside the Academic Paragraph",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-Ho7L3GspHjqk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T10:38:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/given-new-information-flow-paragraphs/"
+  },
+  {
+   "titulo": "Advancing Database Index Structures in Retail inventory forecasting via Model drift monitoring and retraining triggers",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-qQ4tWeZ9zOKU",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-19T20:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/advancing-database-index-structures-in-retail-inventory-forecasting-via-model-drift/"
+  },
+  {
+   "titulo": "In flight safety narration in weight loss group sessions: Processing Load and Comprehension Outcomes",
+   "disciplina": "English",
+   "codigo": "Dragonfly-yVzVCvleILLT",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T12:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/in-flight-safety-narration-in-weight-loss-group-sessions/"
+  },
+  {
+   "titulo": "Canon and Translation in The Golden Notebook by Doris Lessing: Place, Exile and Belonging",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-FGlfbrGe1zky",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/canon-and-translation-in-the-golden-notebook-by-doris-lessing-place-exile-and-belonging-69800076/"
+  },
+  {
+   "titulo": "Phonological Clues in Ascender and Acender in Stairs",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-Ck0lXn39rfjc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T21:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/phonological-clues-in-ascender-and-acender-in-stairs/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "tema similar/repetido": 132,
+  "generation/LaTeX compilation failed (RuntimeError)": 16,
+  "PDF must be 10-15 pages": 8,
+  "page/JSON missing reference [3]": 2,
+  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "referencias fora do tema": 28,
+  "generation/LaTeX compilation failed (UnicodeDecodeError)": 1,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "page/JSON missing reference [6]": 2,
+  "page/JSON missing reference [5]": 1,
+  "page/JSON missing reference [7]": 1,
+  "page/JSON missing reference [4]": 1,
+  "Theoretical Background must cite at least 2 distinct recogni": 1,
+  "page/JSON missing reference [8]": 2
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
