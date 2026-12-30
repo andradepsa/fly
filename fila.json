@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-30T02:52:15Z",
+ "generated_at": "2026-12-30T03:03:31Z",
  "disciplines": {
   "Mathematics": {
-   "chegou": 1357,
-   "fila": 8,
-   "publicado": 1349,
+   "chegou": 1359,
+   "fila": 9,
+   "publicado": 1350,
    "erro": ""
   },
   "Portuguese": {
-   "chegou": 1953,
+   "chegou": 1957,
    "fila": 8,
-   "publicado": 1945,
+   "publicado": 1949,
    "erro": ""
   },
   "English": {
-   "chegou": 1789,
+   "chegou": 1792,
    "fila": 6,
-   "publicado": 1783,
+   "publicado": 1786,
    "erro": ""
   },
   "Chemistry": {
@@ -26,8 +26,8 @@
    "erro": ""
   },
   "Physics": {
-   "chegou": 1860,
-   "fila": 13,
+   "chegou": 1853,
+   "fila": 6,
    "publicado": 1847,
    "erro": ""
   },
@@ -44,14 +44,14 @@
    "erro": ""
   },
   "Biology": {
-   "chegou": 3772,
-   "fila": 8,
+   "chegou": 3773,
+   "fila": 9,
    "publicado": 3764,
    "erro": ""
   },
   "Philosophy": {
-   "chegou": 2570,
-   "fila": 7,
+   "chegou": 2571,
+   "fila": 8,
    "publicado": 2563,
    "erro": ""
   },
@@ -62,9 +62,9 @@
    "erro": ""
   },
   "Literature": {
-   "chegou": 1641,
-   "fila": 14,
-   "publicado": 1627,
+   "chegou": 1634,
+   "fila": 6,
+   "publicado": 1628,
    "erro": ""
   },
   "General Knowledge": {
@@ -74,9 +74,9 @@
    "erro": ""
   },
   "Computer Science": {
-   "chegou": 1671,
+   "chegou": 1672,
    "fila": 7,
-   "publicado": 1664,
+   "publicado": 1665,
    "erro": ""
   },
   "Game": {
@@ -87,8 +87,8 @@
   }
  },
  "totals": {
-  "chegou": 26457,
-  "fila": 112,
-  "publicado": 26345
+  "chegou": 26455,
+  "fila": 100,
+  "publicado": 26355
  }
 }
