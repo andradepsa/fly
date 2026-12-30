@@ -1,79 +1,140 @@
 {
- "generated_at": "2026-12-30T02:39:00Z",
+ "generated_at": "2026-12-30T02:52:15Z",
  "totals": {
-  "chegou": 26424,
-  "fila": 81,
-  "publicado": 26343,
-  "aprovado_ultima": 3,
-  "reprovado_ultima": 111
+  "chegou": 26457,
+  "fila": 112,
+  "publicado": 26345,
+  "aprovado_ultima": 9,
+  "reprovado_ultima": 66
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1354,
-   "fila": 5,
+   "chegou": 1357,
+   "fila": 8,
    "publicado": 1349,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 4,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 3
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 4
    }
   },
   "Portuguese": {
-   "chegou": 1952,
+   "chegou": 1953,
    "fila": 8,
-   "publicado": 1944,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 3,
+   "publicado": 1945,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 4,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 4,
-    "referencias fora do tema": 1
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 1
    }
   },
   "English": {
-   "chegou": 1788,
-   "fila": 5,
+   "chegou": 1789,
+   "fila": 6,
    "publicado": 1783,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 3,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 7,
-    "referencias fora do tema": 2
+    "tema similar/repetido": 3
    }
   },
   "Chemistry": {
-   "chegou": 1508,
-   "fila": 5,
+   "chegou": 1510,
+   "fila": 7,
    "publicado": 1503,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "content quality 96/100 barred (minimum 85 and every criterio": 2,
-    "referencias fora do tema": 1,
-    "tema similar/repetido": 11
+    "content quality 96/100 barred (minimum 85 and every criterio": 3,
+    "tema similar/repetido": 21,
+    "referencias fora do tema": 2
    }
   },
   "Physics": {
-   "chegou": 1854,
-   "fila": 7,
+   "chegou": 1860,
+   "fila": 13,
    "publicado": 1847,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 4,
    "erro": "",
    "motivos_reprovacao": {
-    "content quality 96/100 barred (minimum 85 and every criterio": 2,
-    "tema similar/repetido": 3,
-    "referencias fora do tema": 1
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 17
    }
   },
   "History": {
-   "chegou": 2287,
-   "fila": 5,
+   "chegou": 2289,
+   "fila": 7,
    "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5
+   }
+  },
+  "Geography": {
+   "chegou": 1383,
+   "fila": 5,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 1
+   }
+  },
+  "Biology": {
+   "chegou": 3772,
+   "fila": 8,
+   "publicado": 3764,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 1
+   }
+  },
+  "Philosophy": {
+   "chegou": 2570,
+   "fila": 7,
+   "publicado": 2563,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 9,
+    "Theoretical Background must cite at least 2 distinct recogni": 1
+   }
+  },
+  "Sociology": {
+   "chegou": 1471,
+   "fila": 7,
+   "publicado": 1464,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 3,
+    "Theoretical Background must cite at least 2 distinct recogni": 1
+   }
+  },
+  "Literature": {
+   "chegou": 1641,
+   "fila": 14,
+   "publicado": 1627,
    "aprovado_ultima": 0,
    "reprovado_ultima": 3,
    "erro": "",
@@ -81,90 +142,29 @@
     "referencias fora do tema": 3
    }
   },
-  "Geography": {
-   "chegou": 1384,
-   "fila": 6,
-   "publicado": 1378,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 65,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 40,
-    "tema similar/repetido": 56,
-    "content quality 98/100 barred (minimum 85 and every criterio": 1
-   }
-  },
-  "Biology": {
-   "chegou": 3770,
-   "fila": 6,
-   "publicado": 3764,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 2
-   }
-  },
-  "Philosophy": {
-   "chegou": 2569,
-   "fila": 6,
-   "publicado": 2563,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 2
-   }
-  },
-  "Sociology": {
-   "chegou": 1469,
-   "fila": 5,
-   "publicado": 1464,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 1
-   }
-  },
-  "Literature": {
-   "chegou": 1633,
-   "fila": 6,
-   "publicado": 1627,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
-   "erro": "",
-   "motivos_reprovacao": {
-    "PDF must be 10-15 pages": 2,
-    "referencias fora do tema": 1,
-    "content quality 96/100 barred (minimum 85 and every criterio": 1
-   }
-  },
   "General Knowledge": {
-   "chegou": 1475,
-   "fila": 7,
+   "chegou": 1478,
+   "fila": 10,
    "publicado": 1468,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 4,
-    "tema similar/repetido": 1
+    "referencias fora do tema": 7,
+    "tema similar/repetido": 3
    }
   },
   "Computer Science": {
-   "chegou": 1668,
-   "fila": 5,
-   "publicado": 1663,
+   "chegou": 1671,
+   "fila": 7,
+   "publicado": 1664,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 4,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 3
+    "tema similar/repetido": 3,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "referencias fora do tema": 2
    }
   },
   "Game": {
@@ -172,30 +172,56 @@
    "fila": 5,
    "publicado": 1708,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 9
+    "tema similar/repetido": 10
    }
   }
  },
  "alerts": [
-  "Mathematics: 3 reprovado(s) na ultima rodada",
-  "Portuguese: 3 reprovado(s) na ultima rodada",
-  "English: 7 reprovado(s) na ultima rodada",
-  "Chemistry: 3 reprovado(s) na ultima rodada",
-  "Physics: 3 reprovado(s) na ultima rodada",
-  "History: 3 reprovado(s) na ultima rodada",
-  "Geography: 65 reprovado(s) na ultima rodada",
-  "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 2 reprovado(s) na ultima rodada",
-  "Sociology: 3 reprovado(s) na ultima rodada",
-  "Literature: 4 reprovado(s) na ultima rodada",
-  "General Knowledge: 4 reprovado(s) na ultima rodada",
-  "Computer Science: 2 reprovado(s) na ultima rodada",
-  "Game: 6 reprovado(s) na ultima rodada"
+  "Mathematics: 4 reprovado(s) na ultima rodada",
+  "Portuguese: 4 reprovado(s) na ultima rodada",
+  "English: 3 reprovado(s) na ultima rodada",
+  "Chemistry: 5 reprovado(s) na ultima rodada",
+  "Physics: 4 reprovado(s) na ultima rodada",
+  "History: 5 reprovado(s) na ultima rodada",
+  "Geography: 5 reprovado(s) na ultima rodada",
+  "Biology: 6 reprovado(s) na ultima rodada",
+  "Philosophy: 6 reprovado(s) na ultima rodada",
+  "Sociology: 5 reprovado(s) na ultima rodada",
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 7 reprovado(s) na ultima rodada",
+  "Computer Science: 4 reprovado(s) na ultima rodada",
+  "Game: 5 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Advancing GPU Kernel Optimization in Insurance claim processing via Deployment constraints and rollback strategies",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-TFI0PPMzOR9d",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T04:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/advancing-gpu-kernel-optimization-in-insurance-claim-processing-via-deployment/"
+  },
+  {
+   "titulo": "O Problema, a Mão, o Dia: Grammatical Gender Assignment in Brazilian Portuguese",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-YuCZi1MnTQkL",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:14:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/grammatical-gender-assignment-exceptions-brazilian-portuguese-nouns/"
+  },
   {
    "titulo": "Agreement Error Detection in Portuguese Grammar Checking",
    "disciplina": "Portuguese",
@@ -325,42 +351,17 @@
    ],
    "publicado_em": "2026-12-24T21:00:00Z",
    "url": "https://andradepsa.github.io/fly/articles/jargon-acronyms-kpi-roi-in-startup-investor-pitch-deck-language/"
-  },
-  {
-   "titulo": "Advice Giving Tentativeness in Agony Aunt Column Response Writing",
-   "disciplina": "English",
-   "codigo": "Dragonfly-QIf2gtOXBDPK",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/advice-giving-tentativeness-in-agony-aunt-column-response-writing/"
-  },
-  {
-   "titulo": "Silent H Hour Honest in Job Interview Self Introduction Practice",
-   "disciplina": "English",
-   "codigo": "Dragonfly-3LpJqe7u1NJC",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T21:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/silent-h-hour-honest-in-job-interview-self-introduction-practice/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "referencias fora do tema": 66,
-  "tema similar/repetido": 102,
-  "content quality 96/100 barred (minimum 85 and every criterio": 5,
-  "content quality 98/100 barred (minimum 85 and every criterio": 1,
-  "PDF must be 10-15 pages": 2
+  "referencias fora do tema": 50,
+  "tema similar/repetido": 76,
+  "generation/LaTeX compilation failed (RuntimeError)": 1,
+  "content quality 98/100 barred (minimum 85 and every criterio": 2,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "Theoretical Background must cite at least 2 distinct recogni": 2
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
