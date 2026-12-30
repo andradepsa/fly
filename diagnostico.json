@@ -1,1 +1,372 @@
-{"generated_at":"2026-12-30T19:01:59Z","totals":{"chegou":26905,"fila":81,"publicado":26824,"aprovado_ultima":5,"reprovado_ultima":75},"disciplines":{"Mathematics":{"chegou":1384,"fila":6,"publicado":1378,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Portuguese":{"chegou":2108,"fila":7,"publicado":2101,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"English":{"chegou":1820,"fila":6,"publicado":1814,"aprovado_ultima":1,"reprovado_ultima":5,"erro":""},"Chemistry":{"chegou":1511,"fila":8,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Physics":{"chegou":1850,"fila":3,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"History":{"chegou":2287,"fila":5,"publicado":2282,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Geography":{"chegou":1385,"fila":5,"publicado":1380,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Biology":{"chegou":3777,"fila":10,"publicado":3767,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Philosophy":{"chegou":2571,"fila":5,"publicado":2566,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Sociology":{"chegou":1470,"fila":5,"publicado":1465,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Literature":{"chegou":1717,"fila":7,"publicado":1710,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"General Knowledge":{"chegou":1478,"fila":7,"publicado":1471,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Computer Science":{"chegou":1698,"fila":5,"publicado":1693,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Game":{"chegou":1849,"fila":2,"publicado":1847,"aprovado_ultima":3,"reprovado_ultima":3,"erro":""}},"alerts":["Mathematics: 5 reprovado(s) na ultima rodada","Portuguese: 7 reprovado(s) na ultima rodada","English: 5 reprovado(s) na ultima rodada","Chemistry: 5 reprovado(s) na ultima rodada","Physics: 7 reprovado(s) na ultima rodada","History: 5 reprovado(s) na ultima rodada","Geography: 5 reprovado(s) na ultima rodada","Biology: 5 reprovado(s) na ultima rodada","Philosophy: 5 reprovado(s) na ultima rodada","Sociology: 5 reprovado(s) na ultima rodada","Literature: 6 reprovado(s) na ultima rodada","General Knowledge: 7 reprovado(s) na ultima rodada","Computer Science: 5 reprovado(s) na ultima rodada","Game: 3 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Velvet treasure ledgers in abbey arcade galleries: How visible scarcity reshapes individual glory","disciplina":"Game","codigo":"Dragonfly-zqCNKs2jyJ6D","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T00:49:00Z","url":"https://andradepsa.github.io/fly/articles/velvet-treasure-ledgers-in-abbey-arcade-galleries-how-visible-scarcity-reshapes-individual-glory/"},{"titulo":"Metrical Grids and Secondary Prominence in Long Portuguese Words","disciplina":"Portuguese","codigo":"Dragonfly-fQphRL2hYofQ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T17:30:00Z","url":"https://andradepsa.github.io/fly/articles/metrical-grid-secondary-prominence-long-words-portuguese/"},{"titulo":"Fungi in the Walls: Noemi, High Place, and Mexican Gothic","disciplina":"Literature","codigo":"Dragonfly-cj3O9f0pBhry","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:48:00Z","url":"https://andradepsa.github.io/fly/articles/moreno-garcia-mexican-gothic-noemi-high-place-fungi/"},{"titulo":"Moon and Ba and Daytripper: The Many Deaths of Bras","disciplina":"Literature","codigo":"Dragonfly-XW1rtqnPW8M3","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:35:00Z","url":"https://andradepsa.github.io/fly/articles/moon-ba-daytripper-bras-deaths-graphic-novel/"},{"titulo":"Rethinking Network Routing Protocols through Workflow integration and change management in Scientific data archives","disciplina":"Computer Science","codigo":"Dragonfly-lPpvZLGVzqnB","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T14:45:00Z","url":"https://andradepsa.github.io/fly/articles/rethinking-network-routing-protocols-through-workflow-integration-and-change-management/"},{"titulo":"Reading Machado, Drinking a Glass: Metonymy in Portuguese Everyday Reference","disciplina":"Portuguese","codigo":"Dragonfly-26brI5XZEkMh","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T11:47:00Z","url":"https://andradepsa.github.io/fly/articles/metonymy-ler-machado-author-work-portuguese/"},{"titulo":"Cerrado: Market Town Hierarchies amid Drought Emergency Declarations","disciplina":"Geography","codigo":"Dragonfly-3oWpgxE1bD2C","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-20T11:15:00Z","url":"https://andradepsa.github.io/fly/articles/market-towns-cerrado-drought-emergencies/"},{"titulo":"Island whisper networks in riverside rooftop terraces: When digital timers softens team loyalty","disciplina":"Game","codigo":"Dragonfly-SQADYHeININV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T14:07:00Z","url":"https://andradepsa.github.io/fly/articles/island-whisper-networks-in-riverside-rooftop-terraces-when-digital-timers-softens-team-loyalty/"},{"titulo":"Alpine maze relays in valley game pavilions: Why noisy rooms invites generous teaching","disciplina":"Game","codigo":"Dragonfly-0HDVoFDzvUZb","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T08:40:00Z","url":"https://andradepsa.github.io/fly/articles/alpine-maze-relays-in-valley-game-pavilions-why-noisy-rooms-invites-generous-teaching/"},{"titulo":"Shadow domino cascades in harbourside gallery mezzanines: How house rules steadies shared credit","disciplina":"Game","codigo":"Dragonfly-RJXHlb5sZM4N","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T05:28:00Z","url":"https://andradepsa.github.io/fly/articles/shadow-domino-cascades-in-harbourside-gallery-mezzanines-how-house-rules-steadies-shared-credit/"},{"titulo":"Garden trading posts in woodland play halls: How saved replays rewards quiet concentration","disciplina":"Game","codigo":"Dragonfly-8EBxafv9YA36","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T01:56:00Z","url":"https://andradepsa.github.io/fly/articles/garden-trading-posts-in-woodland-play-halls-how-saved-replays-rewards-quiet-concentration/"},{"titulo":"Downtoner use in bus driver announcements: Evidence from Production and Reception","disciplina":"English","codigo":"Dragonfly-nDKD2fZTKt2C","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T04:07:30Z","url":"https://andradepsa.github.io/fly/articles/downtoner-use-in-bus-driver-announcements/"}],"ok":false}
+{
+ "generated_at": "2026-12-30T19:14:08Z",
+ "totals": {
+  "chegou": 26901,
+  "fila": 73,
+  "publicado": 26828,
+  "aprovado_ultima": 7,
+  "reprovado_ultima": 61
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1384,
+   "fila": 6,
+   "publicado": 1378,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 2110,
+   "fila": 8,
+   "publicado": 2102,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 1
+   }
+  },
+  "English": {
+   "chegou": 1820,
+   "fila": 5,
+   "publicado": 1815,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 11
+   }
+  },
+  "Chemistry": {
+   "chegou": 1504,
+   "fila": 1,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 2,
+    "published_at '2027-02-09T05": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 4
+   }
+  },
+  "Physics": {
+   "chegou": 1854,
+   "fila": 7,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T08": 3,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 10,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "History": {
+   "chegou": 2289,
+   "fila": 7,
+   "publicado": 2282,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2026-12-31T19": 5,
+    "referencias fora do tema": 5
+   }
+  },
+  "Geography": {
+   "chegou": 1386,
+   "fila": 6,
+   "publicado": 1380,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 1
+   }
+  },
+  "Biology": {
+   "chegou": 3767,
+   "fila": 0,
+   "publicado": 3767,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2567,
+   "fila": 1,
+   "publicado": 2566,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3,
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 1,
+    "reference [3] year 1890 out of range": 1,
+    "referencias fora do tema": 2
+   }
+  },
+  "Sociology": {
+   "chegou": 1473,
+   "fila": 8,
+   "publicado": 1465,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 2
+   }
+  },
+  "Literature": {
+   "chegou": 1719,
+   "fila": 9,
+   "publicado": 1710,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 2
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1480,
+   "fila": 9,
+   "publicado": 1471,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6
+   }
+  },
+  "Computer Science": {
+   "chegou": 1696,
+   "fila": 3,
+   "publicado": 1693,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 5
+   }
+  },
+  "Game": {
+   "chegou": 1852,
+   "fila": 3,
+   "publicado": 1849,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 1
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 6 reprovado(s) na ultima rodada",
+  "Portuguese: 4 reprovado(s) na ultima rodada",
+  "English: 6 reprovado(s) na ultima rodada",
+  "Chemistry: 4 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "History: 5 reprovado(s) na ultima rodada",
+  "Geography: 5 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 4 reprovado(s) na ultima rodada",
+  "Sociology: 5 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
+  "General Knowledge: 6 reprovado(s) na ultima rodada",
+  "Computer Science: 4 reprovado(s) na ultima rodada",
+  "Game: 1 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Copper trading posts in market scout huts: Why mixed ages steadies lively debate",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-sWV7a9D992vH",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T22:38:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/copper-trading-posts-in-market-scout-huts-why-mixed-ages-steadies-lively-debate/"
+  },
+  {
+   "titulo": "Juniper maze relays in valley club rooms: How timed turns exposes strategic patience",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-nmBGRC0xywWd",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T15:10:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/juniper-maze-relays-in-valley-club-rooms-how-timed-turns-exposes-strategic-patience/"
+  },
+  {
+   "titulo": "Evacuation announcement clarity in tennis umpire announcements: Curriculum Sequencing and Progression",
+   "disciplina": "English",
+   "codigo": "Dragonfly-Ud3v6N8cW9aG",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T02:22:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/evacuation-announcement-clarity-in-tennis-umpire-announcements/"
+  },
+  {
+   "titulo": "Microphone Proximity Effect on Portuguese Plosives in Narration",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-RtHUKealp8WI",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/microphone-proximity-effect-plosives-portuguese-narration/"
+  },
+  {
+   "titulo": "Velvet treasure ledgers in abbey arcade galleries: How visible scarcity reshapes individual glory",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-zqCNKs2jyJ6D",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T00:49:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/velvet-treasure-ledgers-in-abbey-arcade-galleries-how-visible-scarcity-reshapes-individual-glory/"
+  },
+  {
+   "titulo": "Metrical Grids and Secondary Prominence in Long Portuguese Words",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-fQphRL2hYofQ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/metrical-grid-secondary-prominence-long-words-portuguese/"
+  },
+  {
+   "titulo": "Fungi in the Walls: Noemi, High Place, and Mexican Gothic",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-cj3O9f0pBhry",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:48:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/moreno-garcia-mexican-gothic-noemi-high-place-fungi/"
+  },
+  {
+   "titulo": "Moon and Ba and Daytripper: The Many Deaths of Bras",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-XW1rtqnPW8M3",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:35:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/moon-ba-daytripper-bras-deaths-graphic-novel/"
+  },
+  {
+   "titulo": "Rethinking Network Routing Protocols through Workflow integration and change management in Scientific data archives",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-lPpvZLGVzqnB",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T14:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/rethinking-network-routing-protocols-through-workflow-integration-and-change-management/"
+  },
+  {
+   "titulo": "Reading Machado, Drinking a Glass: Metonymy in Portuguese Everyday Reference",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-26brI5XZEkMh",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T11:47:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/metonymy-ler-machado-author-work-portuguese/"
+  },
+  {
+   "titulo": "Cerrado: Market Town Hierarchies amid Drought Emergency Declarations",
+   "disciplina": "Geography",
+   "codigo": "Dragonfly-3oWpgxE1bD2C",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-20T11:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/market-towns-cerrado-drought-emergencies/"
+  },
+  {
+   "titulo": "Island whisper networks in riverside rooftop terraces: When digital timers softens team loyalty",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-SQADYHeININV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T14:07:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/island-whisper-networks-in-riverside-rooftop-terraces-when-digital-timers-softens-team-loyalty/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 45,
+  "tema similar/repetido": 41,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1,
+  "generation/LaTeX compilation failed (RuntimeError)": 2,
+  "published_at '2027-02-09T05": 2,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "published_at '2027-02-09T08": 3,
+  "published_at '2026-12-31T19": 5,
+  "generation/LaTeX compilation failed (UnicodeDecodeError)": 1,
+  "reference [3] year 1890 out of range": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
