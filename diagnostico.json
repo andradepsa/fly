@@ -1,94 +1,98 @@
 {
- "generated_at": "2026-12-30T22:54:14Z",
+ "generated_at": "2026-12-30T23:05:11Z",
  "totals": {
-  "chegou": 27011,
-  "fila": 62,
-  "publicado": 26949,
-  "aprovado_ultima": 6,
-  "reprovado_ultima": 67
+  "chegou": 27029,
+  "fila": 76,
+  "publicado": 26953,
+  "aprovado_ultima": 17,
+  "reprovado_ultima": 38
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1392,
-   "fila": 2,
+   "chegou": 1397,
+   "fila": 7,
    "publicado": 1390,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 9,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 14,
     "referencias fora do tema": 2,
-    "generation/LaTeX compilation failed (RuntimeError)": 2
+    "tema similar/repetido": 1
    }
   },
   "Portuguese": {
-   "chegou": 2128,
-   "fila": 5,
+   "chegou": 2126,
+   "fila": 3,
    "publicado": 2123,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 10,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 7,
-    "tema similar/repetido": 13
-   }
-  },
-  "English": {
-   "chegou": 1823,
-   "fila": 0,
-   "publicado": 1823,
-   "aprovado_ultima": 2,
-   "reprovado_ultima": 3,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 3
-   }
-  },
-  "Chemistry": {
-   "chegou": 1509,
-   "fila": 6,
-   "publicado": 1503,
-   "aprovado_ultima": 0,
+   "aprovado_ultima": 3,
    "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-02-09T06": 5,
-    "content quality 96/100 barred (minimum 85 and every criterio": 4,
-    "tema similar/repetido": 9,
+    "tema similar/repetido": 4,
+    "content quality 100/100 barred (minimum 85 and every criteri": 1,
     "referencias fora do tema": 1
    }
   },
-  "Physics": {
-   "chegou": 1851,
-   "fila": 4,
-   "publicado": 1847,
+  "English": {
+   "chegou": 1829,
+   "fila": 6,
+   "publicado": 1823,
    "aprovado_ultima": 0,
    "reprovado_ultima": 0,
    "erro": "",
    "motivos_reprovacao": {}
+  },
+  "Chemistry": {
+   "chegou": 1510,
+   "fila": 7,
+   "publicado": 1503,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T06": 3,
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 10,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Physics": {
+   "chegou": 1852,
+   "fila": 5,
+   "publicado": 1847,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T10": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 3,
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 1
+   }
   },
   "History": {
    "chegou": 2297,
    "fila": 11,
    "publicado": 2286,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
+   "reprovado_ultima": 6,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2026-12-31T21": 5,
-    "referencias fora do tema": 5
+    "published_at '2026-12-31T21": 2,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 11
    }
   },
   "Geography": {
-   "chegou": 1390,
-   "fila": 4,
+   "chegou": 1395,
+   "fila": 9,
    "publicado": 1386,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 1,
+   "reprovado_ultima": 0,
    "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 1
-   }
+   "motivos_reprovacao": {}
   },
   "Biology": {
    "chegou": 3776,
@@ -105,87 +109,141 @@
    "chegou": 2574,
    "fila": 5,
    "publicado": 2569,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 3,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 6,
-    "tema similar/repetido": 11
+    "referencias fora do tema": 2,
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "tema similar/repetido": 1
    }
   },
   "Sociology": {
-   "chegou": 1471,
-   "fila": 6,
+   "chegou": 1473,
+   "fila": 8,
    "publicado": 1465,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 0,
-   "erro": "",
-   "motivos_reprovacao": {}
-  },
-  "Literature": {
-   "chegou": 1735,
-   "fila": 5,
-   "publicado": 1730,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 2,
     "referencias fora do tema": 2,
-    "PDF missing title": 1
+    "tema similar/repetido": 3,
+    "generation/LaTeX compilation failed (RuntimeError)": 2
+   }
+  },
+  "Literature": {
+   "chegou": 1738,
+   "fila": 7,
+   "publicado": 1731,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 1,
+    "PDF must be 10-15 pages": 1
    }
   },
   "General Knowledge": {
-   "chegou": 1482,
-   "fila": 7,
-   "publicado": 1475,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "chegou": 1476,
+   "fila": 0,
+   "publicado": 1476,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 2,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 7,
-    "tema similar/repetido": 3
-   }
-  },
-  "Computer Science": {
-   "chegou": 1697,
-   "fila": 1,
-   "publicado": 1696,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 7,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 16,
     "referencias fora do tema": 2
    }
   },
-  "Game": {
-   "chegou": 1886,
+  "Computer Science": {
+   "chegou": 1702,
    "fila": 6,
-   "publicado": 1880,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 4,
+   "publicado": 1696,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 5
+    "referencias fora do tema": 1
+   }
+  },
+  "Game": {
+   "chegou": 1884,
+   "fila": 2,
+   "publicado": 1882,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3
    }
   }
  },
  "alerts": [
-  "Mathematics: 9 reprovado(s) na ultima rodada",
-  "Portuguese: 10 reprovado(s) na ultima rodada",
-  "English: 3 reprovado(s) na ultima rodada",
+  "Mathematics: 2 reprovado(s) na ultima rodada",
+  "Portuguese: 5 reprovado(s) na ultima rodada",
   "Chemistry: 5 reprovado(s) na ultima rodada",
-  "History: 5 reprovado(s) na ultima rodada",
-  "Geography: 1 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "History: 6 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 8 reprovado(s) na ultima rodada",
-  "Literature: 4 reprovado(s) na ultima rodada",
-  "General Knowledge: 8 reprovado(s) na ultima rodada",
-  "Computer Science: 7 reprovado(s) na ultima rodada",
-  "Game: 4 reprovado(s) na ultima rodada"
+  "Philosophy: 3 reprovado(s) na ultima rodada",
+  "Sociology: 5 reprovado(s) na ultima rodada",
+  "Literature: 2 reprovado(s) na ultima rodada",
+  "General Knowledge: 2 reprovado(s) na ultima rodada",
+  "Computer Science: 1 reprovado(s) na ultima rodada",
+  "Game: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "How Antibiotic Resistance Spreads: Resistance Genes, Selection and One Health",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-CxyuTbExNvbz",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-30T22:44:55Z",
+   "url": "https://andradepsa.github.io/fly/articles/how-antibiotic-resistance-spreads-genes-selection-one-health/"
+  },
+  {
+   "titulo": "Lantern mask exchanges in stationside boathouse lofts: Why house rules obscures shared credit",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-YQlmIRaHqcHW",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T15:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lantern-mask-exchanges-in-stationside-boathouse-lofts-why-house-rules-obscures-shared-credit/"
+  },
+  {
+   "titulo": "Crimson harbour dues in gardenside village institutes: How borrowed components rewards team loyalty",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-TpQgAaL0A05V",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T01:50:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/crimson-harbour-dues-in-gardenside-village-institutes-how-borrowed-components-rewards-team-loyalty/"
+  },
+  {
+   "titulo": "Nicolas Behr: Brasilia, Yoghurt with Flour and the Planned City",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-3VUa4vkUtVog",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:49:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/nicolas-behr-brasilia-yoghurt-flour-poetry/"
+  },
   {
    "titulo": "Forest mirror arrays in lavender youth lodges: When borrowed components exposes emotional resilience",
    "disciplina": "Game",
@@ -289,70 +347,22 @@
    ],
    "publicado_em": "2026-12-24T16:25:00Z",
    "url": "https://andradepsa.github.io/fly/articles/vineyard-secret-passages-in-quarry-pub-backrooms-when-mixed-ages-reshapes-honest-bluffing/"
-  },
-  {
-   "titulo": "Market trading posts in vineyard board cafes: When friendly rivalry invites spectator delight",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-LpFpXJh93N4S",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-24T10:04:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/market-trading-posts-in-vineyard-board-cafes-when-friendly-rivalry-invites-spectator-delight/"
-  },
-  {
-   "titulo": "Migration Connectivity in the African Elephant under Urban Heat Islands",
-   "disciplina": "Biology",
-   "codigo": "Dragonfly-UIhZ0qwOCTNf",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-22T11:44:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/migration-connectivity-african-elephant-urban-heat/"
-  },
-  {
-   "titulo": "Jordan Banks and the Art of Belonging at Riverdale",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-vUoLrZG43jrT",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T17:12:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/new-kid-graphic-novel-two-schools-race-class/"
-  },
-  {
-   "titulo": "The New Weird: Vandermeer, Mieville and the Remixing of Genre Boundaries",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-n7dfrCa26dtQ",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T16:19:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/new-weird-vandermeer-mieville-genre/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "tema similar/repetido": 76,
-  "referencias fora do tema": 36,
-  "generation/LaTeX compilation failed (RuntimeError)": 2,
-  "published_at '2027-02-09T06": 5,
-  "content quality 96/100 barred (minimum 85 and every criterio": 4,
-  "published_at '2026-12-31T21": 5,
-  "PDF missing title": 1
+  "referencias fora do tema": 16,
+  "tema similar/repetido": 37,
+  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "published_at '2027-02-09T06": 3,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1,
+  "generation/LaTeX compilation failed (RuntimeError)": 4,
+  "published_at '2027-02-09T10": 2,
+  "generation/LaTeX compilation failed (UnicodeDecodeError)": 1,
+  "published_at '2026-12-31T21": 2,
+  "PDF must be 10-15 pages": 1
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
