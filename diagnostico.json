@@ -1,1 +1,370 @@
-{"generated_at":"2026-12-31T18:10:04Z","totals":{"chegou":27475,"fila":114,"publicado":27361,"aprovado_ultima":3,"reprovado_ultima":119},"disciplines":{"Mathematics":{"chegou":1423,"fila":7,"publicado":1416,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Portuguese":{"chegou":2220,"fila":9,"publicado":2211,"aprovado_ultima":1,"reprovado_ultima":11,"erro":""},"English":{"chegou":1846,"fila":8,"publicado":1838,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"Chemistry":{"chegou":1513,"fila":10,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Physics":{"chegou":1856,"fila":7,"publicado":1849,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"History":{"chegou":2306,"fila":8,"publicado":2298,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Geography":{"chegou":1397,"fila":7,"publicado":1390,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Biology":{"chegou":3800,"fila":9,"publicado":3791,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Philosophy":{"chegou":2582,"fila":8,"publicado":2574,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"Sociology":{"chegou":1477,"fila":8,"publicado":1469,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Literature":{"chegou":1822,"fila":7,"publicado":1815,"aprovado_ultima":2,"reprovado_ultima":7,"erro":""},"General Knowledge":{"chegou":1486,"fila":9,"publicado":1477,"aprovado_ultima":0,"reprovado_ultima":11,"erro":""},"Computer Science":{"chegou":1762,"fila":8,"publicado":1754,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Game":{"chegou":1985,"fila":9,"publicado":1976,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""}},"alerts":["Mathematics: 8 reprovado(s) na ultima rodada","Portuguese: 11 reprovado(s) na ultima rodada","English: 10 reprovado(s) na ultima rodada","Chemistry: 7 reprovado(s) na ultima rodada","Physics: 8 reprovado(s) na ultima rodada","History: 7 reprovado(s) na ultima rodada","Geography: 8 reprovado(s) na ultima rodada","Biology: 9 reprovado(s) na ultima rodada","Philosophy: 10 reprovado(s) na ultima rodada","Sociology: 8 reprovado(s) na ultima rodada","Literature: 7 reprovado(s) na ultima rodada","General Knowledge: 11 reprovado(s) na ultima rodada","Computer Science: 8 reprovado(s) na ultima rodada","Game: 7 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Garden tower stacking in valley board cafes: When physical tokens reshapes emotional resilience","disciplina":"Game","codigo":"Dragonfly-K4HuF93IO6rV","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T09:00:00Z","url":"https://andradepsa.github.io/fly/articles/garden-tower-stacking-in-valley-board-cafes-when-physical-tokens-reshapes-emotional-resilience/"},{"titulo":"Portanto in Academic Conclusions and Abstract Final Sentences","disciplina":"Portuguese","codigo":"Dragonfly-4aKgQf4Hti6O","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T17:34:00Z","url":"https://andradepsa.github.io/fly/articles/portanto-academic-conclusions-portuguese/"},{"titulo":"Print Culture and the Myth of Fixity: Eisenstein, Johns and the Making of Stable Texts","disciplina":"Literature","codigo":"Dragonfly-Sl0FEkiixedJ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:09:00Z","url":"https://andradepsa.github.io/fly/articles/print-culture-eisenstein-johns-fixity/"},{"titulo":"Prisca Agustoni: Poetry Between Italian and Brazilian Shores","disciplina":"Literature","codigo":"Dragonfly-2PG4xAnvomqQ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:19:00Z","url":"https://andradepsa.github.io/fly/articles/prisca-agustoni-poetry-italian-brazilian-crossing/"},{"titulo":"Prestige Television and Literary Canon: Adaptation as Brand, Taste and Cultural Capital","disciplina":"Literature","codigo":"Dragonfly-8hk5seIEJUkq","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:44:00Z","url":"https://andradepsa.github.io/fly/articles/prestige-television-literary-adaptation-canon-branding/"},{"titulo":"Archive dice towers in lakeside boathouse lofts: How printed maps exposes shared credit","disciplina":"Game","codigo":"Dragonfly-FW9tJaC44sQc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T19:35:00Z","url":"https://andradepsa.github.io/fly/articles/archive-dice-towers-in-lakeside-boathouse-lofts-how-printed-maps-exposes-shared-credit/"},{"titulo":"Preta Ferreira and Minha Carne: A Prison Diary of Housing Struggle","disciplina":"Literature","codigo":"Dragonfly-lx9yOn6cBAXf","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:29:41Z","url":"https://andradepsa.github.io/fly/articles/preta-ferreira-minha-carne-prison-diary/"},{"titulo":"Root Architecture in the Moss under Noise Pollution Exposure","disciplina":"Biology","codigo":"Dragonfly-XuNWrcbTLj6q","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-23T17:15:00Z","url":"https://andradepsa.github.io/fly/articles/root-architecture-moss-noise-pollution/"},{"titulo":"Press, Shake, Tilt: Instruction as Play in Press Here","disciplina":"Literature","codigo":"Dragonfly-j8QypGQPUZ7w","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:08:00Z","url":"https://andradepsa.github.io/fly/articles/press-here-tullet-instruction-touch-play/"},{"titulo":"Por que Não Tentamos? Suggestion Questions with Por que Não","disciplina":"Portuguese","codigo":"Dragonfly-zEiABK2gW88c","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/por-que-nao-suggestion-question-portuguese/"},{"titulo":"Advancing Large Language Model Alignment in Disaster response coordination via Multi tenancy isolation and blast radius containment","disciplina":"Computer Science","codigo":"Dragonfly-WTaZYZ6qTlsO","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-19T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/advancing-large-language-model-alignment-in-disaster-response-coordination-via-multi/"},{"titulo":"Metastability and exit time asymptotics Meets Free Probability Distributions: Evidence from Bicycle lane safety auditing","disciplina":"Mathematics","codigo":"Dragonfly-08LhTSKQAJ9N","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T20:00:00Z","url":"https://andradepsa.github.io/fly/articles/metastability-and-exit-time-asymptotics-meets-free-probability-distributions-evidence/"}],"ok":false}
+{
+ "generated_at": "2026-12-31T18:22:11Z",
+ "totals": {
+  "chegou": 27521,
+  "fila": 157,
+  "publicado": 27364,
+  "aprovado_ultima": 7,
+  "reprovado_ultima": 102
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1430,
+   "fila": 14,
+   "publicado": 1416,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7,
+    "tema similar/repetido": 8
+   }
+  },
+  "Portuguese": {
+   "chegou": 2225,
+   "fila": 13,
+   "publicado": 2212,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "content quality 100/100 barred (minimum 85 and every criteri": 2,
+    "tema similar/repetido": 9
+   }
+  },
+  "English": {
+   "chegou": 1850,
+   "fila": 12,
+   "publicado": 1838,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 13
+   }
+  },
+  "Chemistry": {
+   "chegou": 1513,
+   "fila": 10,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T10": 4,
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 20,
+    "content quality 96/100 barred (minimum 85 and every criterio": 3
+   }
+  },
+  "Physics": {
+   "chegou": 1864,
+   "fila": 15,
+   "publicado": 1849,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 8,
+    "published_at '2027-02-09T14": 1,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "History": {
+   "chegou": 2309,
+   "fila": 11,
+   "publicado": 2298,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-01-01T04": 2,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 13
+   }
+  },
+  "Geography": {
+   "chegou": 1402,
+   "fila": 12,
+   "publicado": 1390,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6,
+    "referencias fora do tema": 2
+   }
+  },
+  "Biology": {
+   "chegou": 3793,
+   "fila": 2,
+   "publicado": 3791,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2584,
+   "fila": 10,
+   "publicado": 2574,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 6,
+    "tema similar/repetido": 9
+   }
+  },
+  "Sociology": {
+   "chegou": 1479,
+   "fila": 10,
+   "publicado": 1469,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7,
+    "referencias fora do tema": 5
+   }
+  },
+  "Literature": {
+   "chegou": 1831,
+   "fila": 14,
+   "publicado": 1817,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 11,
+    "PDF must be 10-15 pages": 1,
+    "page/JSON missing reference [4]": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1489,
+   "fila": 12,
+   "publicado": 1477,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 7
+   }
+  },
+  "Computer Science": {
+   "chegou": 1765,
+   "fila": 11,
+   "publicado": 1754,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 8,
+    "referencias fora do tema": 2
+   }
+  },
+  "Game": {
+   "chegou": 1987,
+   "fila": 11,
+   "publicado": 1976,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 14
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 7 reprovado(s) na ultima rodada",
+  "Portuguese: 8 reprovado(s) na ultima rodada",
+  "English: 8 reprovado(s) na ultima rodada",
+  "Chemistry: 10 reprovado(s) na ultima rodada",
+  "Physics: 7 reprovado(s) na ultima rodada",
+  "History: 8 reprovado(s) na ultima rodada",
+  "Geography: 7 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 8 reprovado(s) na ultima rodada",
+  "Sociology: 7 reprovado(s) na ultima rodada",
+  "Literature: 6 reprovado(s) na ultima rodada",
+  "General Knowledge: 9 reprovado(s) na ultima rodada",
+  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Game: 6 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Modernism and Romance in The Golden Lotus by Lanling Xiaoxiao Sheng: Comedy, Satire and Public Truth",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-Ho841WCSlBjE",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/modernism-and-romance-in-the-golden-lotus-by-lanling-xiaoxiao-sheng-comedy-satire-and-pu-69700048/"
+  },
+  {
+   "titulo": "A Voice From Prison at Bedtime: Recorded Stories and Absent Parents",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-BO9ARJlcjP9f",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:32:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/prison-bedtime-stories-recorded-absent-parents/"
+  },
+  {
+   "titulo": "Portfolios That Teach: Assessment and Autonomy in Portuguese L2",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-e0iUifeEmLKS",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T14:44:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/portfolio-assessment-autonomy-portuguese-l2/"
+  },
+  {
+   "titulo": "Garden tower stacking in valley board cafes: When physical tokens reshapes emotional resilience",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-K4HuF93IO6rV",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T09:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/garden-tower-stacking-in-valley-board-cafes-when-physical-tokens-reshapes-emotional-resilience/"
+  },
+  {
+   "titulo": "Portanto in Academic Conclusions and Abstract Final Sentences",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-4aKgQf4Hti6O",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:34:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/portanto-academic-conclusions-portuguese/"
+  },
+  {
+   "titulo": "Print Culture and the Myth of Fixity: Eisenstein, Johns and the Making of Stable Texts",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-Sl0FEkiixedJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:09:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/print-culture-eisenstein-johns-fixity/"
+  },
+  {
+   "titulo": "Prisca Agustoni: Poetry Between Italian and Brazilian Shores",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-2PG4xAnvomqQ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:19:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/prisca-agustoni-poetry-italian-brazilian-crossing/"
+  },
+  {
+   "titulo": "Prestige Television and Literary Canon: Adaptation as Brand, Taste and Cultural Capital",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-8hk5seIEJUkq",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:44:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/prestige-television-literary-adaptation-canon-branding/"
+  },
+  {
+   "titulo": "Archive dice towers in lakeside boathouse lofts: How printed maps exposes shared credit",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-FW9tJaC44sQc",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T19:35:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/archive-dice-towers-in-lakeside-boathouse-lofts-how-printed-maps-exposes-shared-credit/"
+  },
+  {
+   "titulo": "Preta Ferreira and Minha Carne: A Prison Diary of Housing Struggle",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-lx9yOn6cBAXf",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:29:41Z",
+   "url": "https://andradepsa.github.io/fly/articles/preta-ferreira-minha-carne-prison-diary/"
+  },
+  {
+   "titulo": "Root Architecture in the Moss under Noise Pollution Exposure",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-XuNWrcbTLj6q",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T17:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/root-architecture-moss-noise-pollution/"
+  },
+  {
+   "titulo": "Press, Shake, Tilt: Instruction as Play in Press Here",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-j8QypGQPUZ7w",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:08:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/press-here-tullet-instruction-touch-play/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 37,
+  "tema similar/repetido": 133,
+  "content quality 100/100 barred (minimum 85 and every criteri": 2,
+  "published_at '2027-02-09T10": 4,
+  "content quality 96/100 barred (minimum 85 and every criterio": 4,
+  "published_at '2027-02-09T14": 1,
+  "published_at '2027-01-01T04": 2,
+  "PDF must be 10-15 pages": 1,
+  "page/JSON missing reference [4]": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
