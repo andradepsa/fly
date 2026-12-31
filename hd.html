@@ -5,7 +5,7 @@ body{max-width:1100px}.dash{display:grid;grid-template-columns:repeat(auto-fit,m
 </style></head><body>
 <a class="skip" href="#main">Skip to main content</a><header><h1>🪰 Dragonfly: HD - tabelinha de volumes</h1><p>Volumes do central, das 14 disciplinas e do resolvedor: tamanho, limite de 1 GB, usado e livre, atualizados.</p><p style="font-size:.82em;opacity:.75;margin:.35em 0 0"><strong>A science communication website</strong> with scientific articles of 10 to 15 pages, across 14 disciplines, in English (ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a>). Every article carries one persistent identifier - its <strong>Dragonfly code</strong> - with open PDF and LaTeX files.</p></header><nav class="sitenav" aria-label="Site"><span class="home"><a href="./">Home</a></span><a href="start-here.html">Start here</a><a href="sources.html">Sources</a><a href="stats.html">Statistics</a><a href="policies.html">Policies</a><a href="organograma.html">Organization chart</a><a href="https://andradepsa.github.io/dragonfly/feed.xml">Atom feed</a><a href="https://andradepsa.github.io/dragonfly/oai.xml">OAI-PMH</a><a href="https://andradepsa.github.io/dragonfly/sitemap.xml">Sitemap</a><a href="resolver.html">Identifier resolver</a></nav><main id="main">
 <p id="medicao">Medindo tamanhos ao vivo na API pública do GitHub… Limite por pasta/volume: <strong>1 GB</strong> (1.000.000.000 bytes). Atualização automática ao abrir a página, sem foto manual.</p>
-
+<p id="vigia-hd" role="status" style="border:1px solid var(--border);border-radius:12px;padding:10px 14px;background:var(--card)">🛡️ <strong>Vigia da página ligado.</strong> Conferindo direto no GitHub de 30 em 30 minutos, mesmo com a página desatualizada. Deixe esta página aberta.</p>
 
 <section class="dash" aria-label="Resumo"><div><b id="d-ativas">…</b><span>ativas gravando</span></div><div><b id="d-perto">…</b><span>perto de 1 GB (≥80%)</span></div><div><b id="d-est">…</b><span>estouradas ≥100%</span></div><div><b id="d-total">…</b><span>total pastas listadas</span></div></section><div class="tools"><input id="busca" type="search" placeholder="Buscar pasta… ex.: biology" aria-label="Buscar pasta"><button data-f="todos" class="on">Todas</button><button data-f="ativa">Só ativas</button><button data-f="perto">Perto de 1 GB</button><button data-f="antiga">Antigas</button><button data-f="reserva">Próximas</button></div><p id="d-msg" style="color:var(--muted)">Só o essencial aqui. O resto está recolhido abaixo — abre no clique ou na busca.</p><div class="legenda"><span>🟢 OK &lt;80%</span><span>🟡 Atenção 80–95%</span><span>🟠 Criar próxima 95–100%</span><span>🔴 Estourado ≥100% virar</span><span><b>Ativa</b> = gravando agora</span><span><b>Antiga virada</b> = só leitura, não apagar</span><span><b>Próxima</b> = reserva -2/-3</span></div><h2>Ativas agora - central + 14 disciplinas + resolvedor</h2>
 <div class="tbl"><table><tr><th>Repo</th><th>Nome</th><th>Tamanho</th><th>Limite</th><th>Usado</th><th>Livre</th><th>Estado</th><th>Virada</th></tr>
@@ -279,4 +279,54 @@ function enhance(){if(done)return;const rows=[...document.querySelectorAll('tr[d
  document.querySelectorAll('.tools button').forEach(b=>b.onclick=()=>{f=b.dataset.f;document.querySelectorAll('.tools button').forEach(x=>x.classList.toggle('on',x===b));apply();});
 }
 const iv=setInterval(()=>{enhance();if(done)clearInterval(iv)},500);setTimeout(()=>clearInterval(iv),30000);})();
-</script></body></html>
+</script>
+<script>
+/* Vigia proprio da pagina HD (Paulo, 2026-12-30): pagina aberta confere direto
+   na API publica do GitHub de 30 em 30 min, sem depender da foto da pagina.
+   >=95% avisa preparar proxima; >=100% avisa virar e mostra o botao da virada
+   (workflow volume-check no GitHub, que tambem roda sozinho a cada
+   publicacao/sync e faz a virada pelo volume_flip.py). Token nunca na pagina. */
+(function(){
+var INTERVALO=30*60*1000, el=document.getElementById('vigia-hd'), ultima=0, rodando=false;
+function hora(t){return new Date(t).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',dateStyle:'short',timeStyle:'medium'})}
+async function conferir(){
+ if(rodando)return; rodando=true;
+ try{
+  var repos={},page=1;
+  while(page<=3){
+   var r=await fetch('https://api.github.com/users/andradepsa/repos?per_page=100&page='+page,{cache:'no-store'});
+   if(!r.ok)throw new Error('GitHub API '+r.status);
+   var list=await r.json(); list.forEach(function(x){repos[x.name]=x.size*1024});
+   if(list.length<100)break; page++;
+  }
+  var rows=[].slice.call(document.querySelectorAll('tr[data-repo]'));
+  var first=rows.length?rows[0].closest('table'):null, maior=null, alertas=[];
+  rows.forEach(function(tr){
+   if(tr.closest('table')!==first)return; /* so ativas da primeira tabela */
+   var b=repos[tr.dataset.repo]; if(b==null)return;
+   var mb=b/1e6, pct=b/1e7;
+   if(tr.children[2])tr.children[2].textContent=mb.toFixed(1)+' MB';
+   if(tr.children[5])tr.children[5].textContent=Math.max(0,1000-mb).toFixed(1)+' MB';
+   if(!maior||pct>maior.pct)maior={repo:tr.dataset.repo,pct:pct};
+   if(pct>=95)alertas.push({repo:tr.dataset.repo,pct:pct});
+   var c=tr.children[7];
+   if(c)c.innerHTML=pct>=100?'<a href="https://github.com/andradepsa/dragonfly/actions/workflows/volume-check.yml" target="_blank" rel="noopener" style="display:inline-block;padding:6px 12px;border-radius:999px;background:var(--gold);color:#111;font-weight:800;text-decoration:none">🔄 Fazer virada</a>':'—';
+  });
+  ultima=Date.now();
+  var base='🛡️ <strong>Vigia da página ligado.</strong> Última conferência direta no GitHub: <strong>'+hora(ultima)+' America/Sao_Paulo</strong>. Próxima em 30 minutos. Deixe esta página aberta.';
+  if(maior)base+=' Maior pasta ativa: <code>'+maior.repo+'</code> '+maior.pct.toFixed(1)+'%.';
+  if(alertas.length){
+   var est=alertas.filter(function(a){return a.pct>=100});
+   base+=' <strong>'+(est.length?'🔴 VIRAR AGORA: ':'🟠 PREPARAR PRÓXIMA (≥95%): ')+alertas.map(function(a){return a.repo+' '+a.pct.toFixed(1)+'%'}).join(', ')+'.</strong> A virada roda no GitHub (volume-check/volume_flip.py) a cada publicação; se não virar, use o botão 🔄 Fazer virada na linha da pasta.';
+  }else base+=' Nenhuma pasta ativa ≥95%.';
+  el.innerHTML=base;
+ }catch(e){
+  el.innerHTML='🛡️ <strong>Vigia da página ligado</strong>, mas a conferência falhou agora ('+e.message+') em '+hora(Date.now())+' America/Sao_Paulo. Tenta de novo em 30 minutos; recarregue a página para conferir já.';
+ }finally{rodando=false}
+}
+conferir();
+setInterval(conferir,INTERVALO);
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&Date.now()-ultima>=INTERVALO)conferir()});
+})();
+</script>
+</body></html>
