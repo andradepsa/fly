@@ -1,1 +1,364 @@
-{"generated_at":"2026-12-31T20:48:24Z","totals":{"chegou":27541,"fila":145,"publicado":27396,"aprovado_ultima":0,"reprovado_ultima":102},"disciplines":{"Mathematics":{"chegou":1427,"fila":9,"publicado":1418,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Portuguese":{"chegou":2234,"fila":15,"publicado":2219,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"English":{"chegou":1848,"fila":8,"publicado":1840,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Chemistry":{"chegou":1512,"fila":8,"publicado":1504,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Physics":{"chegou":1864,"fila":15,"publicado":1849,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"History":{"chegou":2310,"fila":11,"publicado":2299,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Geography":{"chegou":1399,"fila":9,"publicado":1390,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Biology":{"chegou":3802,"fila":10,"publicado":3792,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Philosophy":{"chegou":2582,"fila":7,"publicado":2575,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Sociology":{"chegou":1477,"fila":7,"publicado":1470,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Literature":{"chegou":1838,"fila":16,"publicado":1822,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"General Knowledge":{"chegou":1485,"fila":8,"publicado":1477,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"Computer Science":{"chegou":1764,"fila":8,"publicado":1756,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Game":{"chegou":1999,"fila":14,"publicado":1985,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""}},"alerts":["Mathematics: 9 reprovado(s) na ultima rodada","Portuguese: 5 reprovado(s) na ultima rodada","English: 9 reprovado(s) na ultima rodada","Chemistry: 8 reprovado(s) na ultima rodada","Physics: 8 reprovado(s) na ultima rodada","History: 6 reprovado(s) na ultima rodada","Geography: 8 reprovado(s) na ultima rodada","Biology: 3 reprovado(s) na ultima rodada","Philosophy: 7 reprovado(s) na ultima rodada","Sociology: 8 reprovado(s) na ultima rodada","Literature: 7 reprovado(s) na ultima rodada","General Knowledge: 10 reprovado(s) na ultima rodada","Computer Science: 8 reprovado(s) na ultima rodada","Game: 6 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Rethinking Shimura Variety Arithmetic through Convergence diagnostics and stopping rules in Blood bank inventory rotation","disciplina":"Mathematics","codigo":"Dragonfly-JP81eXafBnf6","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-22T14:15:00Z","url":"https://andradepsa.github.io/fly/articles/rethinking-shimura-variety-arithmetic-through-convergence-diagnostics-and-stopping-rules/"},{"titulo":"Collocation and Exposure in Study Groups: Future Directions","disciplina":"English","codigo":"Dragonfly-sc9m5PiE2axZ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/english-collocation-exposure-study-groups-future-directions-4500858/"},{"titulo":"Narrator and Narrative in The Count of Monte Cristo by Alexandre Dumas: Myth, Allegory and Modern Rewriting","disciplina":"Literature","codigo":"Dragonfly-S4JplHz1h8uM","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-26T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/narrator-and-narrative-in-the-count-of-monte-cristo-by-alexandre-dumas-myth-allegory-and-69600989/"},{"titulo":"Future time reference forms in county show commentary: Evidence Variation and Audience Design","disciplina":"English","codigo":"Dragonfly-DQFhngrojrKU","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-26T09:10:30Z","url":"https://andradepsa.github.io/fly/articles/future-time-reference-forms-in-county-show-commentary/"},{"titulo":"Watching With a Protocol: Observation in Language Teaching Practicum","disciplina":"Portuguese","codigo":"Dragonfly-IysKZnfMhJ3V","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T17:30:00Z","url":"https://andradepsa.github.io/fly/articles/practicum-observation-language-lessons/"},{"titulo":"Retomada of the Word: Potiguara Tupi Revival in Northeastern Brazil","disciplina":"Portuguese","codigo":"Dragonfly-mciLkVm9lbfA","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:24:00Z","url":"https://andradepsa.github.io/fly/articles/potiguara-tupi-linguistic-retomada-northeastern-brazil/"},{"titulo":"Crafting and Agency in Youth Programmes: Future Directions","disciplina":"Game","codigo":"Dragonfly-H3R2nUfqln0h","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/game-crafting-agency-youth-programmes-future-directions-67617156/"},{"titulo":"Ostrom on Digital Identity Within Cooperative Institutions: Arguments, Evidence and Implications","disciplina":"Philosophy","codigo":"Dragonfly-kdkK0SmAU7xm","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T07:48:00Z","url":"https://andradepsa.github.io/fly/articles/ostrom-digital-identity-within-cooperative-institutions/"},{"titulo":"Castle kite festivals in canal school gyms: How shared control obscures spatial reasoning","disciplina":"Game","codigo":"Dragonfly-Yx5UxdamHpY6","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T00:47:00Z","url":"https://andradepsa.github.io/fly/articles/castle-kite-festivals-in-canal-school-gyms-how-shared-control-obscures-spatial-reasoning/"},{"titulo":"Homeostasis and Cells in University Classrooms: Future Directions","disciplina":"Biology","codigo":"Dragonfly-Pzo5FrWxipsD","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/biology-homeostasis-cells-university-classrooms-future-directions-36010519/"},{"titulo":"Coral lock mechanisms in upland game pavilions: Why house rules discourages calm recovery","disciplina":"Game","codigo":"Dragonfly-sywTtNAAH2cX","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T16:09:00Z","url":"https://andradepsa.github.io/fly/articles/coral-lock-mechanisms-in-upland-game-pavilions-why-house-rules-discourages-calm-recovery/"},{"titulo":"Archaeology and Urbanisation in Adult Education: Future Directions","disciplina":"History","codigo":"Dragonfly-vQAaNSKiYKmJ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/history-archaeology-urbanisation-adult-education-future-directions-12233517/"}],"ok":false}
+{
+ "generated_at": "2026-12-31T20:50:44Z",
+ "totals": {
+  "chegou": 27558,
+  "fila": 162,
+  "publicado": 27396,
+  "aprovado_ultima": 1,
+  "reprovado_ultima": 102
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1428,
+   "fila": 10,
+   "publicado": 1418,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 6
+   }
+  },
+  "Portuguese": {
+   "chegou": 2237,
+   "fila": 18,
+   "publicado": 2219,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 9
+   }
+  },
+  "English": {
+   "chegou": 1850,
+   "fila": 10,
+   "publicado": 1840,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 47
+   }
+  },
+  "Chemistry": {
+   "chegou": 1514,
+   "fila": 10,
+   "publicado": 1504,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T10": 3,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 13,
+    "referencias fora do tema": 1
+   }
+  },
+  "Physics": {
+   "chegou": 1864,
+   "fila": 15,
+   "publicado": 1849,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T15": 2,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 17
+   }
+  },
+  "History": {
+   "chegou": 2314,
+   "fila": 15,
+   "publicado": 2299,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 11
+   }
+  },
+  "Geography": {
+   "chegou": 1400,
+   "fila": 10,
+   "publicado": 1390,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 16,
+    "referencias fora do tema": 2
+   }
+  },
+  "Biology": {
+   "chegou": 3793,
+   "fila": 1,
+   "publicado": 3792,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2586,
+   "fila": 11,
+   "publicado": 2575,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 8,
+    "referencias fora do tema": 6
+   }
+  },
+  "Sociology": {
+   "chegou": 1480,
+   "fila": 10,
+   "publicado": 1470,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 14,
+    "Theoretical Background must cite at least 2 distinct recogni": 1
+   }
+  },
+  "Literature": {
+   "chegou": 1839,
+   "fila": 17,
+   "publicado": 1822,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 23,
+    "referencias fora do tema": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1487,
+   "fila": 10,
+   "publicado": 1477,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 10,
+    "tema similar/repetido": 1
+   }
+  },
+  "Computer Science": {
+   "chegou": 1766,
+   "fila": 10,
+   "publicado": 1756,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 12,
+    "referencias fora do tema": 1
+   }
+  },
+  "Game": {
+   "chegou": 2000,
+   "fila": 15,
+   "publicado": 1985,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 13
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 9 reprovado(s) na ultima rodada",
+  "Portuguese: 5 reprovado(s) na ultima rodada",
+  "English: 9 reprovado(s) na ultima rodada",
+  "Chemistry: 8 reprovado(s) na ultima rodada",
+  "Physics: 8 reprovado(s) na ultima rodada",
+  "History: 6 reprovado(s) na ultima rodada",
+  "Geography: 8 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 7 reprovado(s) na ultima rodada",
+  "Sociology: 8 reprovado(s) na ultima rodada",
+  "Literature: 7 reprovado(s) na ultima rodada",
+  "General Knowledge: 10 reprovado(s) na ultima rodada",
+  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Game: 6 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Rethinking Shimura Variety Arithmetic through Convergence diagnostics and stopping rules in Blood bank inventory rotation",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-JP81eXafBnf6",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-22T14:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/rethinking-shimura-variety-arithmetic-through-convergence-diagnostics-and-stopping-rules/"
+  },
+  {
+   "titulo": "Collocation and Exposure in Study Groups: Future Directions",
+   "disciplina": "English",
+   "codigo": "Dragonfly-sc9m5PiE2axZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/english-collocation-exposure-study-groups-future-directions-4500858/"
+  },
+  {
+   "titulo": "Narrator and Narrative in The Count of Monte Cristo by Alexandre Dumas: Myth, Allegory and Modern Rewriting",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-S4JplHz1h8uM",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/narrator-and-narrative-in-the-count-of-monte-cristo-by-alexandre-dumas-myth-allegory-and-69600989/"
+  },
+  {
+   "titulo": "Future time reference forms in county show commentary: Evidence Variation and Audience Design",
+   "disciplina": "English",
+   "codigo": "Dragonfly-DQFhngrojrKU",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T09:10:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/future-time-reference-forms-in-county-show-commentary/"
+  },
+  {
+   "titulo": "Watching With a Protocol: Observation in Language Teaching Practicum",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-IysKZnfMhJ3V",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/practicum-observation-language-lessons/"
+  },
+  {
+   "titulo": "Retomada of the Word: Potiguara Tupi Revival in Northeastern Brazil",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-mciLkVm9lbfA",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T13:24:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/potiguara-tupi-linguistic-retomada-northeastern-brazil/"
+  },
+  {
+   "titulo": "Crafting and Agency in Youth Programmes: Future Directions",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-H3R2nUfqln0h",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/game-crafting-agency-youth-programmes-future-directions-67617156/"
+  },
+  {
+   "titulo": "Ostrom on Digital Identity Within Cooperative Institutions: Arguments, Evidence and Implications",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-kdkK0SmAU7xm",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T07:48:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/ostrom-digital-identity-within-cooperative-institutions/"
+  },
+  {
+   "titulo": "Castle kite festivals in canal school gyms: How shared control obscures spatial reasoning",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-Yx5UxdamHpY6",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T00:47:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/castle-kite-festivals-in-canal-school-gyms-how-shared-control-obscures-spatial-reasoning/"
+  },
+  {
+   "titulo": "Homeostasis and Cells in University Classrooms: Future Directions",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-Pzo5FrWxipsD",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/biology-homeostasis-cells-university-classrooms-future-directions-36010519/"
+  },
+  {
+   "titulo": "Coral lock mechanisms in upland game pavilions: Why house rules discourages calm recovery",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-sywTtNAAH2cX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T16:09:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/coral-lock-mechanisms-in-upland-game-pavilions-why-house-rules-discourages-calm-recovery/"
+  },
+  {
+   "titulo": "Archaeology and Urbanisation in Adult Education: Future Directions",
+   "disciplina": "History",
+   "codigo": "Dragonfly-vQAaNSKiYKmJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/history-archaeology-urbanisation-adult-education-future-directions-12233517/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 43,
+  "tema similar/repetido": 190,
+  "published_at '2027-02-09T10": 3,
+  "content quality 96/100 barred (minimum 85 and every criterio": 2,
+  "published_at '2027-02-09T15": 2,
+  "Theoretical Background must cite at least 2 distinct recogni": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
