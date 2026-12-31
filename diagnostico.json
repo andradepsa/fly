@@ -1,104 +1,106 @@
 {
- "generated_at": "2026-12-31T13:36:38Z",
+ "generated_at": "2026-12-31T13:47:34Z",
  "totals": {
-  "chegou": 27475,
-  "fila": 192,
-  "publicado": 27283,
+  "chegou": 27377,
+  "fila": 92,
+  "publicado": 27285,
   "aprovado_ultima": 2,
-  "reprovado_ultima": 103
+  "reprovado_ultima": 125
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1420,
-   "fila": 9,
+   "chegou": 1419,
+   "fila": 8,
    "publicado": 1411,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 10,
-    "referencias fora do tema": 7
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 11
    }
   },
   "Portuguese": {
-   "chegou": 2217,
-   "fila": 19,
-   "publicado": 2198,
-   "aprovado_ultima": 0,
+   "chegou": 2206,
+   "fila": 7,
+   "publicado": 2199,
+   "aprovado_ultima": 1,
    "reprovado_ultima": 10,
    "erro": "",
    "motivos_reprovacao": {
-    "content quality 91/100 barred (minimum 85 and every criterio": 3,
-    "content quality 94/100 barred (minimum 85 and every criterio": 1,
-    "tema similar/repetido": 8
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 7
    }
   },
   "English": {
-   "chegou": 1853,
-   "fila": 18,
+   "chegou": 1844,
+   "fila": 9,
    "publicado": 1835,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 21
+    "tema similar/repetido": 41
    }
   },
   "Chemistry": {
-   "chegou": 1519,
-   "fila": 16,
+   "chegou": 1510,
+   "fila": 7,
    "publicado": 1503,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 24,
-    "published_at '2027-02-09T09": 3,
-    "content quality 96/100 barred (minimum 85 and every criterio": 3
+    "tema similar/repetido": 16,
+    "published_at '2027-02-09T09": 4,
+    "referencias fora do tema": 1,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "content quality 95/100 barred (minimum 85 and every criterio": 1
    }
   },
   "Physics": {
-   "chegou": 1868,
-   "fila": 19,
+   "chegou": 1858,
+   "fila": 9,
    "publicado": 1849,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
-   "erro": "",
-   "motivos_reprovacao": {
-    "published_at '2027-02-09T13": 3,
-    "content quality 96/100 barred (minimum 85 and every criterio": 2,
-    "tema similar/repetido": 15,
-    "referencias fora do tema": 1
-   }
-  },
-  "History": {
-   "chegou": 2304,
-   "fila": 7,
-   "publicado": 2297,
    "aprovado_ultima": 0,
    "reprovado_ultima": 10,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-01-01T03": 4,
-    "referencias fora do tema": 4,
-    "tema similar/repetido": 28
+    "published_at '2027-02-09T13": 4,
+    "referencias fora do tema": 3,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 9
+   }
+  },
+  "History": {
+   "chegou": 2303,
+   "fila": 6,
+   "publicado": 2297,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-01-01T03": 1,
+    "referencias fora do tema": 1
    }
   },
   "Geography": {
-   "chegou": 1396,
-   "fila": 8,
+   "chegou": 1391,
+   "fila": 3,
    "publicado": 1388,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 14,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 4
+    "tema similar/repetido": 13,
+    "referencias fora do tema": 5
    }
   },
   "Biology": {
-   "chegou": 3791,
-   "fila": 3,
-   "publicado": 3788,
+   "chegou": 3789,
+   "fila": 0,
+   "publicado": 3789,
    "aprovado_ultima": 1,
    "reprovado_ultima": 3,
    "erro": "",
@@ -107,95 +109,119 @@
    }
   },
   "Philosophy": {
-   "chegou": 2590,
-   "fila": 16,
+   "chegou": 2583,
+   "fila": 9,
    "publicado": 2574,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 9,
+   "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 15
+    "tema similar/repetido": 10,
+    "referencias fora do tema": 3
    }
   },
   "Sociology": {
-   "chegou": 1485,
-   "fila": 16,
+   "chegou": 1476,
+   "fila": 7,
    "publicado": 1469,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "Theoretical Background must cite at least 2 distinct recogni": 2,
     "referencias fora do tema": 9,
-    "tema similar/repetido": 3
+    "tema similar/repetido": 5
    }
   },
   "Literature": {
-   "chegou": 1805,
-   "fila": 17,
+   "chegou": 1796,
+   "fila": 8,
    "publicado": 1788,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 8,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 11,
    "erro": "",
    "motivos_reprovacao": {
     "tema similar/repetido": 8,
-    "referencias fora do tema": 2
+    "referencias fora do tema": 4
    }
   },
   "General Knowledge": {
-   "chegou": 1496,
-   "fila": 19,
+   "chegou": 1486,
+   "fila": 9,
    "publicado": 1477,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 9,
-    "tema similar/repetido": 10
+    "referencias fora do tema": 9
    }
   },
   "Computer Science": {
-   "chegou": 1765,
-   "fila": 17,
+   "chegou": 1755,
+   "fila": 7,
    "publicado": 1748,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 17
+    "tema similar/repetido": 8,
+    "referencias fora do tema": 1
    }
   },
   "Game": {
-   "chegou": 1966,
-   "fila": 8,
+   "chegou": 1961,
+   "fila": 3,
    "publicado": 1958,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 14,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 2
+    "tema similar/repetido": 26
    }
   }
  },
  "alerts": [
-  "Mathematics: 8 reprovado(s) na ultima rodada",
+  "Mathematics: 9 reprovado(s) na ultima rodada",
   "Portuguese: 10 reprovado(s) na ultima rodada",
-  "English: 8 reprovado(s) na ultima rodada",
+  "English: 9 reprovado(s) na ultima rodada",
   "Chemistry: 9 reprovado(s) na ultima rodada",
-  "Physics: 8 reprovado(s) na ultima rodada",
-  "History: 10 reprovado(s) na ultima rodada",
-  "Geography: 2 reprovado(s) na ultima rodada",
+  "Physics: 10 reprovado(s) na ultima rodada",
+  "History: 1 reprovado(s) na ultima rodada",
+  "Geography: 14 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 9 reprovado(s) na ultima rodada",
+  "Philosophy: 8 reprovado(s) na ultima rodada",
   "Sociology: 9 reprovado(s) na ultima rodada",
-  "Literature: 8 reprovado(s) na ultima rodada",
+  "Literature: 11 reprovado(s) na ultima rodada",
   "General Knowledge: 9 reprovado(s) na ultima rodada",
-  "Computer Science: 8 reprovado(s) na ultima rodada",
-  "Game: 2 reprovado(s) na ultima rodada"
+  "Computer Science: 9 reprovado(s) na ultima rodada",
+  "Game: 14 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Dna and Immunology in Online Courses: Curriculum And Progression",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-0kGmR6DwdTfs",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/biology-dna-immunology-online-courses-curriculum-and-progression-36010737/"
+  },
+  {
+   "titulo": "Linguistic Variation in PNLD Textbook Dialogues and Representation",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-7wjn9FdNGWXQ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-20T10:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/pnld-textbook-dialogues-linguistic-variation-representation/"
+  },
   {
    "titulo": "Trade and Religion in Vocational Training: Observation And Reflection",
    "disciplina": "History",
@@ -325,46 +351,19 @@
    ],
    "publicado_em": "2026-12-23T21:29:00Z",
    "url": "https://andradepsa.github.io/fly/articles/anscombe-and-foot-epistemic-democracy-in-post-industrial-towns/"
-  },
-  {
-   "titulo": "Pitanga in Portuguese Dictionaries: Fruit Names, Colour Stages and Regional Synonyms",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-pfS0QTgCbrho",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T17:47:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/pitanga-fruit-name-lexicography-portuguese-dictionaries/"
-  },
-  {
-   "titulo": "Wide Melodies: Pitch Range in Brazilian Storytelling",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-gNv4SrlewjJU",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/pitch-range-storytelling-brazilian-narrators/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "tema similar/repetido": 165,
-  "referencias fora do tema": 41,
-  "content quality 91/100 barred (minimum 85 and every criterio": 3,
-  "content quality 94/100 barred (minimum 85 and every criterio": 1,
-  "published_at '2027-02-09T09": 3,
-  "content quality 96/100 barred (minimum 85 and every criterio": 5,
-  "published_at '2027-02-09T13": 3,
-  "published_at '2027-01-01T03": 4,
-  "Theoretical Background must cite at least 2 distinct recogni": 2
+  "referencias fora do tema": 51,
+  "tema similar/repetido": 154,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1,
+  "published_at '2027-02-09T09": 4,
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "content quality 95/100 barred (minimum 85 and every criterio": 1,
+  "published_at '2027-02-09T13": 4,
+  "published_at '2027-01-01T03": 1
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
