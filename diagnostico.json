@@ -1,97 +1,97 @@
 {
- "generated_at": "2026-12-31T00:11:30Z",
+ "generated_at": "2026-12-31T00:23:13Z",
  "totals": {
-  "chegou": 27081,
-  "fila": 100,
-  "publicado": 26981,
-  "aprovado_ultima": 2,
-  "reprovado_ultima": 64
+  "chegou": 27066,
+  "fila": 84,
+  "publicado": 26982,
+  "aprovado_ultima": 8,
+  "reprovado_ultima": 72
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1399,
-   "fila": 3,
+   "chegou": 1396,
+   "fila": 0,
    "publicado": 1396,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 4,
-    "tema similar/repetido": 3
-   }
-  },
-  "Portuguese": {
-   "chegou": 2140,
-   "fila": 12,
-   "publicado": 2128,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 4,
-    "tema similar/repetido": 9
+    "referencias fora do tema": 7,
+    "tema similar/repetido": 5
+   }
+  },
+  "Portuguese": {
+   "chegou": 2131,
+   "fila": 3,
+   "publicado": 2128,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 1,
+    "referencias fora do tema": 3,
+    "generation/LaTeX compilation failed (RuntimeError)": 2
    }
   },
   "English": {
-   "chegou": 1831,
-   "fila": 7,
+   "chegou": 1830,
+   "fila": 6,
    "publicado": 1824,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 6,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 11
+    "tema similar/repetido": 23
    }
   },
   "Chemistry": {
-   "chegou": 1508,
-   "fila": 5,
+   "chegou": 1509,
+   "fila": 6,
    "publicado": 1503,
    "aprovado_ultima": 0,
    "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
     "published_at '2027-02-09T07": 5,
-    "content quality 96/100 barred (minimum 85 and every criterio": 4,
-    "tema similar/repetido": 11,
-    "referencias fora do tema": 1
+    "content quality 96/100 barred (minimum 85 and every criterio": 5,
+    "tema similar/repetido": 7
    }
   },
   "Physics": {
-   "chegou": 1857,
-   "fila": 10,
+   "chegou": 1856,
+   "fila": 9,
    "publicado": 1847,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-02-09T10": 3,
-    "content quality 96/100 barred (minimum 85 and every criterio": 3,
-    "tema similar/repetido": 6
+    "published_at '2027-02-09T10": 7,
+    "content quality 96/100 barred (minimum 85 and every criterio": 5,
+    "tema similar/repetido": 16,
+    "referencias fora do tema": 2
    }
   },
   "History": {
-   "chegou": 2294,
-   "fila": 6,
+   "chegou": 2296,
+   "fila": 8,
    "publicado": 2288,
    "aprovado_ultima": 0,
    "reprovado_ultima": 4,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2026-12-31T22": 3,
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 2
+    "published_at '2026-12-31T22": 4,
+    "referencias fora do tema": 4
    }
   },
   "Geography": {
-   "chegou": 1396,
-   "fila": 10,
+   "chegou": 1389,
+   "fila": 3,
    "publicado": 1386,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
+   "reprovado_ultima": 6,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 3
+    "referencias fora do tema": 6
    }
   },
   "Biology": {
@@ -110,37 +110,37 @@
    "fila": 8,
    "publicado": 2570,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 6,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 7
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 6,
+    "reference [5] year 1872 out of range": 1
    }
   },
   "Sociology": {
-   "chegou": 1472,
-   "fila": 7,
+   "chegou": 1473,
+   "fila": 8,
    "publicado": 1465,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 9
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 2
    }
   },
   "Literature": {
-   "chegou": 1745,
+   "chegou": 1746,
    "fila": 10,
-   "publicado": 1735,
+   "publicado": 1736,
    "aprovado_ultima": 1,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 5,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 8,
-    "page/JSON missing reference [12]": 1,
-    "PDF must be 10-15 pages": 1,
-    "content quality 95/100 barred (minimum 85 and every criterio": 1
+    "referencias fora do tema": 4,
+    "PDF missing title": 1,
+    "tema similar/repetido": 1
    }
   },
   "General Knowledge": {
@@ -151,27 +151,25 @@
    "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 4,
-    "tema similar/repetido": 5
+    "referencias fora do tema": 7
    }
   },
   "Computer Science": {
-   "chegou": 1701,
-   "fila": 4,
+   "chegou": 1702,
+   "fila": 5,
    "publicado": 1697,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 3,
+   "reprovado_ultima": 4,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 3,
-    "referencias fora do tema": 2
+    "referencias fora do tema": 4
    }
   },
   "Game": {
    "chegou": 1896,
    "fila": 8,
    "publicado": 1888,
-   "aprovado_ultima": 0,
+   "aprovado_ultima": 4,
    "reprovado_ultima": 1,
    "erro": "",
    "motivos_reprovacao": {
@@ -180,22 +178,35 @@
   }
  },
  "alerts": [
-  "Mathematics: 6 reprovado(s) na ultima rodada",
-  "Portuguese: 8 reprovado(s) na ultima rodada",
-  "English: 2 reprovado(s) na ultima rodada",
+  "Mathematics: 8 reprovado(s) na ultima rodada",
+  "Portuguese: 6 reprovado(s) na ultima rodada",
+  "English: 6 reprovado(s) na ultima rodada",
   "Chemistry: 5 reprovado(s) na ultima rodada",
-  "Physics: 3 reprovado(s) na ultima rodada",
+  "Physics: 7 reprovado(s) na ultima rodada",
   "History: 4 reprovado(s) na ultima rodada",
-  "Geography: 2 reprovado(s) na ultima rodada",
+  "Geography: 6 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 6 reprovado(s) na ultima rodada",
-  "Sociology: 7 reprovado(s) na ultima rodada",
-  "Literature: 7 reprovado(s) na ultima rodada",
+  "Philosophy: 5 reprovado(s) na ultima rodada",
+  "Sociology: 5 reprovado(s) na ultima rodada",
+  "Literature: 5 reprovado(s) na ultima rodada",
   "General Knowledge: 7 reprovado(s) na ultima rodada",
-  "Computer Science: 3 reprovado(s) na ultima rodada",
+  "Computer Science: 4 reprovado(s) na ultima rodada",
   "Game: 1 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Hubert Ogunde and Yoruba Travelling Theatre: Opera Houses on Lorries",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-IDq660b2K1fp",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:14:52Z",
+   "url": "https://andradepsa.github.io/fly/articles/ogunde-yoruba-travelling-theatre-nigeria/"
+  },
   {
    "titulo": "Sign language interpreting choices in film dialogue exchanges: Evidence Variation and Audience Design",
    "disciplina": "English",
@@ -338,33 +349,20 @@
    ],
    "publicado_em": "2026-12-24T12:40:00Z",
    "url": "https://andradepsa.github.io/fly/articles/shadow-gear-trains-in-lakeside-church-vestries-how-traded-favours-clarifies-calm-recovery/"
-  },
-  {
-   "titulo": "Equations and Logarithms in Online Courses: Curriculum And Progression",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-DeonBv7XAiyK",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-25T03:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mathematics-equations-logarithms-online-courses-curriculum-and-progression-356416/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "referencias fora do tema": 26,
-  "tema similar/repetido": 78,
+  "referencias fora do tema": 50,
+  "tema similar/repetido": 62,
+  "generation/LaTeX compilation failed (RuntimeError)": 2,
   "published_at '2027-02-09T07": 5,
-  "content quality 96/100 barred (minimum 85 and every criterio": 7,
-  "published_at '2027-02-09T10": 3,
-  "published_at '2026-12-31T22": 3,
-  "page/JSON missing reference [12]": 1,
-  "PDF must be 10-15 pages": 1,
-  "content quality 95/100 barred (minimum 85 and every criterio": 1
+  "content quality 96/100 barred (minimum 85 and every criterio": 10,
+  "published_at '2027-02-09T10": 7,
+  "published_at '2026-12-31T22": 4,
+  "reference [5] year 1872 out of range": 1,
+  "PDF missing title": 1
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
