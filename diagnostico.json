@@ -1,1 +1,378 @@
-{"generated_at":"2026-12-31T01:16:23Z","totals":{"chegou":27283,"fila":273,"publicado":27010,"aprovado_ultima":21,"reprovado_ultima":126},"disciplines":{"Mathematics":{"chegou":1405,"fila":9,"publicado":1396,"aprovado_ultima":2,"reprovado_ultima":0,"erro":""},"Portuguese":{"chegou":2153,"fila":16,"publicado":2137,"aprovado_ultima":2,"reprovado_ultima":7,"erro":""},"English":{"chegou":1831,"fila":7,"publicado":1824,"aprovado_ultima":0,"reprovado_ultima":11,"erro":""},"Chemistry":{"chegou":1518,"fila":15,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Physics":{"chegou":1861,"fila":14,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"History":{"chegou":2293,"fila":5,"publicado":2288,"aprovado_ultima":4,"reprovado_ultima":9,"erro":""},"Geography":{"chegou":1390,"fila":4,"publicado":1386,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Biology":{"chegou":3851,"fila":72,"publicado":3779,"aprovado_ultima":0,"reprovado_ultima":0,"erro":""},"Philosophy":{"chegou":2587,"fila":17,"publicado":2570,"aprovado_ultima":3,"reprovado_ultima":14,"erro":""},"Sociology":{"chegou":1469,"fila":4,"publicado":1465,"aprovado_ultima":6,"reprovado_ultima":8,"erro":""},"Literature":{"chegou":1777,"fila":35,"publicado":1742,"aprovado_ultima":0,"reprovado_ultima":41,"erro":""},"General Knowledge":{"chegou":1485,"fila":9,"publicado":1476,"aprovado_ultima":3,"reprovado_ultima":5,"erro":""},"Computer Science":{"chegou":1748,"fila":49,"publicado":1699,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Game":{"chegou":1915,"fila":17,"publicado":1898,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""}},"alerts":["Portuguese: 7 reprovado(s) na ultima rodada","English: 11 reprovado(s) na ultima rodada","Chemistry: 9 reprovado(s) na ultima rodada","Physics: 9 reprovado(s) na ultima rodada","History: 9 reprovado(s) na ultima rodada","Geography: 3 reprovado(s) na ultima rodada","Philosophy: 14 reprovado(s) na ultima rodada","Sociology: 8 reprovado(s) na ultima rodada","Literature: 41 reprovado(s) na ultima rodada","General Knowledge: 5 reprovado(s) na ultima rodada","Computer Science: 3 reprovado(s) na ultima rodada","Game: 7 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Velvet map folding in market pub backrooms: When public scores softens team loyalty","disciplina":"Game","codigo":"Dragonfly-3EeU0Q61FJJ3","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T22:50:00Z","url":"https://andradepsa.github.io/fly/articles/velvet-map-folding-in-market-pub-backrooms-when-public-scores-softens-team-loyalty/"},{"titulo":"Order Against Chaos: A Binary Frame in Brazilian Political Discourse","disciplina":"Portuguese","codigo":"Dragonfly-kbmmoZrxZAhe","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:08:32Z","url":"https://andradepsa.github.io/fly/articles/ordem-caos-framing-brazilian-political-discourse/"},{"titulo":"Retry storms and jittered backoff design for Sidecar Proxy Architectures in Short term rental pricing","disciplina":"Computer Science","codigo":"Dragonfly-HxdeHOKWh4MJ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-19T06:15:00Z","url":"https://andradepsa.github.io/fly/articles/retry-storms-and-jittered-backoff-design-for-sidecar-proxy-architectures-in-short-term/"},{"titulo":"Data Availability Sampling for Gig worker dispatch systems under Mechanistic interpretability circuits and activation patching","disciplina":"Computer Science","codigo":"Dragonfly-Nf73TL5ddlJ6","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T23:30:00Z","url":"https://andradepsa.github.io/fly/articles/data-availability-sampling-for-gig-worker-dispatch-systems-under-mechanistic/"},{"titulo":"Content, Not Accent: Bias in Oral Presentation Rubrics","disciplina":"Portuguese","codigo":"Dragonfly-HAx9oMuXxMPT","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T17:43:00Z","url":"https://andradepsa.github.io/fly/articles/oral-presentation-rubric-accent-bias/"},{"titulo":"Adaptation and Reception in Memoirs of a Survivor by Doris Lessing: Power, Desire and Moral Ambiguity","disciplina":"Literature","codigo":"Dragonfly-cFaeY9IRtwVD","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-26T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/adaptation-and-reception-in-memoirs-of-a-survivor-by-doris-lessing-power-desire-and-mora-69800051/"},{"titulo":"Bamboo rhythm tracks in hazel rooftop terraces: When mixed ages obscures veteran pride","disciplina":"Game","codigo":"Dragonfly-Kqq2tbzWnj8D","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T18:31:00Z","url":"https://andradepsa.github.io/fly/articles/bamboo-rhythm-tracks-in-hazel-rooftop-terraces-when-mixed-ages-obscures-veteran-pride/"},{"titulo":"Orchard boat regattas in birch campus lounges: Why traded favours complicates personal style","disciplina":"Game","codigo":"Dragonfly-a2zKyHhce5su","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T09:04:00Z","url":"https://andradepsa.github.io/fly/articles/orchard-boat-regattas-in-birch-campus-lounges-why-traded-favours-complicates-personal-style/"},{"titulo":"Orientalism: Said and the Discourse That Invented an East","disciplina":"Literature","codigo":"Dragonfly-5UQrt0DWdQcM","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:13:00Z","url":"https://andradepsa.github.io/fly/articles/orientalism-said-discourse-east-west/"},{"titulo":"Stone, Water, Silence: Brevity and Elemental Image in Orides Fontela","disciplina":"Literature","codigo":"Dragonfly-RnbvQlBjlPGs","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:50:08Z","url":"https://andradepsa.github.io/fly/articles/orides-fontela-brevity-stone-water-image/"},{"titulo":"Optamos por Não Renovar: Corporate Opting-Out Statements in Portuguese","disciplina":"Portuguese","codigo":"Dragonfly-Gz8O24zWVOSP","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:17:00Z","url":"https://andradepsa.github.io/fly/articles/optar-por-nao-corporate-statements-portuguese/"},{"titulo":"Orhan Veli and Garip: Plain Speech Walks into Turkish Poetry","disciplina":"Literature","codigo":"Dragonfly-8Au7Vg6zXuwt","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/orhan-veli-garip-plain-speech-street/"}],"ok":false}
+{
+ "generated_at": "2026-12-31T01:25:47Z",
+ "totals": {
+  "chegou": 27168,
+  "fila": 149,
+  "publicado": 27019,
+  "aprovado_ultima": 21,
+  "reprovado_ultima": 93
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1401,
+   "fila": 5,
+   "publicado": 1396,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 3,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Portuguese": {
+   "chegou": 2155,
+   "fila": 16,
+   "publicado": 2139,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 2,
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 1,
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 6
+   }
+  },
+  "English": {
+   "chegou": 1835,
+   "fila": 11,
+   "publicado": 1824,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 5
+   }
+  },
+  "Chemistry": {
+   "chegou": 1516,
+   "fila": 13,
+   "publicado": 1503,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 19,
+    "published_at '2027-02-09T07": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2
+   }
+  },
+  "Physics": {
+   "chegou": 1857,
+   "fila": 10,
+   "publicado": 1847,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T11": 3,
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 21,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2
+   }
+  },
+  "History": {
+   "chegou": 2292,
+   "fila": 4,
+   "publicado": 2288,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7
+   }
+  },
+  "Geography": {
+   "chegou": 1391,
+   "fila": 5,
+   "publicado": 1386,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 8
+   }
+  },
+  "Biology": {
+   "chegou": 3781,
+   "fila": 1,
+   "publicado": 3780,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2576,
+   "fila": 5,
+   "publicado": 2571,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 2
+   }
+  },
+  "Sociology": {
+   "chegou": 1467,
+   "fila": 2,
+   "publicado": 1465,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (RuntimeError)": 1,
+    "tema similar/repetido": 2
+   }
+  },
+  "Literature": {
+   "chegou": 1758,
+   "fila": 15,
+   "publicado": 1743,
+   "aprovado_ultima": 6,
+   "reprovado_ultima": 20,
+   "erro": "",
+   "motivos_reprovacao": {
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 2,
+    "tema similar/repetido": 16,
+    "page/JSON missing reference [3]": 1,
+    "page/JSON missing reference [9]": 1,
+    "generation/LaTeX compilation failed (RuntimeError)": 5,
+    "page/JSON missing reference [1]": 1,
+    "referencias fora do tema": 4
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1478,
+   "fila": 2,
+   "publicado": 1476,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 7,
+    "referencias fora do tema": 3,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Computer Science": {
+   "chegou": 1744,
+   "fila": 45,
+   "publicado": 1699,
+   "aprovado_ultima": 3,
+   "reprovado_ultima": 13,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 13,
+    "generation/LaTeX compilation failed (UnicodeDecodeError)": 2,
+    "generation/LaTeX compilation failed (RuntimeError)": 1
+   }
+  },
+  "Game": {
+   "chegou": 1917,
+   "fila": 15,
+   "publicado": 1902,
+   "aprovado_ultima": 4,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 8
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 4 reprovado(s) na ultima rodada",
+  "Portuguese: 7 reprovado(s) na ultima rodada",
+  "English: 2 reprovado(s) na ultima rodada",
+  "Chemistry: 7 reprovado(s) na ultima rodada",
+  "Physics: 9 reprovado(s) na ultima rodada",
+  "History: 3 reprovado(s) na ultima rodada",
+  "Geography: 5 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 2 reprovado(s) na ultima rodada",
+  "Sociology: 2 reprovado(s) na ultima rodada",
+  "Literature: 20 reprovado(s) na ultima rodada",
+  "General Knowledge: 10 reprovado(s) na ultima rodada",
+  "Computer Science: 13 reprovado(s) na ultima rodada",
+  "Game: 6 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Chronicle and Reception in The House of the Spirits by Isabel Allende: Time, Repetition and Historical Memory",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-CpOvqX1RyXzo",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/chronicle-and-reception-in-the-house-of-the-spirits-by-isabel-allende-time-repetition-an-69800030/"
+  },
+  {
+   "titulo": "Bacteria and Photosynthesis in Rural Communities: Observation And Reflection",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-dHZx2Q2eBuhk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/biology-bacteria-photosynthesis-rural-communities-observation-and-reflection-36014128/"
+  },
+  {
+   "titulo": "Island card ladders in hazel basement arcades: How noisy rooms complicates verbal negotiation",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-Tm9rrHC0FUha",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T04:25:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/island-card-ladders-in-hazel-basement-arcades-how-noisy-rooms-complicates-verbal-negotiation/"
+  },
+  {
+   "titulo": "Windmill railway sidings in juniper scout huts: When timed turns exposes spatial reasoning",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-uxOsp1X0xpTo",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T04:13:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/windmill-railway-sidings-in-juniper-scout-huts-when-timed-turns-exposes-spatial-reasoning/"
+  },
+  {
+   "titulo": "Crystal compass roses in harbourside senior centres: How digital timers sharpens lively debate",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-DMnojz7Lmklk",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T02:14:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/crystal-compass-roses-in-harbourside-senior-centres-how-digital-timers-sharpens-lively-debate/"
+  },
+  {
+   "titulo": "Epictetus on Pluralism and Toleration Within Voluntary Associations: Mechanisms, Meanings and Outcomes",
+   "disciplina": "Philosophy",
+   "codigo": "Dragonfly-UMCD6g71CUyH",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-23T15:39:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/epictetus-pluralism-and-toleration-within-voluntary-associations/"
+  },
+  {
+   "titulo": "Deduplication and Boilerplate Removal in the Portuguese OSCAR Web Corpus",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-S8NtsceyOBCx",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:03:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/oscar-portuguese-web-corpus-deduplication-boilerplate/"
+  },
+  {
+   "titulo": "Vineyard riddle contests in hazel pub backrooms: When uneven experience sharpens calm recovery",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-40VoM9ytd02J",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T07:44:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/vineyard-riddle-contests-in-hazel-pub-backrooms-when-uneven-experience-sharpens-calm-recovery/"
+  },
+  {
+   "titulo": "Organ Donation Conversations in Portuguese: A Guide for Families at the Hospital Bedside",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-NqkgSNnvKXQj",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:08:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/organ-donation-family-conversation-guide-portuguese/"
+  },
+  {
+   "titulo": "Velvet map folding in market pub backrooms: When public scores softens team loyalty",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-3EeU0Q61FJJ3",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T22:50:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/velvet-map-folding-in-market-pub-backrooms-when-public-scores-softens-team-loyalty/"
+  },
+  {
+   "titulo": "Order Against Chaos: A Binary Frame in Brazilian Political Discourse",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-kbmmoZrxZAhe",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:08:32Z",
+   "url": "https://andradepsa.github.io/fly/articles/ordem-caos-framing-brazilian-political-discourse/"
+  },
+  {
+   "titulo": "Retry storms and jittered backoff design for Sidecar Proxy Architectures in Short term rental pricing",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-HxdeHOKWh4MJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-19T06:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/retry-storms-and-jittered-backoff-design-for-sidecar-proxy-architectures-in-short-term/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 19,
+  "tema similar/repetido": 117,
+  "generation/LaTeX compilation failed (RuntimeError)": 11,
+  "generation/LaTeX compilation failed (UnicodeDecodeError)": 5,
+  "published_at '2027-02-09T07": 2,
+  "content quality 96/100 barred (minimum 85 and every criterio": 4,
+  "published_at '2027-02-09T11": 3,
+  "page/JSON missing reference [3]": 1,
+  "page/JSON missing reference [9]": 1,
+  "page/JSON missing reference [1]": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
