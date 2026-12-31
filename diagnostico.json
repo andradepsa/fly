@@ -1,1 +1,370 @@
-{"generated_at":"2026-12-31T00:11:59Z","totals":{"chegou":27086,"fila":105,"publicado":26981,"aprovado_ultima":1,"reprovado_ultima":62},"disciplines":{"Mathematics":{"chegou":1399,"fila":3,"publicado":1396,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Portuguese":{"chegou":2140,"fila":12,"publicado":2128,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"English":{"chegou":1830,"fila":6,"publicado":1824,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Chemistry":{"chegou":1508,"fila":5,"publicado":1503,"aprovado_ultima":0,"reprovado_ultima":5,"erro":""},"Physics":{"chegou":1857,"fila":10,"publicado":1847,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"History":{"chegou":2294,"fila":6,"publicado":2288,"aprovado_ultima":0,"reprovado_ultima":4,"erro":""},"Geography":{"chegou":1396,"fila":10,"publicado":1386,"aprovado_ultima":0,"reprovado_ultima":2,"erro":""},"Biology":{"chegou":3784,"fila":6,"publicado":3778,"aprovado_ultima":0,"reprovado_ultima":1,"erro":""},"Philosophy":{"chegou":2578,"fila":8,"publicado":2570,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Sociology":{"chegou":1472,"fila":7,"publicado":1465,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Literature":{"chegou":1745,"fila":10,"publicado":1735,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"General Knowledge":{"chegou":1486,"fila":10,"publicado":1476,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Computer Science":{"chegou":1701,"fila":4,"publicado":1697,"aprovado_ultima":0,"reprovado_ultima":3,"erro":""},"Game":{"chegou":1896,"fila":8,"publicado":1888,"aprovado_ultima":0,"reprovado_ultima":1,"erro":""}},"alerts":["Mathematics: 6 reprovado(s) na ultima rodada","Portuguese: 8 reprovado(s) na ultima rodada","English: 2 reprovado(s) na ultima rodada","Chemistry: 5 reprovado(s) na ultima rodada","Physics: 3 reprovado(s) na ultima rodada","History: 4 reprovado(s) na ultima rodada","Geography: 2 reprovado(s) na ultima rodada","Biology: 1 reprovado(s) na ultima rodada","Philosophy: 6 reprovado(s) na ultima rodada","Sociology: 7 reprovado(s) na ultima rodada","Literature: 7 reprovado(s) na ultima rodada","General Knowledge: 7 reprovado(s) na ultima rodada","Computer Science: 3 reprovado(s) na ultima rodada","Game: 1 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Sign language interpreting choices in film dialogue exchanges: Evidence Variation and Audience Design","disciplina":"English","codigo":"Dragonfly-gtI9nu3kbwGr","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-26T01:03:00Z","url":"https://andradepsa.github.io/fly/articles/sign-language-interpreting-choices-in-film-dialogue-exchanges/"},{"titulo":"Forest harbour dues in lowland church vestries: Why quiet corners obscures generous teaching","disciplina":"Game","codigo":"Dragonfly-HRMPuznzdyTw","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T22:00:00Z","url":"https://andradepsa.github.io/fly/articles/forest-harbour-dues-in-lowland-church-vestries-why-quiet-corners-obscures-generous-teaching/"},{"titulo":"Windmill gear trains in woodland league venues: When visible scarcity obscures verbal negotiation","disciplina":"Game","codigo":"Dragonfly-Tx36BOqvZAxU","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T13:30:00Z","url":"https://andradepsa.github.io/fly/articles/windmill-gear-trains-in-woodland-league-venues-when-visible-scarcity-obscures-verbal-negotiation/"},{"titulo":"The First 48 Hours of Hunger: Nutritional Screening in Portuguese Hospitals","disciplina":"Portuguese","codigo":"Dragonfly-Mkbv5xSoIOz0","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/nutrition-screening-triagem-nutricional-portuguese/"},{"titulo":"Reading Nutrition Labels: Portions, Percentages and Claims","disciplina":"Portuguese","codigo":"Dragonfly-uymc17F88MDq","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T09:44:00Z","url":"https://andradepsa.github.io/fly/articles/nutrition-label-reading-portuguese-assessment/"},{"titulo":"Workflow integration and change management for Vector Database Indexing in Smart city traffic control","disciplina":"Computer Science","codigo":"Dragonfly-h25S6tYGG7qd","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T03:45:00Z","url":"https://andradepsa.github.io/fly/articles/workflow-integration-and-change-management-for-vector-database-indexing-in-smart-city/"},{"titulo":"Vinte e Uma Páginas: Gender Agreement inside Portuguese Numerals","disciplina":"Portuguese","codigo":"Dragonfly-IIsx4RDzXks5","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T17:36:00Z","url":"https://andradepsa.github.io/fly/articles/numeral-gender-agreement-portuguese-vinte-e-uma/"},{"titulo":"Gaussian Free Field Geometry for Tidal energy site selection under Moderate deviation regimes and crossover scales","disciplina":"Mathematics","codigo":"Dragonfly-9fMihTUfxKNw","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T01:15:00Z","url":"https://andradepsa.github.io/fly/articles/gaussian-free-field-geometry-for-tidal-energy-site-selection-under-moderate-deviation/"},{"titulo":"Agriculture and Democracy in Workplace Training: Language And Representation","disciplina":"History","codigo":"Dragonfly-nyC0ABA2KK3Q","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/history-agriculture-democracy-workplace-training-language-and-representation-8200801/"},{"titulo":"Vineyard domino cascades in willow community barns: Why strict refereeing discourages newcomer confidence","disciplina":"Game","codigo":"Dragonfly-beDetWMV1wKX","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T13:47:00Z","url":"https://andradepsa.github.io/fly/articles/vineyard-domino-cascades-in-willow-community-barns-why-strict-refereeing-discourages-newcomer/"},{"titulo":"Shadow gear trains in lakeside church vestries: How traded favours clarifies calm recovery","disciplina":"Game","codigo":"Dragonfly-4IyYF1R2CWj1","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T12:40:00Z","url":"https://andradepsa.github.io/fly/articles/shadow-gear-trains-in-lakeside-church-vestries-how-traded-favours-clarifies-calm-recovery/"},{"titulo":"Equations and Logarithms in Online Courses: Curriculum And Progression","disciplina":"Mathematics","codigo":"Dragonfly-DeonBv7XAiyK","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/mathematics-equations-logarithms-online-courses-curriculum-and-progression-356416/"}],"ok":false}
+{
+ "generated_at": "2026-12-31T00:11:30Z",
+ "totals": {
+  "chegou": 27081,
+  "fila": 100,
+  "publicado": 26981,
+  "aprovado_ultima": 2,
+  "reprovado_ultima": 64
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1399,
+   "fila": 3,
+   "publicado": 1396,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 3
+   }
+  },
+  "Portuguese": {
+   "chegou": 2140,
+   "fila": 12,
+   "publicado": 2128,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 9
+   }
+  },
+  "English": {
+   "chegou": 1831,
+   "fila": 7,
+   "publicado": 1824,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 11
+   }
+  },
+  "Chemistry": {
+   "chegou": 1508,
+   "fila": 5,
+   "publicado": 1503,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T07": 5,
+    "content quality 96/100 barred (minimum 85 and every criterio": 4,
+    "tema similar/repetido": 11,
+    "referencias fora do tema": 1
+   }
+  },
+  "Physics": {
+   "chegou": 1857,
+   "fila": 10,
+   "publicado": 1847,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T10": 3,
+    "content quality 96/100 barred (minimum 85 and every criterio": 3,
+    "tema similar/repetido": 6
+   }
+  },
+  "History": {
+   "chegou": 2294,
+   "fila": 6,
+   "publicado": 2288,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 4,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2026-12-31T22": 3,
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 2
+   }
+  },
+  "Geography": {
+   "chegou": 1396,
+   "fila": 10,
+   "publicado": 1386,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 2,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3
+   }
+  },
+  "Biology": {
+   "chegou": 3778,
+   "fila": 0,
+   "publicado": 3778,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2578,
+   "fila": 8,
+   "publicado": 2570,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 7
+   }
+  },
+  "Sociology": {
+   "chegou": 1472,
+   "fila": 7,
+   "publicado": 1465,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 9
+   }
+  },
+  "Literature": {
+   "chegou": 1745,
+   "fila": 10,
+   "publicado": 1735,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 8,
+    "page/JSON missing reference [12]": 1,
+    "PDF must be 10-15 pages": 1,
+    "content quality 95/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1486,
+   "fila": 10,
+   "publicado": 1476,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 5
+   }
+  },
+  "Computer Science": {
+   "chegou": 1701,
+   "fila": 4,
+   "publicado": 1697,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 3,
+    "referencias fora do tema": 2
+   }
+  },
+  "Game": {
+   "chegou": 1896,
+   "fila": 8,
+   "publicado": 1888,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 1,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 1
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 6 reprovado(s) na ultima rodada",
+  "Portuguese: 8 reprovado(s) na ultima rodada",
+  "English: 2 reprovado(s) na ultima rodada",
+  "Chemistry: 5 reprovado(s) na ultima rodada",
+  "Physics: 3 reprovado(s) na ultima rodada",
+  "History: 4 reprovado(s) na ultima rodada",
+  "Geography: 2 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 6 reprovado(s) na ultima rodada",
+  "Sociology: 7 reprovado(s) na ultima rodada",
+  "Literature: 7 reprovado(s) na ultima rodada",
+  "General Knowledge: 7 reprovado(s) na ultima rodada",
+  "Computer Science: 3 reprovado(s) na ultima rodada",
+  "Game: 1 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Sign language interpreting choices in film dialogue exchanges: Evidence Variation and Audience Design",
+   "disciplina": "English",
+   "codigo": "Dragonfly-gtI9nu3kbwGr",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T01:03:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/sign-language-interpreting-choices-in-film-dialogue-exchanges/"
+  },
+  {
+   "titulo": "Forest harbour dues in lowland church vestries: Why quiet corners obscures generous teaching",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-HRMPuznzdyTw",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T22:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/forest-harbour-dues-in-lowland-church-vestries-why-quiet-corners-obscures-generous-teaching/"
+  },
+  {
+   "titulo": "Windmill gear trains in woodland league venues: When visible scarcity obscures verbal negotiation",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-Tx36BOqvZAxU",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T13:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/windmill-gear-trains-in-woodland-league-venues-when-visible-scarcity-obscures-verbal-negotiation/"
+  },
+  {
+   "titulo": "The First 48 Hours of Hunger: Nutritional Screening in Portuguese Hospitals",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-Mkbv5xSoIOz0",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/nutrition-screening-triagem-nutricional-portuguese/"
+  },
+  {
+   "titulo": "Reading Nutrition Labels: Portions, Percentages and Claims",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-uymc17F88MDq",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T09:44:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/nutrition-label-reading-portuguese-assessment/"
+  },
+  {
+   "titulo": "Workflow integration and change management for Vector Database Indexing in Smart city traffic control",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-h25S6tYGG7qd",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T03:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/workflow-integration-and-change-management-for-vector-database-indexing-in-smart-city/"
+  },
+  {
+   "titulo": "Vinte e Uma Páginas: Gender Agreement inside Portuguese Numerals",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-IIsx4RDzXks5",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:36:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/numeral-gender-agreement-portuguese-vinte-e-uma/"
+  },
+  {
+   "titulo": "Gaussian Free Field Geometry for Tidal energy site selection under Moderate deviation regimes and crossover scales",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-9fMihTUfxKNw",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T01:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/gaussian-free-field-geometry-for-tidal-energy-site-selection-under-moderate-deviation/"
+  },
+  {
+   "titulo": "Agriculture and Democracy in Workplace Training: Language And Representation",
+   "disciplina": "History",
+   "codigo": "Dragonfly-nyC0ABA2KK3Q",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/history-agriculture-democracy-workplace-training-language-and-representation-8200801/"
+  },
+  {
+   "titulo": "Vineyard domino cascades in willow community barns: Why strict refereeing discourages newcomer confidence",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-beDetWMV1wKX",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T13:47:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/vineyard-domino-cascades-in-willow-community-barns-why-strict-refereeing-discourages-newcomer/"
+  },
+  {
+   "titulo": "Shadow gear trains in lakeside church vestries: How traded favours clarifies calm recovery",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-4IyYF1R2CWj1",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T12:40:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/shadow-gear-trains-in-lakeside-church-vestries-how-traded-favours-clarifies-calm-recovery/"
+  },
+  {
+   "titulo": "Equations and Logarithms in Online Courses: Curriculum And Progression",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-DeonBv7XAiyK",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/mathematics-equations-logarithms-online-courses-curriculum-and-progression-356416/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 26,
+  "tema similar/repetido": 78,
+  "published_at '2027-02-09T07": 5,
+  "content quality 96/100 barred (minimum 85 and every criterio": 7,
+  "published_at '2027-02-09T10": 3,
+  "published_at '2026-12-31T22": 3,
+  "page/JSON missing reference [12]": 1,
+  "PDF must be 10-15 pages": 1,
+  "content quality 95/100 barred (minimum 85 and every criterio": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
