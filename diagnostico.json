@@ -1,1 +1,367 @@
-{"generated_at":"2027-01-01T20:17:32Z","totals":{"chegou":27944,"fila":154,"publicado":27790,"aprovado_ultima":4,"reprovado_ultima":120},"disciplines":{"Mathematics":{"chegou":1451,"fila":12,"publicado":1439,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Portuguese":{"chegou":2338,"fila":10,"publicado":2328,"aprovado_ultima":1,"reprovado_ultima":9,"erro":""},"English":{"chegou":1871,"fila":18,"publicado":1853,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Chemistry":{"chegou":1518,"fila":12,"publicado":1506,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Physics":{"chegou":1865,"fila":15,"publicado":1850,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"History":{"chegou":2311,"fila":10,"publicado":2301,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Geography":{"chegou":1401,"fila":7,"publicado":1394,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Biology":{"chegou":3814,"fila":18,"publicado":3796,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"Philosophy":{"chegou":2586,"fila":8,"publicado":2578,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"Sociology":{"chegou":1489,"fila":6,"publicado":1483,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Literature":{"chegou":1904,"fila":13,"publicado":1891,"aprovado_ultima":1,"reprovado_ultima":8,"erro":""},"General Knowledge":{"chegou":1490,"fila":9,"publicado":1481,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"Computer Science":{"chegou":1844,"fila":9,"publicado":1835,"aprovado_ultima":1,"reprovado_ultima":6,"erro":""},"Game":{"chegou":2062,"fila":7,"publicado":2055,"aprovado_ultima":1,"reprovado_ultima":8,"erro":""}},"alerts":["Mathematics: 9 reprovado(s) na ultima rodada","Portuguese: 9 reprovado(s) na ultima rodada","English: 8 reprovado(s) na ultima rodada","Chemistry: 8 reprovado(s) na ultima rodada","Physics: 10 reprovado(s) na ultima rodada","History: 7 reprovado(s) na ultima rodada","Geography: 9 reprovado(s) na ultima rodada","Biology: 10 reprovado(s) na ultima rodada","Philosophy: 10 reprovado(s) na ultima rodada","Sociology: 8 reprovado(s) na ultima rodada","Literature: 8 reprovado(s) na ultima rodada","General Knowledge: 10 reprovado(s) na ultima rodada","Computer Science: 6 reprovado(s) na ultima rodada","Game: 8 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Harbour bridge building in quarry rooftop terraces: Why secret goals exposes lively debate","disciplina":"Game","codigo":"Dragonfly-gg1RH8b0sXBZ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T11:55:00Z","url":"https://andradepsa.github.io/fly/articles/harbour-bridge-building-in-quarry-rooftop-terraces-why-secret-goals-exposes-lively-debate/"},{"titulo":"Sonia Coutinho and O Jogo de Ifa: The Oracle in Salvador","disciplina":"Literature","codigo":"Dragonfly-GKJciHHmGpqn","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:10:00Z","url":"https://andradepsa.github.io/fly/articles/sonia-coutinho-jogo-de-ifa-salvador-oracle/"},{"titulo":"Talking Around the Picture Book: Dialogic Prompts and Vocabulary Growth","disciplina":"Portuguese","codigo":"Dragonfly-ppYhiafPdkTY","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:24:00Z","url":"https://andradepsa.github.io/fly/articles/shared-book-reading-dialogic-prompts-vocabulary/"},{"titulo":"Shift Schedules in Portuguese: Rotas, Rest Days and Fair Notice of Change","disciplina":"Portuguese","codigo":"Dragonfly-IwRQLVnZj6Vl","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:20:00Z","url":"https://andradepsa.github.io/fly/articles/shift-schedule-escala-trabalho-portuguese/"},{"titulo":"Wooden mirror arrays in canal museum atriums: How printed maps sharpens newcomer confidence","disciplina":"Game","codigo":"Dragonfly-rxK8sf7KPVzB","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T05:41:00Z","url":"https://andradepsa.github.io/fly/articles/wooden-mirror-arrays-in-canal-museum-atriums-how-printed-maps-sharpens-newcomer-confidence/"},{"titulo":"Student Permanence Scholarship Notices in Portuguese: Eligibility, Documents and Deadlines That Decide","disciplina":"Portuguese","codigo":"Dragonfly-BEYCJ1gipuvx","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:46:00Z","url":"https://andradepsa.github.io/fly/articles/scholarship-permanencia-notice-portuguese/"},{"titulo":"So-Called Progress: Scare Quotes and Irony in Brazilian Headlines","disciplina":"Portuguese","codigo":"Dragonfly-ysjFZBJ2VycZ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T10:59:41Z","url":"https://andradepsa.github.io/fly/articles/scare-quotes-headline-irony-brazilian-news/"},{"titulo":"Sunlit lock mechanisms in willow board cafes: How shared control reshapes personal style","disciplina":"Game","codigo":"Dragonfly-9Dtubqm8CGcz","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T08:08:00Z","url":"https://andradepsa.github.io/fly/articles/sunlit-lock-mechanisms-in-willow-board-cafes-how-shared-control-reshapes-personal-style/"},{"titulo":"Sharon Olds and the Body Ode: Praise for What Politeness Excludes","disciplina":"Literature","codigo":"Dragonfly-y7SRarFRxW0T","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:14:00Z","url":"https://andradepsa.github.io/fly/articles/sharon-olds-body-ode-praise/"},{"titulo":"Shared Universes and Story Bibles: Authorship under Conditions of Coordination","disciplina":"Literature","codigo":"Dragonfly-vVbThIW5Z7Iw","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:28:00Z","url":"https://andradepsa.github.io/fly/articles/shared-universe-authorship-bible-continuity/"},{"titulo":"Savings Goal Reminders in Portuguese: Named Goals, Small Deposits and Motivation Without Shame","disciplina":"Portuguese","codigo":"Dragonfly-jazw98TD0xAJ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:12:00Z","url":"https://andradepsa.github.io/fly/articles/savings-goal-poupanca-reminder-portuguese/"},{"titulo":"Puzzle and Strategy in Public Lectures: Future Directions","disciplina":"Game","codigo":"Dragonfly-LVfsUgpNGD6J","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-25T03:00:00Z","url":"https://andradepsa.github.io/fly/articles/game-puzzle-strategy-public-lectures-future-directions-60973115/"}],"ok":false}
+{
+ "generated_at": "2027-01-01T20:14:19Z",
+ "totals": {
+  "chegou": 27918,
+  "fila": 132,
+  "publicado": 27786,
+  "aprovado_ultima": 4,
+  "reprovado_ultima": 110
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1446,
+   "fila": 7,
+   "publicado": 1439,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 2
+   }
+  },
+  "Portuguese": {
+   "chegou": 2329,
+   "fila": 3,
+   "publicado": 2326,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7,
+    "tema similar/repetido": 10
+   }
+  },
+  "English": {
+   "chegou": 1865,
+   "fila": 12,
+   "publicado": 1853,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 26
+   }
+  },
+  "Chemistry": {
+   "chegou": 1514,
+   "fila": 8,
+   "publicado": 1506,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T14": 3,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 12,
+    "referencias fora do tema": 2
+   }
+  },
+  "Physics": {
+   "chegou": 1861,
+   "fila": 11,
+   "publicado": 1850,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T20": 4,
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 30,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1
+   }
+  },
+  "History": {
+   "chegou": 2312,
+   "fila": 11,
+   "publicado": 2301,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 12,
+    "referencias fora do tema": 1
+   }
+  },
+  "Geography": {
+   "chegou": 1406,
+   "fila": 12,
+   "publicado": 1394,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 10,
+    "referencias fora do tema": 2,
+    "author name must not appear in the paper text (journal name ": 1
+   }
+  },
+  "Biology": {
+   "chegou": 3796,
+   "fila": 0,
+   "publicado": 3796,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2591,
+   "fila": 13,
+   "publicado": 2578,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7,
+    "tema similar/repetido": 10
+   }
+  },
+  "Sociology": {
+   "chegou": 1494,
+   "fila": 11,
+   "publicado": 1483,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 8
+   }
+  },
+  "Literature": {
+   "chegou": 1899,
+   "fila": 9,
+   "publicado": 1890,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 15,
+    "referencias fora do tema": 2
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1494,
+   "fila": 13,
+   "publicado": 1481,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 10,
+    "tema similar/repetido": 5
+   }
+  },
+  "Computer Science": {
+   "chegou": 1845,
+   "fila": 10,
+   "publicado": 1835,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 11
+   }
+  },
+  "Game": {
+   "chegou": 2066,
+   "fila": 12,
+   "publicado": 2054,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 9
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 9 reprovado(s) na ultima rodada",
+  "Portuguese: 9 reprovado(s) na ultima rodada",
+  "English: 8 reprovado(s) na ultima rodada",
+  "Chemistry: 8 reprovado(s) na ultima rodada",
+  "Physics: 10 reprovado(s) na ultima rodada",
+  "History: 7 reprovado(s) na ultima rodada",
+  "Geography: 8 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 7 reprovado(s) na ultima rodada",
+  "Sociology: 8 reprovado(s) na ultima rodada",
+  "Literature: 8 reprovado(s) na ultima rodada",
+  "General Knowledge: 10 reprovado(s) na ultima rodada",
+  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Game: 7 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Wooden mirror arrays in canal museum atriums: How printed maps sharpens newcomer confidence",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-rxK8sf7KPVzB",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T05:41:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/wooden-mirror-arrays-in-canal-museum-atriums-how-printed-maps-sharpens-newcomer-confidence/"
+  },
+  {
+   "titulo": "Student Permanence Scholarship Notices in Portuguese: Eligibility, Documents and Deadlines That Decide",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-BEYCJ1gipuvx",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:46:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/scholarship-permanencia-notice-portuguese/"
+  },
+  {
+   "titulo": "So-Called Progress: Scare Quotes and Irony in Brazilian Headlines",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-ysjFZBJ2VycZ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T10:59:41Z",
+   "url": "https://andradepsa.github.io/fly/articles/scare-quotes-headline-irony-brazilian-news/"
+  },
+  {
+   "titulo": "Sunlit lock mechanisms in willow board cafes: How shared control reshapes personal style",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-9Dtubqm8CGcz",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T08:08:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/sunlit-lock-mechanisms-in-willow-board-cafes-how-shared-control-reshapes-personal-style/"
+  },
+  {
+   "titulo": "Sharon Olds and the Body Ode: Praise for What Politeness Excludes",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-y7SRarFRxW0T",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:14:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/sharon-olds-body-ode-praise/"
+  },
+  {
+   "titulo": "Shared Universes and Story Bibles: Authorship under Conditions of Coordination",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-vVbThIW5Z7Iw",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:28:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/shared-universe-authorship-bible-continuity/"
+  },
+  {
+   "titulo": "Savings Goal Reminders in Portuguese: Named Goals, Small Deposits and Motivation Without Shame",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-jazw98TD0xAJ",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:12:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/savings-goal-poupanca-reminder-portuguese/"
+  },
+  {
+   "titulo": "Puzzle and Strategy in Public Lectures: Future Directions",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-LVfsUgpNGD6J",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-25T03:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/game-puzzle-strategy-public-lectures-future-directions-60973115/"
+  },
+  {
+   "titulo": "Harbour prism puzzles in lakeside scout huts: When borrowed components discourages shared credit",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-p8csJ1y4LyVP",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T10:51:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/harbour-prism-puzzles-in-lakeside-scout-huts-when-borrowed-components-discourages-shared-credit/"
+  },
+  {
+   "titulo": "Combinatorial certificates and counting arguments for Shimura Variety Arithmetic in Airport runway capacity planning",
+   "disciplina": "Mathematics",
+   "codigo": "Dragonfly-K93i3NRPYa0S",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-20T05:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/combinatorial-certificates-and-counting-arguments-for-shimura-variety-arithmetic-in/"
+  },
+  {
+   "titulo": "Wooden riddle contests in gardenside town halls: When public scores discourages emotional resilience",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-0dYtDlskhymH",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T22:56:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/wooden-riddle-contests-in-gardenside-town-halls-when-public-scores-discourages-emotional/"
+  },
+  {
+   "titulo": "Dividing the Senses of Saudade: A Portuguese Dictionary Entry Beyond the Untranslatable",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-sjobtPZWwtQu",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T17:44:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/saudade-dictionary-entry-sense-division-portuguese-lexicography/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 56,
+  "tema similar/repetido": 160,
+  "published_at '2027-02-09T14": 3,
+  "content quality 96/100 barred (minimum 85 and every criterio": 2,
+  "published_at '2027-02-09T20": 4,
+  "author name must not appear in the paper text (journal name ": 1
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
