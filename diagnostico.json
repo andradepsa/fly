@@ -1,104 +1,105 @@
 {
- "generated_at": "2027-01-01T05:08:01Z",
+ "generated_at": "2027-01-01T05:32:19Z",
  "totals": {
-  "chegou": 27703,
-  "fila": 180,
-  "publicado": 27523,
-  "aprovado_ultima": 11,
-  "reprovado_ultima": 177
+  "chegou": 27792,
+  "fila": 245,
+  "publicado": 27547,
+  "aprovado_ultima": 3,
+  "reprovado_ultima": 143
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1434,
+   "chegou": 1439,
+   "fila": 13,
+   "publicado": 1426,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 6,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 8,
+    "referencias fora do tema": 5
+   }
+  },
+  "Portuguese": {
+   "chegou": 2265,
    "fila": 9,
-   "publicado": 1425,
+   "publicado": 2256,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 18
+   }
+  },
+  "English": {
+   "chegou": 1858,
+   "fila": 12,
+   "publicado": 1846,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 8,
-    "tema similar/repetido": 8
-   }
-  },
-  "Portuguese": {
-   "chegou": 2271,
-   "fila": 15,
-   "publicado": 2256,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 8,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 8,
-    "tema similar/repetido": 10
-   }
-  },
-  "English": {
-   "chegou": 1853,
-   "fila": 8,
-   "publicado": 1845,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 20
+    "tema similar/repetido": 17,
+    "content quality 100/100 barred (minimum 85 and every criteri": 1
    }
   },
   "Chemistry": {
-   "chegou": 1512,
-   "fila": 8,
+   "chegou": 1515,
+   "fila": 11,
    "publicado": 1504,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 10,
-    "published_at '2027-02-09T12": 3,
-    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "published_at '2027-02-09T12": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 12,
     "referencias fora do tema": 1
    }
   },
   "Physics": {
-   "chegou": 1858,
-   "fila": 9,
+   "chegou": 1862,
+   "fila": 13,
    "publicado": 1849,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 11,
+   "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-02-09T17": 5,
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 29,
-    "content quality 96/100 barred (minimum 85 and every criterio": 3
+    "published_at '2027-02-09T17": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1,
+    "tema similar/repetido": 14,
+    "referencias fora do tema": 1
    }
   },
   "History": {
-   "chegou": 2306,
-   "fila": 6,
+   "chegou": 2312,
+   "fila": 12,
    "publicado": 2300,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 10,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-01-01T08": 2,
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 8
+    "tema similar/repetido": 16,
+    "published_at '2027-01-01T08": 4,
+    "referencias fora do tema": 4
    }
   },
   "Geography": {
-   "chegou": 1401,
-   "fila": 9,
+   "chegou": 1500,
+   "fila": 108,
    "publicado": 1392,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 47,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 10
+    "referencias fora do tema": 42,
+    "tema similar/repetido": 28
    }
   },
   "Biology": {
-   "chegou": 3794,
-   "fila": 1,
+   "chegou": 3795,
+   "fila": 2,
    "publicado": 3793,
    "aprovado_ultima": 1,
    "reprovado_ultima": 3,
@@ -108,101 +109,111 @@
    }
   },
   "Philosophy": {
-   "chegou": 2584,
-   "fila": 7,
+   "chegou": 2587,
+   "fila": 10,
    "publicado": 2577,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 10
+   }
+  },
+  "Sociology": {
+   "chegou": 1484,
+   "fila": 12,
+   "publicado": 1472,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 7,
-    "tema similar/repetido": 13
-   }
-  },
-  "Sociology": {
-   "chegou": 1479,
-   "fila": 7,
-   "publicado": 1472,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 10,
-   "erro": "",
-   "motivos_reprovacao": {
-    "Theoretical Background must cite at least 2 distinct recogni": 1,
-    "referencias fora do tema": 10,
-    "tema similar/repetido": 11
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 6
    }
   },
   "Literature": {
-   "chegou": 1855,
-   "fila": 9,
-   "publicado": 1846,
+   "chegou": 1861,
+   "fila": 14,
+   "publicado": 1847,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 10,
+   "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 14,
-    "referencias fora do tema": 2,
-    "PDF missing title": 1
+    "tema similar/repetido": 15,
+    "PDF missing title": 1,
+    "referencias fora do tema": 1
    }
   },
   "General Knowledge": {
-   "chegou": 1487,
-   "fila": 9,
+   "chegou": 1490,
+   "fila": 12,
    "publicado": 1478,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 11,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 11,
-    "tema similar/repetido": 9
-   }
-  },
-  "Computer Science": {
-   "chegou": 1850,
-   "fila": 74,
-   "publicado": 1776,
-   "aprovado_ultima": 9,
-   "reprovado_ultima": 66,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 49,
-    "tema similar/repetido": 30,
-    "content quality 98/100 barred (minimum 85 and every criterio": 5
-   }
-  },
-  "Game": {
-   "chegou": 2019,
-   "fila": 9,
-   "publicado": 2010,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 15
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 7
+   }
+  },
+  "Computer Science": {
+   "chegou": 1803,
+   "fila": 8,
+   "publicado": 1795,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 6
+   }
+  },
+  "Game": {
+   "chegou": 2021,
+   "fila": 9,
+   "publicado": 2012,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 13
    }
   }
  },
  "alerts": [
-  "Mathematics: 9 reprovado(s) na ultima rodada",
+  "Mathematics: 6 reprovado(s) na ultima rodada",
   "Portuguese: 8 reprovado(s) na ultima rodada",
-  "English: 8 reprovado(s) na ultima rodada",
+  "English: 9 reprovado(s) na ultima rodada",
   "Chemistry: 8 reprovado(s) na ultima rodada",
-  "Physics: 11 reprovado(s) na ultima rodada",
-  "History: 8 reprovado(s) na ultima rodada",
-  "Geography: 8 reprovado(s) na ultima rodada",
+  "Physics: 8 reprovado(s) na ultima rodada",
+  "History: 10 reprovado(s) na ultima rodada",
+  "Geography: 47 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 8 reprovado(s) na ultima rodada",
-  "Sociology: 10 reprovado(s) na ultima rodada",
-  "Literature: 10 reprovado(s) na ultima rodada",
-  "General Knowledge: 11 reprovado(s) na ultima rodada",
-  "Computer Science: 66 reprovado(s) na ultima rodada",
-  "Game: 9 reprovado(s) na ultima rodada"
+  "Philosophy: 10 reprovado(s) na ultima rodada",
+  "Sociology: 8 reprovado(s) na ultima rodada",
+  "Literature: 7 reprovado(s) na ultima rodada",
+  "General Knowledge: 9 reprovado(s) na ultima rodada",
+  "Computer Science: 3 reprovado(s) na ultima rodada",
+  "Game: 7 reprovado(s) na ultima rodada"
  ],
  "latest": [
   {
-   "titulo": "Contrastive Language Image Pretraining Alignment for Quokka Island Scrub Call Spectrogram Labelling",
+   "titulo": "Webinar chat facilitation in nature reserve visitor signage: Evidence Variation and Audience Design",
+   "disciplina": "English",
+   "codigo": "Dragonfly-PgUalYHlQWRh",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T13:10:30Z",
+   "url": "https://andradepsa.github.io/fly/articles/webinar-chat-facilitation-in-nature-reserve-visitor-signage/"
+  },
+  {
+   "titulo": "5G Network Slice Resource Allocation for Peat Bog Boardwalk Telemetry Relay Placement",
    "disciplina": "Computer Science",
-   "codigo": "Dragonfly-5daxtDc8GAHi",
+   "codigo": "Dragonfly-aYxgPcXYyguu",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -210,12 +221,12 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-24T22:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/contrastive-language-image-pretraining-alignment-for-quokka-island-scrub-call-spectrogram-labelling/"
+   "url": "https://andradepsa.github.io/fly/articles/5g-network-slice-resource-allocation-for-peat-bog-boardwalk-telemetry-relay-placement/"
   },
   {
-   "titulo": "Fitts Law Target Acquisition Modelling for Botanic Glasshouse Path Exhibit Label Legibility",
+   "titulo": "API Versioning Deprecation Policy Design for Tailoring Fitting Studio Supplier Invoice Matching",
    "disciplina": "Computer Science",
-   "codigo": "Dragonfly-NRzxPeAGsJwS",
+   "codigo": "Dragonfly-QVeUWr7Ap22i",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -223,12 +234,12 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-24T22:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/fitts-law-target-acquisition-modelling-for-botanic-glasshouse-path-exhibit-label-legibility/"
+   "url": "https://andradepsa.github.io/fly/articles/api-versioning-deprecation-policy-design-for-tailoring-fitting-studio-supplier-invoice-matching/"
   },
   {
-   "titulo": "Hick Law Choice Reaction Time for Aquarium Tunnel Gallery Wayfinding Kiosk Usability",
+   "titulo": "Cgroup CPU Bandwidth Throttling Behaviour for Geothermal Wellhead Platform Actuator Command Interlocking",
    "disciplina": "Computer Science",
-   "codigo": "Dragonfly-33enmDhfEJzY",
+   "codigo": "Dragonfly-1iAUNbPgoXbY",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -236,12 +247,12 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-24T22:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/hick-law-choice-reaction-time-for-aquarium-tunnel-gallery-wayfinding-kiosk-usability/"
+   "url": "https://andradepsa.github.io/fly/articles/cgroup-cpu-bandwidth-throttling-behaviour-for-geothermal-wellhead-platform-actuator-command-interloc/"
   },
   {
-   "titulo": "MVCC Snapshot Isolation Visibility Rules for Obsidian Blade Collection Provenance Chain Recording",
+   "titulo": "Chaos Engineering Fault Injection Experiments for Optician Lens Workshop Supplier Invoice Matching",
    "disciplina": "Computer Science",
-   "codigo": "Dragonfly-OInOpOyB0Wsl",
+   "codigo": "Dragonfly-rS1IZBvqHOhk",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -249,12 +260,12 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-24T22:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/mvcc-snapshot-isolation-visibility-rules-for-obsidian-blade-collection-provenance-chain-recording/"
+   "url": "https://andradepsa.github.io/fly/articles/chaos-engineering-fault-injection-experiments-for-optician-lens-workshop-supplier-invoice-matching/"
   },
   {
-   "titulo": "Namespace Isolation Container Runtime Boundaries for Paper Machine Headbox Fault Alarm Escalation",
+   "titulo": "Dark Pattern Deceptive Design Detection for Pottery Village Kiln Ticket Scanner Accessibility",
    "disciplina": "Computer Science",
-   "codigo": "Dragonfly-3QRttmiNvzp5",
+   "codigo": "Dragonfly-FrcLe3xH9zNE",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -262,12 +273,12 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-24T22:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/namespace-isolation-container-runtime-boundaries-for-paper-machine-headbox-fault-alarm-escalation/"
+   "url": "https://andradepsa.github.io/fly/articles/dark-pattern-deceptive-design-detection-for-pottery-village-kiln-ticket-scanner-accessibility/"
   },
   {
-   "titulo": "Sharded Database Cross Shard Joins for Manuscript Folio Cabinet Provenance Chain Recording",
+   "titulo": "Data Warehouse Star Schema Modelling for Pollen Core Sample Provenance Chain Recording",
    "disciplina": "Computer Science",
-   "codigo": "Dragonfly-iWf8cq7bfKhP",
+   "codigo": "Dragonfly-4y1589mbVamv",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -275,12 +286,12 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-24T22:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/sharded-database-cross-shard-joins-for-manuscript-folio-cabinet-provenance-chain-recording/"
+   "url": "https://andradepsa.github.io/fly/articles/data-warehouse-star-schema-modelling-for-pollen-core-sample-provenance-chain-recording/"
   },
   {
-   "titulo": "Site Reliability Error Budget Policies for Florist Delivery Van Supplier Invoice Matching",
+   "titulo": "Gesture Recognition Capacitive Touch Surfaces for Chocolate Museum Tasting Exhibit Label Legibility",
    "disciplina": "Computer Science",
-   "codigo": "Dragonfly-XME8cdKN4PqF",
+   "codigo": "Dragonfly-Nt3eE0zKpFOm",
    "etapas": [
     "chegou na fila",
     "aprovado",
@@ -288,86 +299,72 @@
     "codigo registrado"
    ],
    "publicado_em": "2026-12-24T22:30:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/site-reliability-error-budget-policies-for-florist-delivery-van-supplier-invoice-matching/"
+   "url": "https://andradepsa.github.io/fly/articles/gesture-recognition-capacitive-touch-surfaces-for-chocolate-museum-tasting-exhibit-label-legibility/"
   },
   {
-   "titulo": "Valley fountain jets in orchard village institutes: How public scores rewards pattern recognition",
-   "disciplina": "Game",
-   "codigo": "Dragonfly-bg2NHvl5mJ63",
+   "titulo": "Query Optimiser Cardinality Estimation Errors for Coin Hoard Inventory Condition Report Indexing",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-UsutkaPTyZSe",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-24T15:48:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/valley-fountain-jets-in-orchard-village-institutes-how-public-scores-rewards-pattern-recognition/"
+   "publicado_em": "2026-12-24T22:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/query-optimiser-cardinality-estimation-errors-for-coin-hoard-inventory-condition-report-indexing/"
   },
   {
-   "titulo": "Advancing Prime Number Distribution in Dam spillway safety review via Algorithmic implementations and benchmarking protocols",
-   "disciplina": "Mathematics",
-   "codigo": "Dragonfly-DiMAqafNgFh4",
+   "titulo": "Screen Reader Landmark Navigation Efficiency for Puppet Theatre Foyer Wayfinding Kiosk Usability",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-SV2d9t7UZ6J0",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-23T10:15:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/advancing-prime-number-distribution-in-dam-spillway-safety-review-via-algorithmic/"
+   "publicado_em": "2026-12-24T22:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/screen-reader-landmark-navigation-efficiency-for-puppet-theatre-foyer-wayfinding-kiosk-usability/"
   },
   {
-   "titulo": "Levo na Marmita, Vó: Taking Food Home as a Loving Way to Decline",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-v269cbQeyTnS",
+   "titulo": "TCP BBR Congestion Control Behaviour for Salt Pan Mirage Alert Broadcast Reach",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-cqHRm1nNKUFv",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T17:24:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/recusar-segunda-porcao-grandmother-lunch-portuguese/"
+   "publicado_em": "2026-12-24T22:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/tcp-bbr-congestion-control-behaviour-for-salt-pan-mirage-alert-broadcast-reach/"
   },
   {
-   "titulo": "Recuperação That Recovers: Support Classes After Language Failure",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-Cgfe5ffi6tnn",
+   "titulo": "Cyrano de Bergerac by Edmond Rostand: The Nose, the Verse and the Borrowed Voice",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-0xFjt36W55tq",
    "etapas": [
     "chegou na fila",
     "aprovado",
     "publicado",
     "codigo registrado"
    ],
-   "publicado_em": "2026-12-21T17:47:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/recovery-classes-language-support/"
-  },
-  {
-   "titulo": "Federal Law on Trial: The Recurso Especial Before the Superior Court",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-PUZP7efrqk6T",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/recurso-especial-stj-portuguese/"
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/rostand-cyrano-bergerac-nose-verse-duel/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "referencias fora do tema": 105,
-  "tema similar/repetido": 187,
-  "published_at '2027-02-09T12": 3,
-  "content quality 96/100 barred (minimum 85 and every criterio": 5,
-  "published_at '2027-02-09T17": 5,
-  "published_at '2027-01-01T08": 2,
-  "Theoretical Background must cite at least 2 distinct recogni": 1,
-  "PDF missing title": 1,
-  "content quality 98/100 barred (minimum 85 and every criterio": 5
+  "tema similar/repetido": 170,
+  "referencias fora do tema": 88,
+  "content quality 100/100 barred (minimum 85 and every criteri": 1,
+  "published_at '2027-02-09T12": 2,
+  "content quality 96/100 barred (minimum 85 and every criterio": 2,
+  "published_at '2027-02-09T17": 2,
+  "published_at '2027-01-01T08": 4,
+  "PDF missing title": 1
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
