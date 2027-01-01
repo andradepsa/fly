@@ -1,23 +1,23 @@
 {
- "generated_at": "2027-01-01T18:01:16Z",
+ "generated_at": "2027-01-01T18:12:16Z",
  "totals": {
-  "chegou": 27912,
-  "fila": 152,
-  "publicado": 27760,
-  "aprovado_ultima": 2,
-  "reprovado_ultima": 105
+  "chegou": 27896,
+  "fila": 135,
+  "publicado": 27761,
+  "aprovado_ultima": 3,
+  "reprovado_ultima": 115
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1452,
-   "fila": 17,
+   "chegou": 1443,
+   "fila": 8,
    "publicado": 1435,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 9,
+   "reprovado_ultima": 11,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 9,
-    "tema similar/repetido": 5
+    "referencias fora do tema": 11,
+    "tema similar/repetido": 6
    }
   },
   "Portuguese": {
@@ -25,72 +25,74 @@
    "fila": 13,
    "publicado": 2321,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 11,
+   "reprovado_ultima": 10,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 8,
-    "tema similar/repetido": 13
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 10
    }
   },
   "English": {
-   "chegou": 1864,
-   "fila": 11,
+   "chegou": 1865,
+   "fila": 12,
    "publicado": 1853,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 9,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 15
-   }
-  },
-  "Chemistry": {
-   "chegou": 1516,
-   "fila": 11,
-   "publicado": 1505,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-02-09T14": 2,
-    "content quality 96/100 barred (minimum 85 and every criterio": 2,
-    "tema similar/repetido": 13
+    "tema similar/repetido": 14
+   }
+  },
+  "Chemistry": {
+   "chegou": 1507,
+   "fila": 2,
+   "publicado": 1505,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T14": 3,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 22,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1
    }
   },
   "Physics": {
-   "chegou": 1863,
-   "fila": 14,
+   "chegou": 1861,
+   "fila": 12,
    "publicado": 1849,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 11,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-02-09T19": 2,
-    "content quality 96/100 barred (minimum 85 and every criterio": 2,
-    "tema similar/repetido": 13
+    "published_at '2027-02-09T19": 5,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 20,
+    "content quality 96/100 barred (minimum 85 and every criterio": 3
    }
   },
   "History": {
-   "chegou": 2312,
-   "fila": 11,
+   "chegou": 2313,
+   "fila": 12,
    "publicado": 2301,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 16,
-    "referencias fora do tema": 2
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 14
    }
   },
   "Geography": {
-   "chegou": 1406,
-   "fila": 12,
+   "chegou": 1405,
+   "fila": 11,
    "publicado": 1394,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 9,
-    "referencias fora do tema": 1
+    "referencias fora do tema": 4,
+    "tema similar/repetido": 7
    }
   },
   "Biology": {
@@ -109,90 +111,104 @@
    "fila": 11,
    "publicado": 2578,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 10,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 9,
-    "tema similar/repetido": 16
-   }
-  },
-  "Sociology": {
-   "chegou": 1494,
-   "fila": 11,
-   "publicado": 1483,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 5,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 5,
-    "tema similar/repetido": 2
-   }
-  },
-  "Literature": {
-   "chegou": 1886,
-   "fila": 3,
-   "publicado": 1883,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 13,
-    "referencias fora do tema": 3
-   }
-  },
-  "General Knowledge": {
-   "chegou": 1495,
-   "fila": 14,
-   "publicado": 1481,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
     "referencias fora do tema": 7,
-    "tema similar/repetido": 8
-   }
-  },
-  "Computer Science": {
-   "chegou": 1845,
-   "fila": 11,
-   "publicado": 1834,
-   "aprovado_ultima": 1,
-   "reprovado_ultima": 7,
-   "erro": "",
-   "motivos_reprovacao": {
     "tema similar/repetido": 9,
-    "referencias fora do tema": 1
+    "Theoretical Background must cite at least 2 distinct recogni": 1
    }
   },
-  "Game": {
-   "chegou": 2058,
-   "fila": 11,
-   "publicado": 2047,
+  "Sociology": {
+   "chegou": 1495,
+   "fila": 12,
+   "publicado": 1483,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 15
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 7
+   }
+  },
+  "Literature": {
+   "chegou": 1888,
+   "fila": 5,
+   "publicado": 1883,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 10
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1494,
+   "fila": 13,
+   "publicado": 1481,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 11,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 11,
+    "tema similar/repetido": 7
+   }
+  },
+  "Computer Science": {
+   "chegou": 1847,
+   "fila": 12,
+   "publicado": 1835,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 11,
+    "referencias fora do tema": 2
+   }
+  },
+  "Game": {
+   "chegou": 2057,
+   "fila": 10,
+   "publicado": 2047,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 17,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1
    }
   }
  },
  "alerts": [
-  "Mathematics: 9 reprovado(s) na ultima rodada",
-  "Portuguese: 11 reprovado(s) na ultima rodada",
-  "English: 9 reprovado(s) na ultima rodada",
+  "Mathematics: 11 reprovado(s) na ultima rodada",
+  "Portuguese: 10 reprovado(s) na ultima rodada",
+  "English: 8 reprovado(s) na ultima rodada",
   "Chemistry: 8 reprovado(s) na ultima rodada",
-  "Physics: 7 reprovado(s) na ultima rodada",
-  "History: 7 reprovado(s) na ultima rodada",
-  "Geography: 7 reprovado(s) na ultima rodada",
+  "Physics: 11 reprovado(s) na ultima rodada",
+  "History: 8 reprovado(s) na ultima rodada",
+  "Geography: 9 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 10 reprovado(s) na ultima rodada",
-  "Sociology: 5 reprovado(s) na ultima rodada",
-  "Literature: 7 reprovado(s) na ultima rodada",
-  "General Knowledge: 7 reprovado(s) na ultima rodada",
-  "Computer Science: 7 reprovado(s) na ultima rodada",
-  "Game: 8 reprovado(s) na ultima rodada"
+  "Philosophy: 8 reprovado(s) na ultima rodada",
+  "Sociology: 8 reprovado(s) na ultima rodada",
+  "Literature: 3 reprovado(s) na ultima rodada",
+  "General Knowledge: 11 reprovado(s) na ultima rodada",
+  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Game: 9 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Edge deployment and offline operation for LSM Tree Compaction Policies in Warranty claim adjudication",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-hsdZKDEnTaSv",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T04:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/edge-deployment-and-offline-operation-for-lsm-tree-compaction-policies-in-warranty-claim/"
+  },
   {
    "titulo": "Setting and Poetry in Jane Eyre by Charlotte Bronte: Body, Illness and Care",
    "disciplina": "Literature",
@@ -335,29 +351,18 @@
    ],
    "publicado_em": "2026-12-21T16:29:00Z",
    "url": "https://andradepsa.github.io/fly/articles/school-radio-script-roteiro-voice-writing/"
-  },
-  {
-   "titulo": "Sheyla Smanioto and Desesterro: Women Between Drought and Factory",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-Bfm1HpbpEgjw",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T15:07:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/sheyla-smanioto-desesterro-women-migration-drought/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "referencias fora do tema": 48,
-  "tema similar/repetido": 147,
-  "published_at '2027-02-09T14": 2,
+  "referencias fora do tema": 61,
+  "tema similar/repetido": 154,
+  "published_at '2027-02-09T14": 3,
   "content quality 96/100 barred (minimum 85 and every criterio": 4,
-  "published_at '2027-02-09T19": 2
+  "published_at '2027-02-09T19": 5,
+  "Theoretical Background must cite at least 2 distinct recogni": 1,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
