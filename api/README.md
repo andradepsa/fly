@@ -34,3 +34,6 @@ binding, enable the workers.dev subdomain. Article codes resolve from the static
 `resolve-map.json` of the central dragonfly repo; registered URLs resolve from D1.
 
 Signed: andradepsageral@gmail.com, 2027-01-01.
+
+7. All 14 disciplines with paper counts: `GET https://dragonfly-api-andradepsageral.andradepsageral.workers.dev/api/disciplines`
+   One discipline with sample papers: `GET .../api/disciplines/biology?limit=10` (slugs: mathematics, portuguese, english, chemistry, physics, history, geography, biology, philosophy, sociology, literature, general-knowledge, computer-science, game). `/api/stats` also returns total_papers and the 14 disciplines with counts.

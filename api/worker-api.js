@@ -5,6 +5,27 @@
 const BASE = "https://dragonfly-api-andradepsageral.andradepsageral.workers.dev";
 const MAP_URL = "https://raw.githubusercontent.com/andradepsa/dragonfly/main/resolve-map.json";
 let MAP = null, MAP_AT = 0;
+const DISCIPLINES = [
+  ["Mathematics","mathematics"],["Portuguese","portuguese"],["English","english"],
+  ["Chemistry","chemistry"],["Physics","physics"],["History","history"],
+  ["Geography","geography"],["Biology","biology"],["Philosophy","philosophy"],
+  ["Sociology","sociology"],["Literature","literature"],
+  ["General Knowledge","general-knowledge"],["Computer Science","computer-science"],
+  ["Game","game"]].map(([name,slug])=>({name,slug,
+    journal:"Dragonfly "+name,
+    url:"https://andradepsa.github.io/dragonfly-"+slug+"/"}));
+function disciplineStats(map){
+  const counts={}; let total=0;
+  if(map) for(const hit of Object.values(map)){ total++;
+    const d=String(hit.discipline||"").trim(); if(d) counts[d]=(counts[d]||0)+1; }
+  const known=new Set(DISCIPLINES.map(d=>d.name));
+  const disciplines=DISCIPLINES.map(d=>({...d,papers:counts[d.name]||0,
+    api:BASE+"/api/disciplines/"+d.slug}));
+  const other=Object.entries(counts).filter(([n])=>!known.has(n))
+    .map(([name,papers])=>({name,papers}));
+  return {total_papers:total,disciplines_count:disciplines.length,disciplines,
+    ...(other.length?{other_disciplines_in_map:other}:{})};
+}
 function cors() {
   return { "access-control-allow-origin": "*",
     "access-control-allow-methods": "GET,POST,HEAD,OPTIONS",
@@ -108,7 +129,9 @@ const DOCS = {
     { method: "GET", path: "/r/Dragonfly-<12>", purpose: "redirect (302) to the registered URL" },
     { method: "GET", path: "/api/search/Dragonfly-<12>", purpose: "whether registered, plus exact web searches for the code" },
     { method: "GET", path: "/api/register/export", purpose: "public registry export (registered URLs, up to 10000)" },
-    { method: "GET", path: "/api/stats", purpose: "count of URLs registered through this API" },
+    { method: "GET", path: "/api/disciplines", purpose: "all 14 Dragonfly disciplines with paper counts, journal and site URL" },
+    { method: "GET", path: "/api/disciplines/<slug>", purpose: "one discipline (e.g. biology, computer-science) with count and sample papers; ?limit=1..100" },
+    { method: "GET", path: "/api/stats", purpose: "total papers, all 14 disciplines with counts, and URLs registered through this API" },
   ],
   limits: "max 20 new registrations/day per visitor and 500/day in total; resolving is unlimited",
   errors: "every error is JSON {error: string} with HTTP 400, 404, 405, 429 or 503",
@@ -144,6 +167,10 @@ Real example: <a href="${BASE}/api/resolve/Dragonfly-r58dOYbowBYY">GET /api/reso
 <a href="${BASE}/r/Dragonfly-r58dOYbowBYY">/r/Dragonfly-r58dOYbowBYY</a></li>
 <li><strong>Find where a code was placed on the web:</strong> <code>GET ${BASE}/api/search/Dragonfly-&lt;12&gt;</code>
 returns whether it is registered plus exact Google/Bing/DuckDuckGo searches.</li>
+<li><strong>All 14 disciplines with paper counts:</strong> <code>GET ${BASE}/api/disciplines</code>;
+one discipline with sample papers: <code>GET ${BASE}/api/disciplines/biology?limit=10</code>
+(slugs: mathematics, portuguese, english, chemistry, physics, history, geography, biology,
+philosophy, sociology, literature, general-knowledge, computer-science, game).</li>
 <li><strong>Machine-readable docs:</strong> <a href="${BASE}/api/docs?format=json">/api/docs?format=json</a> and
 <a href="${BASE}/api/openapi.json">/api/openapi.json</a>. Public registry export:
 <a href="${BASE}/api/register/export">/api/register/export</a>.</li>
@@ -177,7 +204,9 @@ function openapi() {
       "/r/{code}": { get: p("Redirect to the registered URL", { 302: { description: "redirect" }, 404: err }) },
       "/api/search/{code}": { get: p("Registered? plus exact web searches", { 200: ok("searches"), 400: err }) },
       "/api/register/export": { get: p("Public registry export", { 200: ok("export"), 503: err }) },
-      "/api/stats": { get: p("Registered count", { 200: ok("stats") }) },
+      "/api/disciplines": { get: p("All 14 disciplines with paper counts", { 200: ok("disciplines") }) },
+      "/api/disciplines/{slug}": { get: p("One discipline with count and sample papers", { 200: ok("discipline"), 404: err }) },
+      "/api/stats": { get: p("Total papers, disciplines with counts, registered count", { 200: ok("stats") }) },
       "/api/docs": { get: p("Documentation", { 200: ok("docs") }) },
     } };
 }
@@ -255,12 +284,35 @@ export default {
           code: "Dragonfly-" + r.code, url: r.url, title: r.title || null,
           created_at: new Date(r.created_at).toISOString() })) });
       }
+      if (path === "/api/disciplines" || path.startsWith("/api/disciplines/")) {
+        if (request.method !== "GET" && request.method !== "HEAD")
+          return json({ error: "method not allowed" }, 405);
+        const map = await staticMap();
+        const stats = disciplineStats(map);
+        if (path === "/api/disciplines") return json({ ...stats, base_url: BASE });
+        const slug = decodeURIComponent(path.slice("/api/disciplines/".length)).toLowerCase();
+        const d = stats.disciplines.find((x) => x.slug === slug || x.name.toLowerCase() === slug);
+        if (!d) return json({ error: "discipline not found",
+          disciplines: DISCIPLINES.map((x) => x.slug) }, 404);
+        const limit = Math.min(100, Math.max(1,
+          parseInt(url.searchParams.get("limit") || "10", 10) || 10));
+        const papers = [];
+        if (map) for (const [code, hit] of Object.entries(map)) {
+          if (hit.discipline !== d.name) continue;
+          papers.push({ code: "Dragonfly-" + (hit.code || code), title: hit.title,
+            discipline: hit.discipline, url: hit.url,
+            resolver: BASE + "/r/Dragonfly-" + (hit.code || code) });
+          if (papers.length >= limit) break;
+        }
+        return json({ ...d, papers_sample: papers, base_url: BASE });
+      }
       if (path === "/api/stats") {
         let registered = null;
         if (env.DB) { await ensureSchema(env.DB);
           const r = await env.DB.prepare("SELECT COUNT(*) AS n FROM dg_codes").first();
           registered = r ? r.n : null; }
-        return json({ registered_urls: registered, base_url: BASE });
+        const map = await staticMap();
+        return json({ ...disciplineStats(map), registered_urls: registered, base_url: BASE });
       }
       const mResolve = path.match(/^\/api\/resolve\/(.+)$/);
       const mSearch = path.match(/^\/api\/search\/(.+)$/);
