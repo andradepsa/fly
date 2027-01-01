@@ -1,61 +1,59 @@
 {
- "generated_at": "2027-01-01T14:51:37Z",
+ "generated_at": "2027-01-01T15:02:41Z",
  "totals": {
-  "chegou": 27869,
-  "fila": 152,
-  "publicado": 27717,
+  "chegou": 27868,
+  "fila": 149,
+  "publicado": 27719,
   "aprovado_ultima": 3,
-  "reprovado_ultima": 114
+  "reprovado_ultima": 104
  },
  "disciplines": {
   "Mathematics": {
-   "chegou": 1453,
-   "fila": 18,
+   "chegou": 1443,
+   "fila": 8,
    "publicado": 1435,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
     "referencias fora do tema": 9,
-    "tema similar/repetido": 9
+    "tema similar/repetido": 10
    }
   },
   "Portuguese": {
    "chegou": 2317,
    "fila": 14,
    "publicado": 2303,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 10,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 5,
-    "tema similar/repetido": 8,
-    "content quality 98/100 barred (minimum 85 and every criterio": 1,
-    "content quality 97/100 barred (minimum 85 and every criterio": 1
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 9
    }
   },
   "English": {
-   "chegou": 1865,
-   "fila": 12,
+   "chegou": 1864,
+   "fila": 11,
    "publicado": 1853,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 17
+    "tema similar/repetido": 11
    }
   },
   "Chemistry": {
-   "chegou": 1515,
-   "fila": 10,
+   "chegou": 1517,
+   "fila": 12,
    "publicado": 1505,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 9,
+   "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-02-09T14": 3,
-    "content quality 96/100 barred (minimum 85 and every criterio": 3,
-    "tema similar/repetido": 25
+    "tema similar/repetido": 10,
+    "published_at '2027-02-09T14": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2
    }
   },
   "Physics": {
@@ -66,38 +64,39 @@
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-02-09T19": 3,
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 15
+    "published_at '2027-02-09T20": 3,
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 17,
+    "content quality 96/100 barred (minimum 85 and every criterio": 1
    }
   },
   "History": {
-   "chegou": 2310,
-   "fila": 10,
+   "chegou": 2311,
+   "fila": 11,
    "publicado": 2300,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 9,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 12
-   }
-  },
-  "Geography": {
-   "chegou": 1406,
-   "fila": 12,
-   "publicado": 1394,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 2,
-    "tema similar/repetido": 8
+    "tema similar/repetido": 12,
+    "referencias fora do tema": 2
+   }
+  },
+  "Geography": {
+   "chegou": 1404,
+   "fila": 10,
+   "publicado": 1394,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 10,
+    "referencias fora do tema": 3
    }
   },
   "Biology": {
-   "chegou": 3798,
-   "fila": 3,
+   "chegou": 3796,
+   "fila": 1,
    "publicado": 3795,
    "aprovado_ultima": 1,
    "reprovado_ultima": 3,
@@ -111,35 +110,31 @@
    "fila": 12,
    "publicado": 2578,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 2,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 1,
-    "tema similar/repetido": 3
-   }
-  },
-  "Sociology": {
-   "chegou": 1486,
-   "fila": 3,
-   "publicado": 1483,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 13,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 13,
-    "tema similar/repetido": 18,
-    "Theoretical Background must cite at least 2 distinct recogni": 2
-   }
-  },
-  "Literature": {
-   "chegou": 1885,
-   "fila": 12,
-   "publicado": 1873,
-   "aprovado_ultima": 2,
    "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 10,
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 15
+   }
+  },
+  "Sociology": {
+   "chegou": 1495,
+   "fila": 12,
+   "publicado": 1483,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 0,
+   "erro": "",
+   "motivos_reprovacao": {}
+  },
+  "Literature": {
+   "chegou": 1886,
+   "fila": 11,
+   "publicado": 1875,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 17,
     "referencias fora do tema": 2
    }
   },
@@ -151,51 +146,75 @@
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 9,
-    "tema similar/repetido": 7
+    "referencias fora do tema": 9
    }
   },
   "Computer Science": {
-   "chegou": 1840,
-   "fila": 10,
-   "publicado": 1830,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 9,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 3,
-    "tema similar/repetido": 12
-   }
-  },
-  "Game": {
-   "chegou": 2052,
+   "chegou": 1842,
    "fila": 12,
-   "publicado": 2040,
+   "publicado": 1830,
    "aprovado_ultima": 0,
    "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 11
+    "tema similar/repetido": 14,
+    "referencias fora do tema": 1
+   }
+  },
+  "Game": {
+   "chegou": 2051,
+   "fila": 11,
+   "publicado": 2040,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 12
    }
   }
  },
  "alerts": [
   "Mathematics: 9 reprovado(s) na ultima rodada",
-  "Portuguese: 10 reprovado(s) na ultima rodada",
+  "Portuguese: 8 reprovado(s) na ultima rodada",
   "English: 9 reprovado(s) na ultima rodada",
-  "Chemistry: 9 reprovado(s) na ultima rodada",
+  "Chemistry: 7 reprovado(s) na ultima rodada",
   "Physics: 9 reprovado(s) na ultima rodada",
-  "History: 9 reprovado(s) na ultima rodada",
-  "Geography: 8 reprovado(s) na ultima rodada",
+  "History: 8 reprovado(s) na ultima rodada",
+  "Geography: 9 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 2 reprovado(s) na ultima rodada",
-  "Sociology: 13 reprovado(s) na ultima rodada",
-  "Literature: 8 reprovado(s) na ultima rodada",
+  "Philosophy: 8 reprovado(s) na ultima rodada",
+  "Literature: 9 reprovado(s) na ultima rodada",
   "General Knowledge: 9 reprovado(s) na ultima rodada",
-  "Computer Science: 9 reprovado(s) na ultima rodada",
-  "Game: 7 reprovado(s) na ultima rodada"
+  "Computer Science: 7 reprovado(s) na ultima rodada",
+  "Game: 9 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Three Minutes, Five Judges: How Slam Scoring Shapes the Poem",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-bTFwtsqpSxuq",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:41:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/slam-scoring-judges-audience/"
+  },
+  {
+   "titulo": "Slam das Minas: Women Take the Microphone in the Poetry Battle",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-bC6xHtaYpwha",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:13:41Z",
+   "url": "https://andradepsa.github.io/fly/articles/slam-das-minas-women-poetry-battle-stage/"
+  },
   {
    "titulo": "Lighthouse tower stacking in riverside church vestries: How flexible scoring obscures honest bluffing",
    "disciplina": "Game",
@@ -325,45 +344,16 @@
    ],
    "publicado_em": "2026-12-23T13:15:00Z",
    "url": "https://andradepsa.github.io/fly/articles/fitness-cultures-community-gardens-in-lahore-under-energy-transition/"
-  },
-  {
-   "titulo": "Sim Cheong: Filial Sacrifice, the Sea and Pansori Song",
-   "disciplina": "Literature",
-   "codigo": "Dragonfly-bg7hIdcEyKGj",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T15:36:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/sim-cheong-pansori-blind-father-sacrifice/"
-  },
-  {
-   "titulo": "Add, Delete, Substitute, Move: A Taxonomy of Revision Operations in Portuguese",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-XM4bGbKxwyvi",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T15:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/revision-operations-taxonomy-student-writing-portuguese/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "referencias fora do tema": 53,
-  "tema similar/repetido": 155,
-  "content quality 98/100 barred (minimum 85 and every criterio": 1,
-  "content quality 97/100 barred (minimum 85 and every criterio": 1,
-  "published_at '2027-02-09T14": 3,
+  "referencias fora do tema": 47,
+  "tema similar/repetido": 137,
+  "published_at '2027-02-09T14": 2,
   "content quality 96/100 barred (minimum 85 and every criterio": 3,
-  "published_at '2027-02-09T19": 3,
-  "Theoretical Background must cite at least 2 distinct recogni": 2
+  "published_at '2027-02-09T20": 3
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
