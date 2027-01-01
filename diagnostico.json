@@ -1,1 +1,363 @@
-{"generated_at":"2027-01-01T17:51:15Z","totals":{"chegou":27889,"fila":133,"publicado":27756,"aprovado_ultima":1,"reprovado_ultima":119},"disciplines":{"Mathematics":{"chegou":1450,"fila":15,"publicado":1435,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Portuguese":{"chegou":2332,"fila":12,"publicado":2320,"aprovado_ultima":1,"reprovado_ultima":7,"erro":""},"English":{"chegou":1862,"fila":9,"publicado":1853,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Chemistry":{"chegou":1514,"fila":9,"publicado":1505,"aprovado_ultima":0,"reprovado_ultima":7,"erro":""},"Physics":{"chegou":1857,"fila":8,"publicado":1849,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"History":{"chegou":2308,"fila":7,"publicado":2301,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Geography":{"chegou":1402,"fila":8,"publicado":1394,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Biology":{"chegou":3804,"fila":8,"publicado":3796,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"Philosophy":{"chegou":2588,"fila":10,"publicado":2578,"aprovado_ultima":0,"reprovado_ultima":6,"erro":""},"Sociology":{"chegou":1488,"fila":5,"publicado":1483,"aprovado_ultima":0,"reprovado_ultima":8,"erro":""},"Literature":{"chegou":1896,"fila":16,"publicado":1880,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"General Knowledge":{"chegou":1491,"fila":10,"publicado":1481,"aprovado_ultima":0,"reprovado_ultima":10,"erro":""},"Computer Science":{"chegou":1842,"fila":8,"publicado":1834,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""},"Game":{"chegou":2055,"fila":8,"publicado":2047,"aprovado_ultima":0,"reprovado_ultima":9,"erro":""}},"alerts":["Mathematics: 9 reprovado(s) na ultima rodada","Portuguese: 7 reprovado(s) na ultima rodada","English: 8 reprovado(s) na ultima rodada","Chemistry: 7 reprovado(s) na ultima rodada","Physics: 9 reprovado(s) na ultima rodada","History: 9 reprovado(s) na ultima rodada","Geography: 9 reprovado(s) na ultima rodada","Biology: 10 reprovado(s) na ultima rodada","Philosophy: 6 reprovado(s) na ultima rodada","Sociology: 8 reprovado(s) na ultima rodada","Literature: 9 reprovado(s) na ultima rodada","General Knowledge: 10 reprovado(s) na ultima rodada","Computer Science: 9 reprovado(s) na ultima rodada","Game: 9 reprovado(s) na ultima rodada"],"latest":[{"titulo":"Button tins repair mornings in cliff laundry rooms: How borrowed tools discourages public health","disciplina":"General Knowledge","codigo":"Dragonfly-nlj7GwYh3Y9F","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-24T04:37:00Z","url":"https://andradepsa.github.io/fly/articles/button-tins-repair-mornings-in-cliff-laundry-rooms-how-borrowed-tools-discourages-public-health/"},{"titulo":"School Transport Notices in Portuguese: Routes, Stops and the First Week of Term","disciplina":"Portuguese","codigo":"Dragonfly-Hxnj7Vm76rcB","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:45:00Z","url":"https://andradepsa.github.io/fly/articles/school-transport-route-notice-portuguese/"},{"titulo":"Scrambled Paragraphs: Ordering Tasks, Cohesion Cues and What They Really Assess","disciplina":"Portuguese","codigo":"Dragonfly-YweG63tOtOxe","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T12:00:00Z","url":"https://andradepsa.github.io/fly/articles/scrambled-paragraph-ordering-cohesion-assessment/"},{"titulo":"Territorial Behaviour in the Norway Rat under Genetic Rescue Interventions","disciplina":"Biology","codigo":"Dragonfly-vPaPN9bQSPvE","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T09:57:00Z","url":"https://andradepsa.github.io/fly/articles/territorial-behaviour-norway-rat-genetic-rescue/"},{"titulo":"Chain of thought faithfulness and monitorability assessment for Cryptographic Hash Functions in Newsroom publishing workflows","disciplina":"Computer Science","codigo":"Dragonfly-U5Y1AKBNbXlN","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-19T22:15:00Z","url":"https://andradepsa.github.io/fly/articles/chain-of-thought-faithfulness-and-monitorability-assessment-for-cryptographic-hash/"},{"titulo":"A Cure Is Near: Breakthrough Hype in Brazilian Science Headlines","disciplina":"Portuguese","codigo":"Dragonfly-AesNwfMYNJtf","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T10:45:15Z","url":"https://andradepsa.github.io/fly/articles/science-breakthrough-hype-headlines-brazilian-news/"},{"titulo":"Writing for Ears Only: School Radio Scripts and the Roteiro","disciplina":"Portuguese","codigo":"Dragonfly-N4bi4mFokFGv","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:29:00Z","url":"https://andradepsa.github.io/fly/articles/school-radio-script-roteiro-voice-writing/"},{"titulo":"Sheyla Smanioto and Desesterro: Women Between Drought and Factory","disciplina":"Literature","codigo":"Dragonfly-Bfm1HpbpEgjw","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T15:07:00Z","url":"https://andradepsa.github.io/fly/articles/sheyla-smanioto-desesterro-women-migration-drought/"},{"titulo":"School Lunch Allergy Menus in Portuguese: Translation That Protects Children at the Table","disciplina":"Portuguese","codigo":"Dragonfly-XmPJ0ze2tiMh","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T17:43:00Z","url":"https://andradepsa.github.io/fly/articles/school-lunch-allergy-menu-translation-portuguese-parents/"},{"titulo":"Come and See Our Volcano: Brochure Writing for the School Fair","disciplina":"Portuguese","codigo":"Dragonfly-8BLJaM86sivc","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:31:00Z","url":"https://andradepsa.github.io/fly/articles/school-fair-brochure-folder-persuasive-writing/"},{"titulo":"The Deduction Board: Sherlock Holmes, Crimes and Punishments, and Playable Inference","disciplina":"Literature","codigo":"Dragonfly-ONg3hlotH5WQ","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T16:22:00Z","url":"https://andradepsa.github.io/fly/articles/sherlock-holmes-crimes-punishments-deduction-game/"},{"titulo":"School Meal Allergy Cards in Portuguese: Safe Plates, Substitutions and Kitchen Communication","disciplina":"Portuguese","codigo":"Dragonfly-uMyWZYLq4iis","etapas":["chegou na fila","aprovado","publicado","codigo registrado"],"publicado_em":"2026-12-21T13:43:00Z","url":"https://andradepsa.github.io/fly/articles/school-meal-allergy-card-portuguese/"}],"ok":false}
+{
+ "generated_at": "2027-01-01T18:01:16Z",
+ "totals": {
+  "chegou": 27912,
+  "fila": 152,
+  "publicado": 27760,
+  "aprovado_ultima": 2,
+  "reprovado_ultima": 105
+ },
+ "disciplines": {
+  "Mathematics": {
+   "chegou": 1452,
+   "fila": 17,
+   "publicado": 1435,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 5
+   }
+  },
+  "Portuguese": {
+   "chegou": 2334,
+   "fila": 13,
+   "publicado": 2321,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 11,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 8,
+    "tema similar/repetido": 13
+   }
+  },
+  "English": {
+   "chegou": 1864,
+   "fila": 11,
+   "publicado": 1853,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 9,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 15
+   }
+  },
+  "Chemistry": {
+   "chegou": 1516,
+   "fila": 11,
+   "publicado": 1505,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T14": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 13
+   }
+  },
+  "Physics": {
+   "chegou": 1863,
+   "fila": 14,
+   "publicado": 1849,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "published_at '2027-02-09T19": 2,
+    "content quality 96/100 barred (minimum 85 and every criterio": 2,
+    "tema similar/repetido": 13
+   }
+  },
+  "History": {
+   "chegou": 2312,
+   "fila": 11,
+   "publicado": 2301,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 16,
+    "referencias fora do tema": 2
+   }
+  },
+  "Geography": {
+   "chegou": 1406,
+   "fila": 12,
+   "publicado": 1394,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 9,
+    "referencias fora do tema": 1
+   }
+  },
+  "Biology": {
+   "chegou": 3798,
+   "fila": 2,
+   "publicado": 3796,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 3,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 3
+   }
+  },
+  "Philosophy": {
+   "chegou": 2589,
+   "fila": 11,
+   "publicado": 2578,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 10,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 16
+   }
+  },
+  "Sociology": {
+   "chegou": 1494,
+   "fila": 11,
+   "publicado": 1483,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 5,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 2
+   }
+  },
+  "Literature": {
+   "chegou": 1886,
+   "fila": 3,
+   "publicado": 1883,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 13,
+    "referencias fora do tema": 3
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1495,
+   "fila": 14,
+   "publicado": 1481,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 7,
+    "tema similar/repetido": 8
+   }
+  },
+  "Computer Science": {
+   "chegou": 1845,
+   "fila": 11,
+   "publicado": 1834,
+   "aprovado_ultima": 1,
+   "reprovado_ultima": 7,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 9,
+    "referencias fora do tema": 1
+   }
+  },
+  "Game": {
+   "chegou": 2058,
+   "fila": 11,
+   "publicado": 2047,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 15
+   }
+  }
+ },
+ "alerts": [
+  "Mathematics: 9 reprovado(s) na ultima rodada",
+  "Portuguese: 11 reprovado(s) na ultima rodada",
+  "English: 9 reprovado(s) na ultima rodada",
+  "Chemistry: 8 reprovado(s) na ultima rodada",
+  "Physics: 7 reprovado(s) na ultima rodada",
+  "History: 7 reprovado(s) na ultima rodada",
+  "Geography: 7 reprovado(s) na ultima rodada",
+  "Biology: 3 reprovado(s) na ultima rodada",
+  "Philosophy: 10 reprovado(s) na ultima rodada",
+  "Sociology: 5 reprovado(s) na ultima rodada",
+  "Literature: 7 reprovado(s) na ultima rodada",
+  "General Knowledge: 7 reprovado(s) na ultima rodada",
+  "Computer Science: 7 reprovado(s) na ultima rodada",
+  "Game: 8 reprovado(s) na ultima rodada"
+ ],
+ "latest": [
+  {
+   "titulo": "Setting and Poetry in Jane Eyre by Charlotte Bronte: Body, Illness and Care",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-m0kk0OcUKKV9",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-26T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/setting-and-poetry-in-jane-eyre-by-charlotte-bronte-body-illness-and-care-69600236/"
+  },
+  {
+   "titulo": "The Silent Spread: Pauses After the Climax in Picture Books",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-joWUVFviq04N",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:30:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/silent-spread-after-climax-picture-books/"
+  },
+  {
+   "titulo": "Subtitling for Deaf Viewers in Portuguese: Sound Descriptions That Carry the Plot",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-RwENIS278wMF",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T14:10:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/sdh-sound-descriptions-portuguese-streaming/"
+  },
+  {
+   "titulo": "Poems in the Hands: Signed Poetry and Deaf Literary Performance",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-IcUa4ZQIODph",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T11:35:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/signed-poetry-performance-deaf-readers/"
+  },
+  {
+   "titulo": "Button tins repair mornings in cliff laundry rooms: How borrowed tools discourages public health",
+   "disciplina": "General Knowledge",
+   "codigo": "Dragonfly-nlj7GwYh3Y9F",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T04:37:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/button-tins-repair-mornings-in-cliff-laundry-rooms-how-borrowed-tools-discourages-public-health/"
+  },
+  {
+   "titulo": "School Transport Notices in Portuguese: Routes, Stops and the First Week of Term",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-Hxnj7Vm76rcB",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:45:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/school-transport-route-notice-portuguese/"
+  },
+  {
+   "titulo": "Scrambled Paragraphs: Ordering Tasks, Cohesion Cues and What They Really Assess",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-YweG63tOtOxe",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/scrambled-paragraph-ordering-cohesion-assessment/"
+  },
+  {
+   "titulo": "Territorial Behaviour in the Norway Rat under Genetic Rescue Interventions",
+   "disciplina": "Biology",
+   "codigo": "Dragonfly-vPaPN9bQSPvE",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T09:57:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/territorial-behaviour-norway-rat-genetic-rescue/"
+  },
+  {
+   "titulo": "Chain of thought faithfulness and monitorability assessment for Cryptographic Hash Functions in Newsroom publishing workflows",
+   "disciplina": "Computer Science",
+   "codigo": "Dragonfly-U5Y1AKBNbXlN",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-19T22:15:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/chain-of-thought-faithfulness-and-monitorability-assessment-for-cryptographic-hash/"
+  },
+  {
+   "titulo": "A Cure Is Near: Breakthrough Hype in Brazilian Science Headlines",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-AesNwfMYNJtf",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T10:45:15Z",
+   "url": "https://andradepsa.github.io/fly/articles/science-breakthrough-hype-headlines-brazilian-news/"
+  },
+  {
+   "titulo": "Writing for Ears Only: School Radio Scripts and the Roteiro",
+   "disciplina": "Portuguese",
+   "codigo": "Dragonfly-N4bi4mFokFGv",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T16:29:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/school-radio-script-roteiro-voice-writing/"
+  },
+  {
+   "titulo": "Sheyla Smanioto and Desesterro: Women Between Drought and Factory",
+   "disciplina": "Literature",
+   "codigo": "Dragonfly-Bfm1HpbpEgjw",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-21T15:07:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/sheyla-smanioto-desesterro-women-migration-drought/"
+  }
+ ],
+ "ok": false,
+ "ok_maquina": true,
+ "motivos_reprovacao": {
+  "referencias fora do tema": 48,
+  "tema similar/repetido": 147,
+  "published_at '2027-02-09T14": 2,
+  "content quality 96/100 barred (minimum 85 and every criterio": 4,
+  "published_at '2027-02-09T19": 2
+ },
+ "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
+}
