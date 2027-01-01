@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T14:41:49Z",
+ "generated_at": "2027-01-01T14:51:37Z",
  "totals": {
-  "chegou": 27877,
-  "fila": 161,
-  "publicado": 27716,
-  "aprovado_ultima": 2,
-  "reprovado_ultima": 110
+  "chegou": 27869,
+  "fila": 152,
+  "publicado": 27717,
+  "aprovado_ultima": 3,
+  "reprovado_ultima": 114
  },
  "disciplines": {
   "Mathematics": {
@@ -13,11 +13,11 @@
    "fila": 18,
    "publicado": 1435,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 7,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 11,
-    "referencias fora do tema": 6
+    "referencias fora do tema": 9,
+    "tema similar/repetido": 9
    }
   },
   "Portuguese": {
@@ -25,11 +25,13 @@
    "fila": 14,
    "publicado": 2303,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 9,
+   "reprovado_ultima": 10,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 8,
-    "tema similar/repetido": 9
+    "referencias fora do tema": 5,
+    "tema similar/repetido": 8,
+    "content quality 98/100 barred (minimum 85 and every criterio": 1,
+    "content quality 97/100 barred (minimum 85 and every criterio": 1
    }
   },
   "English": {
@@ -37,66 +39,65 @@
    "fila": 12,
    "publicado": 1853,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 13
+    "tema similar/repetido": 17
    }
   },
   "Chemistry": {
-   "chegou": 1516,
-   "fila": 11,
+   "chegou": 1515,
+   "fila": 10,
    "publicado": 1505,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 33,
     "published_at '2027-02-09T14": 3,
-    "content quality 96/100 barred (minimum 85 and every criterio": 3
+    "content quality 96/100 barred (minimum 85 and every criterio": 3,
+    "tema similar/repetido": 25
    }
   },
   "Physics": {
-   "chegou": 1862,
-   "fila": 13,
+   "chegou": 1861,
+   "fila": 12,
    "publicado": 1849,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 4,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "published_at '2027-02-09T19": 2,
-    "referencias fora do tema": 1,
-    "tema similar/repetido": 10,
-    "content quality 96/100 barred (minimum 85 and every criterio": 1
+    "published_at '2027-02-09T19": 3,
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 15
    }
   },
   "History": {
-   "chegou": 2312,
-   "fila": 12,
+   "chegou": 2310,
+   "fila": 10,
    "publicado": 2300,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
+   "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 16,
-    "referencias fora do tema": 2
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 12
    }
   },
   "Geography": {
-   "chegou": 1405,
-   "fila": 11,
+   "chegou": 1406,
+   "fila": 12,
    "publicado": 1394,
    "aprovado_ultima": 0,
    "reprovado_ultima": 8,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 10,
-    "referencias fora do tema": 3
+    "referencias fora do tema": 2,
+    "tema similar/repetido": 8
    }
   },
   "Biology": {
-   "chegou": 3796,
-   "fila": 1,
+   "chegou": 3798,
+   "fila": 3,
    "publicado": 3795,
    "aprovado_ultima": 1,
    "reprovado_ultima": 3,
@@ -106,94 +107,108 @@
    }
   },
   "Philosophy": {
-   "chegou": 2584,
-   "fila": 6,
+   "chegou": 2590,
+   "fila": 12,
    "publicado": 2578,
    "aprovado_ultima": 0,
-   "reprovado_ultima": 11,
+   "reprovado_ultima": 2,
    "erro": "",
    "motivos_reprovacao": {
-    "referencias fora do tema": 10,
-    "tema similar/repetido": 23
+    "referencias fora do tema": 1,
+    "tema similar/repetido": 3
    }
   },
   "Sociology": {
-   "chegou": 1500,
-   "fila": 17,
+   "chegou": 1486,
+   "fila": 3,
    "publicado": 1483,
+   "aprovado_ultima": 0,
+   "reprovado_ultima": 13,
+   "erro": "",
+   "motivos_reprovacao": {
+    "referencias fora do tema": 13,
+    "tema similar/repetido": 18,
+    "Theoretical Background must cite at least 2 distinct recogni": 2
+   }
+  },
+  "Literature": {
+   "chegou": 1885,
+   "fila": 12,
+   "publicado": 1873,
+   "aprovado_ultima": 2,
+   "reprovado_ultima": 8,
+   "erro": "",
+   "motivos_reprovacao": {
+    "tema similar/repetido": 10,
+    "referencias fora do tema": 2
+   }
+  },
+  "General Knowledge": {
+   "chegou": 1491,
+   "fila": 12,
+   "publicado": 1479,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
     "referencias fora do tema": 9,
-    "tema similar/repetido": 15
+    "tema similar/repetido": 7
    }
   },
-  "Literature": {
-   "chegou": 1886,
-   "fila": 13,
-   "publicado": 1873,
+  "Computer Science": {
+   "chegou": 1840,
+   "fila": 10,
+   "publicado": 1830,
    "aprovado_ultima": 0,
    "reprovado_ultima": 9,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 13,
-    "referencias fora do tema": 3
-   }
-  },
-  "General Knowledge": {
-   "chegou": 1490,
-   "fila": 11,
-   "publicado": 1479,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 10,
-   "erro": "",
-   "motivos_reprovacao": {
-    "referencias fora do tema": 10,
-    "tema similar/repetido": 8
-   }
-  },
-  "Computer Science": {
-   "chegou": 1842,
-   "fila": 12,
-   "publicado": 1830,
-   "aprovado_ultima": 0,
-   "reprovado_ultima": 8,
-   "erro": "",
-   "motivos_reprovacao": {
-    "tema similar/repetido": 9,
-    "referencias fora do tema": 2
+    "referencias fora do tema": 3,
+    "tema similar/repetido": 12
    }
   },
   "Game": {
-   "chegou": 2049,
-   "fila": 10,
-   "publicado": 2039,
-   "aprovado_ultima": 1,
+   "chegou": 2052,
+   "fila": 12,
+   "publicado": 2040,
+   "aprovado_ultima": 0,
    "reprovado_ultima": 7,
    "erro": "",
    "motivos_reprovacao": {
-    "tema similar/repetido": 14
+    "tema similar/repetido": 11
    }
   }
  },
  "alerts": [
-  "Mathematics: 7 reprovado(s) na ultima rodada",
-  "Portuguese: 9 reprovado(s) na ultima rodada",
-  "English: 8 reprovado(s) na ultima rodada",
+  "Mathematics: 9 reprovado(s) na ultima rodada",
+  "Portuguese: 10 reprovado(s) na ultima rodada",
+  "English: 9 reprovado(s) na ultima rodada",
   "Chemistry: 9 reprovado(s) na ultima rodada",
-  "Physics: 4 reprovado(s) na ultima rodada",
-  "History: 8 reprovado(s) na ultima rodada",
+  "Physics: 9 reprovado(s) na ultima rodada",
+  "History: 9 reprovado(s) na ultima rodada",
   "Geography: 8 reprovado(s) na ultima rodada",
   "Biology: 3 reprovado(s) na ultima rodada",
-  "Philosophy: 11 reprovado(s) na ultima rodada",
-  "Sociology: 9 reprovado(s) na ultima rodada",
-  "Literature: 9 reprovado(s) na ultima rodada",
-  "General Knowledge: 10 reprovado(s) na ultima rodada",
-  "Computer Science: 8 reprovado(s) na ultima rodada",
+  "Philosophy: 2 reprovado(s) na ultima rodada",
+  "Sociology: 13 reprovado(s) na ultima rodada",
+  "Literature: 8 reprovado(s) na ultima rodada",
+  "General Knowledge: 9 reprovado(s) na ultima rodada",
+  "Computer Science: 9 reprovado(s) na ultima rodada",
   "Game: 7 reprovado(s) na ultima rodada"
  ],
  "latest": [
+  {
+   "titulo": "Lighthouse tower stacking in riverside church vestries: How flexible scoring obscures honest bluffing",
+   "disciplina": "Game",
+   "codigo": "Dragonfly-3KloZGVXyzOR",
+   "etapas": [
+    "chegou na fila",
+    "aprovado",
+    "publicado",
+    "codigo registrado"
+   ],
+   "publicado_em": "2026-12-24T18:56:00Z",
+   "url": "https://andradepsa.github.io/fly/articles/lighthouse-tower-stacking-in-riverside-church-vestries-how-flexible-scoring-obscures-honest/"
+  },
   {
    "titulo": "Coral harbour dues in quarry school gyms: When uneven experience rewards honest bluffing",
    "disciplina": "Game",
@@ -336,29 +351,19 @@
    ],
    "publicado_em": "2026-12-21T15:00:00Z",
    "url": "https://andradepsa.github.io/fly/articles/revision-operations-taxonomy-student-writing-portuguese/"
-  },
-  {
-   "titulo": "Quem Não Quer Ser Feliz? Rhetorical Questions and Polarity",
-   "disciplina": "Portuguese",
-   "codigo": "Dragonfly-rb2EPxmVYpt2",
-   "etapas": [
-    "chegou na fila",
-    "aprovado",
-    "publicado",
-    "codigo registrado"
-   ],
-   "publicado_em": "2026-12-21T12:00:00Z",
-   "url": "https://andradepsa.github.io/fly/articles/rhetorical-question-polarity-reversal-portuguese/"
   }
  ],
  "ok": false,
  "ok_maquina": true,
  "motivos_reprovacao": {
-  "tema similar/repetido": 184,
-  "referencias fora do tema": 57,
+  "referencias fora do tema": 53,
+  "tema similar/repetido": 155,
+  "content quality 98/100 barred (minimum 85 and every criterio": 1,
+  "content quality 97/100 barred (minimum 85 and every criterio": 1,
   "published_at '2027-02-09T14": 3,
-  "content quality 96/100 barred (minimum 85 and every criterio": 4,
-  "published_at '2027-02-09T19": 2
+  "content quality 96/100 barred (minimum 85 and every criterio": 3,
+  "published_at '2027-02-09T19": 3,
+  "Theoretical Background must cite at least 2 distinct recogni": 2
  },
  "nota": "reprovado na ultima rodada = gate de qualidade barrando paper, nao erro de maquina; ok_maquina separa os dois"
 }
