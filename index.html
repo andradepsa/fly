@@ -9,6 +9,7 @@ fetch('https://raw.githubusercontent.com/andradepsa/d-fly/a90ea15a1683dfc067c55f
 h=h.split("var BASE='/d-fly/';").join("var BASE='/fly/';")
 .split('/^\\/d-fly(?=\\/|$)/').join('/^\\/fly(?=\\/|$)/')
 .split('andradepsa.github.io/d-fly').join('andradepsa.github.io/fly');
+h=h.split('</body>').join('<script src="https://andradepsa.github.io/all-projects/all-projects.js"><\/script></body>');
 document.open();document.write(h);document.close();
 });
 </script>
