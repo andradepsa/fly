@@ -9,8 +9,8 @@ fetch('https://raw.githubusercontent.com/andradepsa/d-fly/a90ea15a1683dfc067c55f
 h=h.split("var BASE='/d-fly/';").join("var BASE='/fly/';")
 .split('/^\\/d-fly(?=\\/|$)/').join('/^\\/fly(?=\\/|$)/')
 .split('andradepsa.github.io/d-fly').join('andradepsa.github.io/fly');
-h=h.split('</body>').join('<script src="https://andradepsa.github.io/all-projects/all-projects.js"><\/script></body>');
-document.open();document.write(h);document.close();var s=document.createElement('script');s.src='https://andradepsa.github.io/all-projects/all-projects.js';document.body.appendChild(s);
+h=h.split('</body>').join('<a href="https://andradepsa.github.io/all-projects/" style="position:fixed;top:14px;right:16px;z-index:99999;background:linear-gradient(135deg,#e8c88f,#c47b12);color:#16233f;border:1px solid #e8c88f;border-radius:999px;padding:10px 20px;font:700 15px Arial;text-decoration:none;box-shadow:0 4px 14px rgba(196,123,18,.35)">&#9638; All Projects</a></body>');
+document.open();document.write(h);document.close();
 });
 </script>
 <script src="https://andradepsa.github.io/all-projects/all-projects.js"></script></body>
