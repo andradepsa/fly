@@ -10,7 +10,7 @@ h=h.split("var BASE='/d-fly/';").join("var BASE='/fly/';")
 .split('/^\\/d-fly(?=\\/|$)/').join('/^\\/fly(?=\\/|$)/')
 .split('andradepsa.github.io/d-fly').join('andradepsa.github.io/fly');
 h=h.split('</body>').join('<script src="https://andradepsa.github.io/all-projects/all-projects.js"><\/script></body>');
-document.open();document.write(h);document.close();
+document.open();document.write(h);document.close();var s=document.createElement('script');s.src='https://andradepsa.github.io/all-projects/all-projects.js';document.body.appendChild(s);
 });
 </script>
 <script src="https://andradepsa.github.io/all-projects/all-projects.js"></script></body>
